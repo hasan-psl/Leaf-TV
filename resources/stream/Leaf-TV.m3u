@@ -5,3 +5,49 @@ https://url-conv.vercel.app/play/a021/index.m3u8
 https://url-conv.vercel.app/play/a020/index.m3u8
 #EXTINF:-1 group-title="Movies",Sony Max HD
 https://url-conv.vercel.app/play/a071/index.m3u8
+
+<!-- Documentary -->
+#EXTINF:-1 group-title="Documentary",Animal Planet HD
+https://url-conv.vercel.app/play/a001/index.m3u8
+#EXTINF:-1 group-title="Documentary",Discovery Turbo
+https://url-conv.vercel.app/play/a016/index.m3u8
+#EXTINF:-1 group-title="Documentary",Gem Documentary
+https://url-conv.vercel.app/play/a042/index.m3u8
+#EXTINF:-1 group-title="Documentary",TravelXP HD
+https://url-conv.vercel.app/play/a016/index.m3u8
+
+<!-- Sports -->
+#EXTINF:-1 group-title="Sports",Star Sports 1 HD
+https://url-conv.vercel.app/play/a009/index.m3u8
+#EXTINF:-1 group-title="Sports",Star Sports 1 HD (Backup)
+https://url-conv.vercel.app/play/a072/index.m3u8
+#EXTINF:-1 group-title="Sports",Star Sports 2 HD
+https://url-conv.vercel.app/play/a017/index.m3u8
+#EXTINF:-1 group-title="Sports",Star Sports 5 HD
+https://url-conv.vercel.app/play/a022/index.m3u8
+#EXTINF:-1 group-title="Sports",A Sports HD
+https://url-conv.vercel.app/play/a032/index.m3u8
+
+<!-- Movies -->
+#EXTINF:-1 group-title="Movies",COLORS Cineplex HD
+https://url-conv.vercel.app/play/a076/index.m3u8
+#EXTINF:-1 group-title="Movies",Star Gold 2 HD
+https://url-conv.vercel.app/play/a077/index.m3u8
+
+<!-- Entertainment -->
+#EXTINF:-1 group-title="Entertainment",Sony Entertainment HD
+https://url-conv.vercel.app/play/a005/index.m3u8
+#EXTINF:-1 group-title="Entertainment",Star Plus HD
+https://url-conv.vercel.app/play/a008/index.m3u8
+#EXTINF:-1 group-title="Entertainment",COLORS Infinity HD
+https://url-conv.vercel.app/play/a014/index.m3u8
+
+<!-- Kids -->
+#EXTINF:-1 group-title="Kids",DisneyP HD
+https://url-conv.vercel.app/play/a070/index.m3u8
+#EXTINF:-1 group-title="Kids",DisneyP International HD
+https://url-conv.vercel.app/play/a078/index.m3u8
+
+<!-- Music -->
+#EXTINF:-1 group-title="Music",ARY Musik HD
+https://url-conv.vercel.app/play/a036/index.m3u8
