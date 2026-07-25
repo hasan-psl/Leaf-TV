@@ -53,7 +53,37 @@ https://url-conv.vercel.app/play/a078/index.m3u8
 https://url-conv.vercel.app/play/a036/index.m3u8
 
 <!-- Sports-Events -->
-#EXTINF:-1 group-title="Sports-Events",CA-TSN1
+#EXTINF:-1 group-title="Sports-Events",TSN 1 [Canada]
 https://url-conv2.vercel.app/CA-TSN1
-#EXTINF:-1 group-title="Sports-Events",CA-TSN2
+#EXTINF:-1 group-title="Sports-Events",TSN 2 [Canada]
 https://url-conv2.vercel.app/CA-TSN2
+#EXTINF:-1 group-title="Sports-Events",TSN 3 [Canada]
+https://url-conv2.vercel.app/CA-TSN3
+#EXTINF:-1 group-title="Sports-Events",TSN 4 [Canada]
+https://url-conv2.vercel.app/CA-TSN4
+#EXTINF:-1 group-title="Sports-Events",TSN 4 (Backup) [Canada]
+https://url-conv2.vercel.app/CA-TSN4-Backup
+#EXTINF:-1 group-title="Sports-Events",TSN 5 [Canada]
+https://url-conv2.vercel.app/CA-TSN5
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 1 - HD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports1-HD
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 1 - SD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports1-SD
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 2 - HD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports2-HD
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 2 - SD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports2-SD
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 3 - HD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports3-HD
+#EXTINF:-1 group-title="Sports-Events",BEIN Sports 3 - SD [Australia]
+https://url-conv2.vercel.app/AUS-BEINSports3-SD
+#EXTINF:-1 group-title="Sports-Events",ESPN Deportes [USA]
+https://url-conv2.vercel.app/US-ESPNDeportes
+#EXTINF:-1 group-title="Sports-Events",Premier Sports 1 - FHD [UK]
+https://url-conv2.vercel.app/UK-PremierSports1-FHD
+#EXTINF:-1 group-title="Sports-Events",Premier Sports 1 - HD [UK]
+https://url-conv2.vercel.app/UK-PremierSports1-HD
+#EXTINF:-1 group-title="Sports-Events",Premier Sports 2 - FHD [UK]
+https://url-conv2.vercel.app/UK-PremierSports2-FHD
+#EXTINF:-1 group-title="Sports-Events",Premier Sports 2 - HD [UK]
+https://url-conv2.vercel.app/UK-PremierSports2-HD
