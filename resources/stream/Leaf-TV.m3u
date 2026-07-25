@@ -54,4 +54,6 @@ https://url-conv.vercel.app/play/a036/index.m3u8
 
 <!-- Sports-Events -->
 #EXTINF:-1 group-title="Sports-Events",CA-TSN1
-https://url-conv2.vercel.app/live/mubeen246/03224222049/108621.m3u8
+https://url-conv2.vercel.app/CA-TSN1
+#EXTINF:-1 group-title="Sports-Events",CA-TSN2
+https://url-conv2.vercel.app/CA-TSN2
