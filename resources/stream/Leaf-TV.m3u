@@ -1,9 +1,9 @@
 <!-- Movies -->
-#EXTINF:-1 group-title="Movies" tvg-logo="https://images.seeklogo.com/logo-png/26/1/star-movies-logo-png_seeklogo-268247.png",Star Movies HD
+#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-movies-hd-in.png",Star Movies HD
 https://url-conv.vercel.app/play/a021/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c5/SMSHD.png",Star Movies SELECT HD
+#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-movies-select-hd-in.png",Star Movies SELECT HD
 https://url-conv.vercel.app/play/a020/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX-HD_WHITE.png",Sony Max HD
+#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-max-hd-in.png",Sony Max HD
 https://url-conv.vercel.app/play/a071/index.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_26.png",Gem 💎 ONYX
 https://url-conv.vercel.app/play/a041/index.m3u8
@@ -11,7 +11,7 @@ https://url-conv.vercel.app/play/a041/index.m3u8
 <!-- Documentary -->
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://logos-world.net/imageup/Animal_Planet_13042023/Animal_Planet_logo_PNG_(1).png",Animal Planet HD
 https://url-conv.vercel.app/play/a001/index.m3u8
-#EXTINF:-1 group-title="Documentary" tvg-logo="https://en.wikipedia.org/wiki/File:Discovery_Turbo_logo.svg",Discovery Turbo
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Discovery_Turbo_logo.svg",Discovery Turbo
 https://url-conv.vercel.app/play/a016/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_14.png",Gem Documentary
 https://url-conv.vercel.app/play/a042/index.m3u8
@@ -27,75 +27,75 @@ https://url-conv.vercel.app/play/a072/index.m3u8
 https://url-conv.vercel.app/play/a018/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sony_Sports_Ten_5.png",Sony Sports 5 HD
 https://url-conv.vercel.app/play/a010/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sony-sports-networks-live/channel_logos/Sony%20Sports%20TEN%203%20Hindi%20HD.png",Sony Sports 3 HD
+#EXTINF:-1 group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-ten-3-in.png",Sony Sports 3 HD
 https://url-conv.vercel.app/play/a024/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png",A Sports HD
 https://url-conv.vercel.app/play/a032/index.m3u8
 
 <!-- Movies -->
-#EXTINF:-1 group-title="Movies" tvg-logo="",COLORS Cineplex HD
+#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/colors-cineplex-hd-in.png",COLORS Cineplex HD
 https://url-conv.vercel.app/play/a076/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="",Star Gold 2 HD
+#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-gold-2-in.png",Star Gold 2 HD
 https://url-conv.vercel.app/play/a077/index.m3u8
 
 <!-- Entertainment -->
-#EXTINF:-1 group-title="Entertainment" tvg-logo="",Sony Entertainment HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-entertainment-television-hd-in.png",Sony Entertainment HD
 https://url-conv.vercel.app/play/a005/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="",Star Plus HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-plus-hd-in.png",Star Plus HD
 https://url-conv.vercel.app/play/a008/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="",COLORS Infinity HD
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/colors-infinity-hd-in.png",COLORS Infinity HD
 https://url-conv.vercel.app/play/a014/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="",Gem 💎 Comedy
+#EXTINF:-1 group-title="Entertainment" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_13.png",Gem 💎 Comedy
 https://url-conv.vercel.app/play/a049/index.m3u8
 
 <!-- Kids -->
-#EXTINF:-1 group-title="Kids" tvg-logo="",DisneyP HD
+#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/disney-plus-int.png",DisneyP HD
 https://url-conv.vercel.app/play/a070/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="",DisneyP International HD
+#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/disney-channel-int.png",DisneyP International HD
 https://url-conv.vercel.app/play/a078/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="",Hungama TV
+#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/hungama-in.png",Hungama TV
 https://url-conv.vercel.app/play/a023/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="",Nick HD+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/nick-hd-plus-in.png",Nick HD+
 https://url-conv.vercel.app/play/a027/index.m3u8
 
 <!-- Music -->
-#EXTINF:-1 group-title="Music" tvg-logo="",ARY Musik HD
+#EXTINF:-1 group-title="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png",ARY Musik HD
 https://url-conv.vercel.app/play/a036/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_2.png",Gem 💎 24B
 https://url-conv.vercel.app/play/a044/index.m3u8
 
 <!-- Sports-Events -->
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 1 [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-1-ca.png",TSN 1 [Canada]
 https://url-conv2.vercel.app/CA-TSN1
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 2 [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png",TSN 2 [Canada]
 https://url-conv2.vercel.app/CA-TSN2
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 3 [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-3-ca.png",TSN 3 [Canada]
 https://url-conv2.vercel.app/CA-TSN3
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 4 [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png",TSN 4 [Canada]
 https://url-conv2.vercel.app/CA-TSN4
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 4 (Backup) [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png",TSN 4 (Backup) [Canada]
 https://url-conv2.vercel.app/CA-TSN4-Backup
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",TSN 5 [Canada]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-5-ca.png?raw=true",TSN 5 [Canada]
 https://url-conv2.vercel.app/CA-TSN5
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 1 - HD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-us.png",BEIN Sports 1 - HD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports1-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 1 - SD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-us.png",BEIN Sports 1 - SD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports1-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 2 - HD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-2-us.png",BEIN Sports 2 - HD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports2-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 2 - SD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-2-us.png",BEIN Sports 2 - SD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports2-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 3 - HD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-3-us.png",BEIN Sports 3 - HD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports3-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",BEIN Sports 3 - SD [Australia]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-3-us.png",BEIN Sports 3 - SD [Australia]
 https://url-conv2.vercel.app/AUS-BEINSports3-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",ESPN Deportes [USA]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/espn-deportes-us.png",ESPN Deportes [USA]
 https://url-conv2.vercel.app/US-ESPNDeportes
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",Premier Sports 1 - FHD [UK]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-1-uk.png",Premier Sports 1 - FHD [UK]
 https://url-conv2.vercel.app/UK-PremierSports1-FHD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",Premier Sports 1 - HD [UK]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-1-uk.png",Premier Sports 1 - HD [UK]
 https://url-conv2.vercel.app/UK-PremierSports1-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",Premier Sports 2 - FHD [UK]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-2-uk.png",Premier Sports 2 - FHD [UK]
 https://url-conv2.vercel.app/UK-PremierSports2-FHD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="",Premier Sports 2 - HD [UK]
+#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-2-uk.png",Premier Sports 2 - HD [UK]
 https://url-conv2.vercel.app/UK-PremierSports2-HD
