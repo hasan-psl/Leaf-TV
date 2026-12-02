@@ -1,5 +1,6 @@
 import Hls from 'hls.js';
 import mpegts from 'mpegts.js';
+import { MediaPlayer, Debug } from 'dashjs';
 
 /**
  * PlayerSystem — dual-engine video player
@@ -15,6 +16,7 @@ export class PlayerSystem {
 
     this.hls    = null; // HLS.js instance
     this.mts    = null; // mpegts.js instance
+    this.dash   = null; // dash.js instance
     this.videoElement = null;
     this.onTracksChangedCallback = null;
 
@@ -59,11 +61,18 @@ export class PlayerSystem {
     console.log('[Player] Loading:', streamUrl);
 
     // Route by URL type
-    if (this._isTsUrl(streamUrl)) {
+    if (this._isDashUrl(streamUrl)) {
+      this._loadDash(streamUrl);
+    } else if (this._isTsUrl(streamUrl)) {
       this._loadMpegTs(streamUrl);
     } else {
       this._loadHls(streamUrl);
     }
+  }
+
+  /** True for DASH streams */
+  _isDashUrl(url) {
+    return /\.mpd(\?.*)?$/i.test(url);
   }
 
   /** True for bare .ts streams (raw MPEG-TS, NOT HLS segments) */
@@ -131,6 +140,73 @@ export class PlayerSystem {
       }
     });
   }
+
+  // ─── dash.js engine ───────────────────────────────────────────────────────
+
+  _loadDash(url) {
+    this.dash = MediaPlayer().create();
+
+    this.dash.updateSettings({
+        debug: {
+            logLevel: Debug.LOG_LEVEL_NONE
+        }
+    });
+
+    this.dash.initialize(this.videoElement, null, true);
+
+    // Check for clearkey in URL query parameter `ck=`
+    try {
+      const urlObj = new URL(url);
+      const ckParam = urlObj.searchParams.get('ck');
+      if (ckParam) {
+        // ckParam is usually base64 encoded JSON of { hexKid: hexKey, ... }
+        // The btoa might fail if not properly padded, so we use atob safely
+        const decoded = atob(ckParam);
+        const keysHex = JSON.parse(decoded);
+
+        const clearkeys = {};
+        for (const [kidHex, keyHex] of Object.entries(keysHex)) {
+          const kidB64 = btoa(kidHex.match(/\w{2}/g).map(a => String.fromCharCode(parseInt(a, 16))).join('')).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+          const keyB64 = btoa(keyHex.match(/\w{2}/g).map(a => String.fromCharCode(parseInt(a, 16))).join('')).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+          clearkeys[kidB64] = keyB64;
+        }
+
+        this.dash.setProtectionData({
+          'org.w3.clearkey': {
+            serverURL: 'data:text/plain,dummy', // Fallback to prevent No license server URL error
+            clearkeys: clearkeys,
+            priority: 0
+          }
+        });
+
+        // Remove the ck param so the player doesn't send it to the server
+        urlObj.searchParams.delete('ck');
+        url = urlObj.toString();
+        console.log('[Player] DASH ClearKey configured');
+      }
+    } catch(e) {
+      console.warn('[Player] Failed to parse ClearKey from URL', e);
+    }
+
+    this.dash.attachSource(url);
+
+    this.dash.on(MediaPlayer.events.PLAYBACK_METADATA_LOADED, () => {
+      console.log('[Player] DASH manifest parsed — playing');
+      this.videoElement.play().catch(e => console.warn('[Player] Autoplay blocked:', e));
+      this._notifyTracksChanged();
+    });
+
+    this.dash.on(MediaPlayer.events.ERROR, (e) => {
+      console.warn('[DASH Error]', e);
+      if (e.error === 'download') {
+         this.showErrorOverlay('Stream unreachable — network error.');
+      } else {
+         const errMsg = typeof e.error === 'object' ? (e.error.message || e.error.code || JSON.stringify(e.error)) : e.error;
+         this.showErrorOverlay(`DASH Error: ${errMsg || 'Unknown'}`);
+      }
+    });
+  }
+
 
   // ─── mpegts.js engine ─────────────────────────────────────────────────────
 
@@ -224,9 +300,17 @@ export class PlayerSystem {
       this.mts.destroy();
       this.mts = null;
     }
+    if (this.dash) {
+      this.dash.destroy();
+      this.dash = null;
+    }
     // Reset the video element so the old blob URL is fully released
-    this.videoElement.removeAttribute('src');
-    this.videoElement.load();
+    try {
+      this.videoElement.removeAttribute('src');
+      this.videoElement.load();
+    } catch (e) {
+      // Ignore AbortError when resetting video element
+    }
   }
 
   // ─── Track / Quality Helpers ──────────────────────────────────────────────

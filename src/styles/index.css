@@ -1,5 +1,6 @@
 @import './theme.css';
 @import './background.css';
+@import './panels.css';
 
 * {
   box-sizing: border-box;
@@ -30,21 +31,22 @@ body {
 
 .main-layout {
   display: grid;
-  grid-template-columns: 280px 1fr 280px;
+  grid-template-columns: 296px 1fr;
   gap: 16px;
-  padding: 16px;
+  padding: 16px 16px 26px;
   height: 100%;
+  min-height: 0;
   overflow: hidden;
   position: relative;
 }
 
-/* Center column: ticker on top, player fills remaining space */
+/* Center/Main column: player fills upper area, horizontal Now Playing bar sits below */
 .player-column {
   display: flex;
   flex-direction: column;
   height: 100%;
   min-height: 0;
-  gap: 0;
+  gap: 12px;
 }
 
 .player-column .player-container {
@@ -97,7 +99,8 @@ body {
   -webkit-backdrop-filter: var(--glass-blur) var(--glass-saturate);
   box-shadow: var(--glass-shadow);
   transition: all var(--anim-speed) var(--anim-ease);
-  z-index: 100;
+  position: relative;
+  z-index: 125;
 }
 
 .navbar-brand {
@@ -105,7 +108,23 @@ body {
   font-weight: 700;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+  min-width: 0;
+}
+
+.navbar-brand-particle.particle-text {
+  width: 128px;
+  height: 40px;
+  min-height: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .navbar-brand-particle.particle-text {
+    width: 104px;
+    height: 34px;
+  }
 }
 
 .mobile-menu-btn {
@@ -177,50 +196,51 @@ body {
 .sidebar-right {
   display: flex;
   flex-direction: column;
+  height: 100%;
+  min-height: 0;
 }
 
-.channel-list-group {
-  margin-bottom: 24px;
+.nav-clock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  text-align: center;
+  line-height: 1.2;
 }
 
-.channel-list-group h3 {
-  font-size: 0.9rem;
+.nav-clock-time {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--theme-accent);
+}
+
+.nav-clock-date {
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.7;
   text-transform: uppercase;
-  letter-spacing: 1px;
+}
+
+.app-footer {
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.75rem;
   color: var(--theme-text);
   opacity: 0.7;
-  margin-bottom: 8px;
-  border-bottom: 1px solid var(--glass-border);
-  padding-bottom: 4px;
+  z-index: 100;
+  pointer-events: none;
 }
 
-.channel-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.channel-item {
-  padding: 10px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  transition: background var(--anim-speed);
-}
-
-.channel-item:hover {
-  background: rgba(255, 255, 255, 0.1);
-}
-
-[data-theme="light"] .channel-item:hover {
-  background: rgba(0, 0, 0, 0.05);
-}
-
-.channel-item.active {
-  background: var(--theme-accent);
-  color: var(--bg-dark);
+.app-footer a {
+  color: var(--theme-accent);
+  text-decoration: none;
+  font-weight: 600;
+  pointer-events: auto;
 }
 
 /* Player Specifics */
@@ -266,19 +286,6 @@ body {
   font-weight: 500;
   z-index: 10;
   backdrop-filter: blur(8px);
-}
-
-/* Right Panel Info */
-.now-playing-header {
-  font-size: 1.2rem;
-  margin-bottom: 16px;
-  color: var(--theme-accent);
-}
-
-.now-playing-info {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
 }
 
 /* Shared section heading (Playback Info / Stream Settings) */
@@ -330,15 +337,14 @@ body {
 @media (max-width: 768px) {
   .main-layout {
     grid-template-columns: 1fr;
-    padding: 8px;
+    padding: 8px 8px 26px;
   }
 
   .mobile-menu-btn {
     display: block;
   }
 
-  .sidebar-left,
-  .sidebar-right {
+  .sidebar-left {
     position: absolute;
     top: 0;
     left: 0;
@@ -349,12 +355,6 @@ body {
     transition: transform var(--anim-speed) var(--anim-ease);
   }
 
-  .sidebar-right {
-    left: auto;
-    right: 0;
-    transform: translateX(120%);
-  }
-
   .sidebar-left.open {
     transform: translateX(0);
   }
@@ -363,28 +363,30 @@ body {
 /* Glass Select Dropdown */
 .glass-select {
   width: 100%;
-  padding: 10px 12px;
-  background: var(--glass-bg);
+  padding: 9px 32px 9px 12px;
+  background-color: rgba(255, 255, 255, 0.08);
   color: var(--theme-text);
-  border: 1px solid var(--glass-border);
-  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
   font-family: inherit;
-  font-size: 0.95rem;
+  font-size: 0.86rem;
+  font-weight: 500;
   appearance: none;
   outline: none;
   cursor: pointer;
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
-  transition: border-color var(--anim-speed);
+  transition: border-color var(--anim-speed), background-color var(--anim-speed);
   /* Custom Caret */
   background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2398ff98%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
   background-repeat: no-repeat;
-  background-position: right 1px top 10%;
-  background-size: 2px auto;
-  background-color: black;
+  background-position: right 12px center;
+  background-size: 10px auto;
 }
 
 [data-theme="light"] .glass-select {
+  background-color: rgba(255, 255, 255, 0.55);
+  border-color: rgba(0, 0, 0, 0.14);
   /* Darker caret for light mode */
   background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23228b22%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
 }
