@@ -207,12 +207,12 @@ function ChannelListPanel({
               colors={dropletColors}
               size="sm"
               frame={true}
-              particleCount={ecoMode ? 0 : 10}
-              spread={40}
-              animationTime={ecoMode ? 120 : 460}
-              timeVariance={ecoMode ? 0 : 180}
+              particleCount={ecoMode ? 0 : isTouchDevice ? 6 : 10}
+              spread={isTouchDevice ? 24 : 40}
+              animationTime={ecoMode ? 120 : isTouchDevice ? 320 : 460}
+              timeVariance={ecoMode ? 0 : isTouchDevice ? 100 : 180}
               gooeyness={0.5}
-              wobble={ecoMode ? 0 : 0.4}
+              wobble={ecoMode ? 0 : isTouchDevice ? 0.25 : 0.4}
               hoverEffect={false}
               className="category-gooey-nav"
             />
@@ -259,12 +259,12 @@ function ChannelListPanel({
             colors={dropletColors}
             size="sm"
             frame={false}
-            particleCount={ecoMode ? 0 : 10}
-            spread={36}
-            animationTime={ecoMode ? 120 : 450}
-            timeVariance={ecoMode ? 0 : 180}
+            particleCount={ecoMode ? 0 : isTouchDevice ? 6 : 10}
+            spread={isTouchDevice ? 24 : 36}
+            animationTime={ecoMode ? 120 : isTouchDevice ? 320 : 450}
+            timeVariance={ecoMode ? 0 : isTouchDevice ? 100 : 180}
             gooeyness={0.48}
-            wobble={ecoMode ? 0 : 0.4}
+            wobble={ecoMode ? 0 : isTouchDevice ? 0.25 : 0.4}
             hoverEffect={false}
             className="channel-gooey-nav"
           />
@@ -310,15 +310,15 @@ function ChannelListPanel({
         height="100%"
         borderRadius={22}
         borderWidth={0.06}
-        blur={12}
-        displace={0.35}
+        blur={10}
+        displace={0}
         distortionScale={-140}
         redOffset={0}
         greenOffset={8}
         blueOffset={16}
         backgroundOpacity={0.14}
-        saturation={1.25}
-        refraction={!ecoMode}
+        saturation={1.2}
+        refraction={!ecoMode && !isTouchDevice}
         className="panel-glass-surface"
       >
         <div className="panel-shell">
@@ -354,12 +354,12 @@ function ChannelListPanel({
               colors={dropletColors}
               size="sm"
               frame={true}
-              particleCount={ecoMode ? 0 : 10}
-              spread={38}
-              animationTime={ecoMode ? 120 : 450}
-              timeVariance={ecoMode ? 0 : 180}
+              particleCount={ecoMode ? 0 : isTouchDevice ? 6 : 10}
+              spread={isTouchDevice ? 24 : 38}
+              animationTime={ecoMode ? 120 : isTouchDevice ? 320 : 450}
+              timeVariance={ecoMode ? 0 : isTouchDevice ? 100 : 180}
               gooeyness={0.55}
-              wobble={ecoMode ? 0 : 0.4}
+              wobble={ecoMode ? 0 : isTouchDevice ? 0.25 : 0.4}
               hoverEffect={!ecoMode && !isTouchDevice}
               className="filter-gooey-nav"
             />

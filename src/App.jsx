@@ -11,6 +11,26 @@ import StaggeredMenu from './components/StaggeredMenu';
 const DevLanyardModal = lazy(() => import('./components/DevLanyardModal'));
 
 const FAVORITES_KEY = 'leaf-tv-favorites';
+
+function shallowEqualObj(a, b) {
+  if (a === b) return true;
+  if (!a || !b) return false;
+  const keysA = Object.keys(a);
+  const keysB = Object.keys(b);
+  if (keysA.length !== keysB.length) return false;
+  for (const k of keysA) {
+    if (a[k] !== b[k]) return false;
+  }
+  return true;
+}
+
+function tracksEqual(a = [], b = []) {
+  if (a.length !== b.length) return false;
+  for (let i = 0; i < a.length; i++) {
+    if (a[i].id !== b[i].id || a[i].name !== b[i].name) return false;
+  }
+  return true;
+}
 const LANG_DISPLAY_MAP = {
   en: 'English',
   es: 'Spanish',
@@ -117,14 +137,34 @@ export default function App() {
         playbackInfo: nextInfo
       }) => {
         if (cancelled) return;
-        setPlaybackInfo(nextInfo || {});
-        setStreamMeta({
-          hasTracks: true,
-          audioTracks: audioTracks || [],
-          qualities: qualities || [],
-          activeAudioId: activeAudioId ?? -1,
-          activeQualityId: activeQualityId ?? -1,
-          currentQuality: currentQuality || 'auto'
+        const safeInfo = nextInfo || {};
+        setPlaybackInfo(prev => (shallowEqualObj(prev, safeInfo) ? prev : safeInfo));
+
+        const nextAudio = audioTracks || [];
+        const nextQualities = qualities || [];
+        const nextAudioId = activeAudioId ?? -1;
+        const nextQualityId = activeQualityId ?? -1;
+        const nextCurrentQuality = currentQuality || 'auto';
+
+        setStreamMeta(prev => {
+          if (
+            prev.hasTracks &&
+            prev.activeAudioId === nextAudioId &&
+            prev.activeQualityId === nextQualityId &&
+            prev.currentQuality === nextCurrentQuality &&
+            tracksEqual(prev.audioTracks, nextAudio) &&
+            tracksEqual(prev.qualities, nextQualities)
+          ) {
+            return prev;
+          }
+          return {
+            hasTracks: true,
+            audioTracks: nextAudio,
+            qualities: nextQualities,
+            activeAudioId: nextAudioId,
+            activeQualityId: nextQualityId,
+            currentQuality: nextCurrentQuality
+          };
         });
       };
 
@@ -481,14 +521,14 @@ export default function App() {
             stagger={260}
             clickBurst={!ecoMode}
             burstStrength={0.6}
-            pointerRepel={ecoMode ? 0 : 18}
+            pointerRepel={ecoMode || isTouchDevice ? 0 : 18}
             repelRadius={46}
-            idleDrift={ecoMode ? 0 : 0.35}
+            idleDrift={0}
             trigger="mount"
             fontSize="1.5rem"
             fontWeight={800}
             fontFamily="inherit"
-            glow={!ecoMode}
+            glow={!ecoMode && !isTouchDevice}
           />
         </div>
 
@@ -573,6 +613,7 @@ export default function App() {
             onToggleFavorite={handleToggleFavorite}
             playbackInfo={playbackInfo}
             ecoMode={ecoMode}
+            isTouchDevice={isTouchDevice}
           />
         </div>
       </main>

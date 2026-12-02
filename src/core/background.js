@@ -7,8 +7,11 @@
  *  - Animation enabled/disabled toggle persisted in localStorage
  */
 
-// Number of leaf particles. Keep low for mobile safety.
-const LEAF_COUNT = 18;
+// Number of leaf particles. Lower on mobile for smooth 60fps compositing.
+const isMobileViewport = () =>
+  typeof window !== 'undefined' &&
+  window.matchMedia?.('(max-width: 768px), (hover: none) and (pointer: coarse)').matches;
+const LEAF_COUNT = isMobileViewport() ? 8 : 18;
 
 // Leaf colour palette — greens + warm ambers for variety
 const LEAF_COLORS = [

@@ -16,6 +16,7 @@
   width: 100%;
   height: 100%;
   pointer-events: none;
+  contain: strict;
 }
 
 /* ── 1. Background Image ──────────────────────────────────── */
@@ -74,9 +75,8 @@
   width: var(--leaf-w, 18px);
   height: var(--leaf-h, 18px);
   opacity: 0;
-  animation:
-    leaf-fall var(--leaf-dur, 12s) var(--leaf-delay, 0s) linear infinite,
-    leaf-sway var(--sway-dur, 4s) var(--leaf-delay, 0s) ease-in-out infinite alternate;
+  contain: layout style;
+  animation: leaf-fall var(--leaf-dur, 12s) var(--leaf-delay, 0s) linear infinite;
   will-change: transform, opacity;
 }
 
@@ -89,27 +89,34 @@
   background: var(--leaf-color, rgba(152, 255, 152, 0.55));
   border-radius: 0% 100% 0% 100% / 0% 100% 0% 100%;
   transform: rotate(var(--leaf-rot, 30deg));
+  animation: leaf-sway var(--sway-dur, 4s) var(--leaf-delay, 0s) ease-in-out infinite alternate;
+  will-change: transform;
   box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.15);
 }
 
 /* Different shape variant (rounder) for odd leaves */
 .leaf-particle.round::before {
   border-radius: 50% 10% 50% 10% / 50% 10% 50% 10%;
-  transform: rotate(var(--leaf-rot, -20deg));
+  animation-name: leaf-sway-round;
 }
 
 /* Fall animation — pure vertical drop with slight horizontal drift */
 @keyframes leaf-fall {
-  0%   { transform: translateY(-60px) translateX(0px) rotate(0deg); opacity: 0; }
+  0%   { transform: translate3d(0px, -60px, 0) rotate(0deg); opacity: 0; }
   5%   { opacity: var(--leaf-max-opacity, 0.7); }
   90%  { opacity: var(--leaf-max-opacity, 0.7); }
-  100% { transform: translateY(110vh) translateX(var(--leaf-drift, 40px)) rotate(var(--leaf-spin, 360deg)); opacity: 0; }
+  100% { transform: translate3d(var(--leaf-drift, 40px), 110vh, 0) rotate(var(--leaf-spin, 360deg)); opacity: 0; }
 }
 
-/* Sway animation — gentle side-to-side pendulum */
+/* Sway animation — GPU-only transform pendulum (zero layout reflow) */
 @keyframes leaf-sway {
-  0%   { margin-left: 0; }
-  100% { margin-left: var(--sway-amount, 30px); }
+  0%   { transform: translate3d(0, 0, 0) rotate(var(--leaf-rot, 30deg)); }
+  100% { transform: translate3d(var(--sway-amount, 30px), 0, 0) rotate(calc(var(--leaf-rot, 30deg) + 18deg)); }
+}
+
+@keyframes leaf-sway-round {
+  0%   { transform: translate3d(0, 0, 0) rotate(var(--leaf-rot, -20deg)); }
+  100% { transform: translate3d(var(--sway-amount, 30px), 0, 0) rotate(calc(var(--leaf-rot, -20deg) - 18deg)); }
 }
 
 /* ── Disabled state ───────────────────────────────────────── */
@@ -127,15 +134,16 @@
 
 /* ── Mobile performance guard ─────────────────────────────── */
 @media (max-width: 768px) {
-  /* Reduce blur amount on mobile — cheaper to composite */
+  /* Skip full-screen CSS blur filter on mobile — cheaper to composite */
   .bg-image-layer {
-    filter: blur(1px) brightness(0.85);
-    transform: scale(1.02);
+    filter: brightness(0.84);
+    transform: none;
+    will-change: auto;
   }
 
   /* Halve particle opacity on mobile for visual lightness */
   .leaf-particle {
-    --leaf-max-opacity: 0.45;
+    --leaf-max-opacity: 0.42;
   }
 }
 

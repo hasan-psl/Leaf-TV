@@ -20,7 +20,8 @@ function NowPlayingBar({
   isFavorite,
   onToggleFavorite,
   playbackInfo,
-  ecoMode
+  ecoMode,
+  isTouchDevice = false
 }) {
   const resolution = playbackInfo?.resolution || '—';
   const fps = playbackInfo?.fps
@@ -42,15 +43,15 @@ function NowPlayingBar({
         height="auto"
         borderRadius={20}
         borderWidth={0.05}
-        blur={12}
-        displace={0.35}
+        blur={10}
+        displace={0}
         distortionScale={-130}
         redOffset={0}
         greenOffset={8}
         blueOffset={16}
         backgroundOpacity={0.14}
-        saturation={1.25}
-        refraction={!ecoMode}
+        saturation={1.2}
+        refraction={!ecoMode && !isTouchDevice}
         className={`panel-glass-surface now-playing-bar-glass ${isFavorite ? 'is-favorite' : ''}`}
       >
         <div className="now-playing-bar">

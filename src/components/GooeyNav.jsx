@@ -749,6 +749,7 @@ const GooeyNav = ({
     };
 
     const onOver = event => {
+      if (!settingsRef.current.hoverEffect) return;
       const item = event.target.closest('[data-gooey-index]');
       if (!item || !list.contains(item)) return;
       const index = Number(item.dataset.gooeyIndex);

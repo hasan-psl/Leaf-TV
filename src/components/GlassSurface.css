@@ -166,3 +166,13 @@
   outline: 2px solid light-dark(#007aff, #0a84ff);
   outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+  .glass-surface--fallback {
+    -webkit-backdrop-filter: blur(8px) saturate(1.15);
+    backdrop-filter: blur(8px) saturate(1.15);
+    box-shadow:
+      inset 0 1px 0 0 light-dark(hsl(0 0% 100% / 0.55), hsl(0 0% 100% / 0.2)),
+      0 4px 16px rgba(17, 17, 26, 0.14);
+  }
+}

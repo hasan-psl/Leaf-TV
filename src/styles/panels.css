@@ -16,6 +16,7 @@
 /* Subtle botanical tint overlay over GlassSurface in dark & light themes */
 .panel-glass-surface {
   background: rgba(13, 15, 23, 0.42);
+  contain: layout style;
 }
 
 [data-theme="light"] .panel-glass-surface {
