@@ -59,6 +59,10 @@ export default function App() {
   const [leftOpenMobile, setLeftOpenMobile] = useState(false);
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [lanyardOpen, setLanyardOpen] = useState(false);
+  const [isTouchDevice, setIsTouchDevice] = useState(() =>
+    typeof window !== 'undefined' &&
+    window.matchMedia?.('(hover: none) and (pointer: coarse)').matches
+  );
 
   const playerRef = useRef(null);
   const channelsRef = useRef([]);
@@ -235,7 +239,15 @@ export default function App() {
       attributes: true,
       attributeFilter: ['data-theme']
     });
-    return () => observer.disconnect();
+
+    const touchQuery = window.matchMedia?.('(hover: none) and (pointer: coarse)');
+    const syncTouch = e => setIsTouchDevice(e.matches);
+    touchQuery?.addEventListener?.('change', syncTouch);
+
+    return () => {
+      observer.disconnect();
+      touchQuery?.removeEventListener?.('change', syncTouch);
+    };
   }, []);
 
   // Keep active channel scrolled into view on channel surf
@@ -482,7 +494,7 @@ export default function App() {
 
         <NavClock />
 
-        <div className="navbar-controls" style={{ flex: 1, justifyContent: 'flex-end' }}>
+        <div className="navbar-controls">
           <input
             type="text"
             className="search-input"
@@ -491,37 +503,48 @@ export default function App() {
             onChange={e => setSearchQuery(e.target.value)}
             aria-label="Search channels"
           />
-          <button
-            type="button"
-            className="glass-button"
-            id="theme-toggle"
-            onClick={handleThemeToggle}
-          >
-            Theme: {themeBadge}
-          </button>
-          <button
-            ref={optionsBtnRef}
-            type="button"
-            className={`glass-button options-toggle-btn ${optionsOpen ? 'is-open' : ''}`}
-            id="options-toggle"
-            aria-label={optionsOpen ? 'Close options' : 'Open options'}
-            aria-expanded={optionsOpen}
-            aria-controls="staggered-menu-panel"
-            onClick={() => {
-              setOptionsOpen(prev => !prev);
-              setLeftOpenMobile(false);
-            }}
-          >
-            <span>{optionsOpen ? 'Close' : 'Options'}</span>
-            <span className={`sm-icon ${optionsOpen ? 'is-open' : ''}`} aria-hidden="true">
-              <span className="sm-icon-line" />
-              <span className="sm-icon-line sm-icon-line-v" />
-            </span>
-          </button>
+          <div className="navbar-actions">
+            <button
+              type="button"
+              className="glass-button"
+              id="theme-toggle"
+              onClick={handleThemeToggle}
+            >
+              Theme: {themeBadge}
+            </button>
+            <button
+              ref={optionsBtnRef}
+              type="button"
+              className={`glass-button options-toggle-btn ${optionsOpen ? 'is-open' : ''}`}
+              id="options-toggle"
+              aria-label={optionsOpen ? 'Close options' : 'Open options'}
+              aria-expanded={optionsOpen}
+              aria-controls="staggered-menu-panel"
+              onClick={() => {
+                setOptionsOpen(prev => !prev);
+                setLeftOpenMobile(false);
+              }}
+            >
+              <span>{optionsOpen ? 'Close' : 'Options'}</span>
+              <span className={`sm-icon ${optionsOpen ? 'is-open' : ''}`} aria-hidden="true">
+                <span className="sm-icon-line" />
+                <span className="sm-icon-line sm-icon-line-v" />
+              </span>
+            </button>
+          </div>
         </div>
       </header>
 
       <main className="main-layout">
+        {leftOpenMobile && (
+          <button
+            type="button"
+            className="mobile-drawer-backdrop"
+            aria-label="Close channel drawer"
+            onClick={handleCloseLeftMobile}
+          />
+        )}
+
         <ChannelListPanel
           grouped={grouped}
           totalCount={channels.length}
@@ -533,13 +556,14 @@ export default function App() {
           onToggleFavorite={handleToggleFavorite}
           theme={resolvedTheme}
           ecoMode={ecoMode}
+          isTouchDevice={isTouchDevice}
           isOpenMobile={leftOpenMobile}
           onCloseMobile={handleCloseLeftMobile}
         />
 
         <div className="player-column">
           <div className="player-container" id="player-container">
-            <video id="video" controls autoPlay />
+            <video id="video" controls autoPlay playsInline />
             <div id="player-error-overlay" className="player-error-overlay" style={{ display: 'none' }} />
           </div>
 
@@ -590,6 +614,7 @@ export default function App() {
         <Suspense fallback={null}>
           <DevLanyardModal
             open={lanyardOpen}
+            isMobile={isTouchDevice}
             onClose={() => setLanyardOpen(false)}
           />
         </Suspense>

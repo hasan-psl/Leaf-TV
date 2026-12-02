@@ -126,6 +126,12 @@
 
 @media (max-width: 768px) {
   .panel-mobile-close {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) and (max-height: 540px) {
+  .panel-mobile-close {
     display: inline-flex;
   }
 }
@@ -997,17 +1003,89 @@
 }
 
 @media (max-width: 768px) {
+  .panel-header {
+    padding: 10px 12px 8px;
+    gap: 8px;
+  }
+
+  .category-section {
+    padding: 7px 12px;
+  }
+
+  .category-gooey-wrap {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .category-gooey-wrap::-webkit-scrollbar {
+    display: none;
+  }
+
+  .category-gooey-nav,
+  .category-gooey-nav .gooey-nav__stage {
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+  }
+
+  .category-gooey-nav .gooey-nav__list {
+    flex-wrap: nowrap;
+  }
+
+  .category-gooey-nav .gooey-nav__link {
+    padding: 6px 12px;
+    font-size: 0.75rem;
+  }
+
+  .panel-scroll {
+    padding: 8px 10px 14px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .channel-gooey-nav .gooey-nav__link,
+  .channel-unmatched-btn {
+    min-height: 44px;
+    padding: 7px 10px;
+  }
+
+  .gooey-channel-fav {
+    width: 34px;
+    height: 34px;
+    opacity: 0.85;
+  }
+
   .now-playing-bar-glass > .glass-surface__content {
-    padding: 10px 12px;
+    padding: 9px 12px;
   }
 
   .now-playing-bar {
-    gap: 10px;
+    gap: 8px;
+  }
+
+  .now-playing-bar-channel {
+    flex: 1 1 100%;
   }
 
   .now-playing-bar-telemetry {
     width: 100%;
     justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+
+  .now-playing-bar-telemetry::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bar-primary-stats,
+  .bar-extra-stats {
+    flex-shrink: 0;
+    flex-wrap: nowrap;
   }
 }
 
@@ -1092,12 +1170,14 @@
 
 .dev-lanyard-hud {
   position: fixed;
-  bottom: 20px;
+  bottom: max(18px, env(safe-area-inset-bottom));
   left: 50%;
   transform: translateX(-50%);
+  width: calc(100% - 24px);
+  max-width: 560px;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
   justify-content: center;
   pointer-events: none;
@@ -1116,6 +1196,15 @@
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .dev-lanyard-hint {
+    white-space: normal;
+    text-align: center;
+    font-size: 0.7rem;
+    line-height: 1.35;
+  }
 }
 
 .dev-lanyard-github {

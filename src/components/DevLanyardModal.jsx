@@ -8,7 +8,7 @@ const POPOUT_DURATION_MS = 260;
  * Full-screen 3D developer badge popup overlay using React Bits <Lanyard />.
  * Clicking anywhere outside the lanyard triggers a smooth pop-out dismiss.
  */
-export default function DevLanyardModal({ open, onClose }) {
+export default function DevLanyardModal({ open, isMobile = false, onClose }) {
   const [closing, setClosing] = useState(false);
 
   const art = useMemo(() => (open ? getDevCardArt() : null), [open]);
@@ -53,9 +53,9 @@ export default function DevLanyardModal({ open, onClose }) {
           orientation="portrait"
           finish="holographic"
           cornerRadius={0.32}
-          size={0.56}
+          size={isMobile ? 0.52 : 0.56}
           anchor="center"
-          strapLength={0.44}
+          strapLength={isMobile ? 0.36 : 0.44}
           strapWidth={0.7}
           metal="silver"
           gravity={1}
@@ -71,7 +71,9 @@ export default function DevLanyardModal({ open, onClose }) {
 
       <div className="dev-lanyard-hud">
         <span className="dev-lanyard-hint">
-          Drag &amp; stretch • Click card to flip • Click outside to dismiss
+          {isMobile
+            ? 'Drag & stretch • Tap card to flip • Tap outside to close'
+            : 'Drag & stretch • Click card to flip • Click outside to dismiss'}
         </span>
         <a
           href="https://github.com/hasan-psl"

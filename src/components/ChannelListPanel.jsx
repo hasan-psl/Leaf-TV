@@ -24,6 +24,7 @@ function ChannelListPanel({
   onToggleFavorite,
   theme = 'dark',
   ecoMode,
+  isTouchDevice = false,
   isOpenMobile,
   onCloseMobile
 }) {
@@ -359,7 +360,7 @@ function ChannelListPanel({
               timeVariance={ecoMode ? 0 : 180}
               gooeyness={0.55}
               wobble={ecoMode ? 0 : 0.4}
-              hoverEffect={!ecoMode}
+              hoverEffect={!ecoMode && !isTouchDevice}
               className="filter-gooey-nav"
             />
 
@@ -381,7 +382,7 @@ function ChannelListPanel({
           </div>
 
           <div className="panel-interactive-area">
-            {!ecoMode ? (
+            {!ecoMode && !isTouchDevice ? (
               <FluidGlass
                 text=""
                 background="transparent"
