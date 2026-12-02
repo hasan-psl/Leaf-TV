@@ -890,7 +890,17 @@ const Lanyard = ({
       !reducedMotion &&
       typeof navigator !== 'undefined' &&
       typeof navigator.vibrate === 'function';
-    const hapticState = { lastStretchTick: 0, lastNotch: 0, maxStretch: 0 };
+    const hapticState = {
+      lastStretchTick: 0,
+      stretchActive: false,
+      prevStretch: 0,
+      maxStretch: 0,
+      reboundArmed: false,
+      reboundBounces: 0,
+      rising: false,
+      peakStretch: 0,
+      lastBounceAt: 0
+    };
     const buzz = pattern => {
       if (!settingsRef.current.haptics || !canVibrate) return;
       try {
@@ -1160,23 +1170,67 @@ const Lanyard = ({
         placeHanging(sim, layout, false);
       }
 
-      // Sync mobile vibration tension ticks with strap stretch & elasticity during drag
-      if (sim.grab && settingsRef.current.haptics && canVibrate) {
+      // Sync mobile vibration with real-time strap stretch & post-release bounces
+      if (settingsRef.current.haptics && canVibrate) {
         let currentLen = 0;
         for (let i = 0; i < JOINTS; i++) currentLen += sim.lengths[i];
         const restLen = sim.rest * JOINTS;
         const stretchRatio = Math.max(0, (currentLen - restLen) / Math.max(0.01, restLen));
-        hapticState.maxStretch = Math.max(hapticState.maxStretch, stretchRatio);
-        const notch = Math.floor(stretchRatio / 0.075);
-        if (notch > 0 && notch !== hapticState.lastNotch && now - hapticState.lastStretchTick > 44) {
-          hapticState.lastNotch = notch;
-          hapticState.lastStretchTick = now;
-          const e = clamp(settingsRef.current.elasticity, 0, 1);
-          const ms = Math.round(clamp(6 + 14 * e * clamp(stretchRatio * 2.4, 0.25, 1), 6, 22));
-          buzz(ms);
-        } else if (notch === 0) {
-          hapticState.lastNotch = 0;
+        const stretchVel = Math.abs(stretchRatio - hapticState.prevStretch) / Math.max(0.004, dt);
+
+        if (sim.grab) {
+          hapticState.maxStretch = Math.max(hapticState.maxStretch, stretchRatio);
+          if (stretchRatio > 0.008 && stretchVel > 0.018) {
+            if (now - hapticState.lastStretchTick >= 28) {
+              hapticState.lastStretchTick = now;
+              hapticState.stretchActive = true;
+              const e = clamp(settingsRef.current.elasticity, 0, 1);
+              const tension = clamp(stretchRatio * 3.2 + stretchVel * 0.22, 0, 1);
+              const freq = mix(100, 300, clamp(tension * (0.65 + 0.35 * e), 0, 1));
+              const period = 1000 / freq;
+              const onMs = tension > 0.55 ? 2 : 1;
+              const offMs = Math.max(2, Math.round(period - onMs));
+              const cycles = Math.max(2, Math.min(10, Math.round(32 / (onMs + offMs))));
+              const pattern = [];
+              for (let c = 0; c < cycles; c++) {
+                pattern.push(onMs);
+                if (c < cycles - 1) pattern.push(offMs);
+              }
+              buzz(pattern);
+            }
+          } else if (hapticState.stretchActive) {
+            hapticState.stretchActive = false;
+            buzz(0);
+          }
+        } else if (hapticState.reboundArmed) {
+          // Detect each real elastic bounce peak in the physics simulation (< 5ms micro-tap)
+          if (stretchRatio > hapticState.prevStretch + 0.0005) {
+            hapticState.rising = true;
+            hapticState.peakStretch = Math.max(hapticState.peakStretch, stretchRatio);
+          } else if (hapticState.rising && stretchRatio < hapticState.prevStretch - 0.0003) {
+            hapticState.rising = false;
+            if (hapticState.peakStretch > 0.0035 && now - hapticState.lastBounceAt > 65) {
+              const e = clamp(settingsRef.current.elasticity, 0, 1);
+              const tapMs = clamp(
+                Math.round(1 + 3 * clamp(hapticState.peakStretch * 9, 0, 1) * (0.5 + 0.5 * e)),
+                1,
+                4
+              );
+              buzz(tapMs);
+              hapticState.lastBounceAt = now;
+              hapticState.reboundBounces += 1;
+            }
+            hapticState.peakStretch = 0;
+            if (hapticState.reboundBounces >= 6) {
+              hapticState.reboundArmed = false;
+            }
+          }
+          if (sim.calm > 0.4) {
+            hapticState.reboundArmed = false;
+          }
         }
+
+        hapticState.prevStretch = stretchRatio;
       }
 
       render();
@@ -1233,7 +1287,7 @@ const Lanyard = ({
       }
       sim.turn = sim.turn === 0 ? Math.PI * direction : 0;
       body.angular.addScaledVector(up, FLIP_SPIN * direction);
-      buzz([10, 24, 14]);
+      buzz(4);
     };
 
     const onPointerDown = event => {
@@ -1248,9 +1302,13 @@ const Lanyard = ({
       }
       missPress = null;
       if (!settingsRef.current.interactive) return;
-      hapticState.lastNotch = 0;
       hapticState.maxStretch = 0;
-      buzz(10);
+      hapticState.stretchActive = false;
+      hapticState.reboundArmed = false;
+      hapticState.reboundBounces = 0;
+      hapticState.rising = false;
+      hapticState.peakStretch = 0;
+      buzz(3);
       sim.grab = {
         local: hit.point.clone().sub(sim.body.position).applyQuaternion(sim.body.quaternion.clone().invert()),
         rotation: sim.body.quaternion.clone(),
@@ -1290,30 +1348,24 @@ const Lanyard = ({
       }
       if (!sim.grab) return;
       sim.grab = null;
+      if (hapticState.stretchActive) {
+        hapticState.stretchActive = false;
+        buzz(0);
+      }
       const isFlipTap = press && event.type === 'pointerup' && performance.now() - press.time < 450;
       if (isFlipTap) {
         flip(press.point);
-      } else if (hapticState.maxStretch > 0.04) {
-        // Decaying elastic rebound vibration synced to elasticity & damping
-        const s = settingsRef.current;
-        const e = clamp(s.elasticity, 0, 1);
-        const d = clamp(s.damping, 0, 1);
-        const intensity = clamp(hapticState.maxStretch * 2.5, 0.25, 1);
-        const firstThump = Math.round((14 + 22 * e) * intensity);
-        const bounceGap = Math.round(mix(58, 28, e));
-        const bounces = d < 0.35 ? 3 : d < 0.7 ? 2 : 1;
-        const pattern = [firstThump];
-        let amp = firstThump;
-        const decay = mix(0.72, 0.42, d);
-        for (let b = 0; b < bounces; b++) {
-          amp = Math.round(amp * decay);
-          if (amp < 5) break;
-          pattern.push(Math.round(bounceGap * (1 + b * 0.22)), amp);
-        }
-        buzz(pattern);
+      } else if (hapticState.maxStretch > 0.025) {
+        // Arm real-time per-bounce micro-taps (< 5ms) and give a crisp initial snap
+        const e = clamp(settingsRef.current.elasticity, 0, 1);
+        buzz(clamp(Math.round(2 + 2 * e), 2, 4));
+        hapticState.reboundArmed = true;
+        hapticState.reboundBounces = 0;
+        hapticState.rising = false;
+        hapticState.peakStretch = 0;
+        hapticState.lastBounceAt = performance.now();
       }
       hapticState.maxStretch = 0;
-      hapticState.lastNotch = 0;
       press = null;
       canvas.releasePointerCapture?.(event.pointerId);
       setCursor(hovering && event.pointerType !== 'touch' ? 'grab' : '');

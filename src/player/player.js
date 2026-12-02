@@ -51,7 +51,7 @@ export class PlayerSystem {
 
   // ─── Load ─────────────────────────────────────────────────────────────────
 
-  async loadStream(url) {
+  async loadStream(url, options = {}) {
     if (!this.videoElement) return;
 
     this.hideErrorOverlay();
@@ -62,7 +62,7 @@ export class PlayerSystem {
 
     // Route by URL type
     if (this._isDashUrl(streamUrl)) {
-      this._loadDash(streamUrl);
+      this._loadDash(streamUrl, options);
     } else if (this._isTsUrl(streamUrl)) {
       this._loadMpegTs(streamUrl);
     } else {
@@ -143,7 +143,24 @@ export class PlayerSystem {
 
   // ─── dash.js engine ───────────────────────────────────────────────────────
 
-  _loadDash(url) {
+  _hexToClearKeyBase64(hex) {
+    const clean = String(hex).trim().replace(/^0x/i, '');
+    const pairs = clean.match(/[0-9a-f]{2}/gi);
+    if (!pairs) return clean;
+    const raw = pairs.map((a) => String.fromCharCode(parseInt(a, 16))).join('');
+    return btoa(raw).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  _buildClearKeysMap(keysHex) {
+    const clearkeys = {};
+    for (const [kidHex, keyHex] of Object.entries(keysHex || {})) {
+      if (!kidHex || !keyHex) continue;
+      clearkeys[this._hexToClearKeyBase64(kidHex)] = this._hexToClearKeyBase64(keyHex);
+    }
+    return clearkeys;
+  }
+
+  _loadDash(url, options = {}) {
     this.dash = MediaPlayer().create();
 
     this.dash.updateSettings({
@@ -154,38 +171,46 @@ export class PlayerSystem {
 
     this.dash.initialize(this.videoElement, null, true);
 
+    let keysHex = options?.clearkeys ? { ...options.clearkeys } : null;
+
     // Check for clearkey in URL query parameter `ck=`
     try {
-      const urlObj = new URL(url);
+      const urlObj = new URL(url, window.location.href);
       const ckParam = urlObj.searchParams.get('ck');
       if (ckParam) {
-        // ckParam is usually base64 encoded JSON of { hexKid: hexKey, ... }
-        // The btoa might fail if not properly padded, so we use atob safely
         const decoded = atob(ckParam);
-        const keysHex = JSON.parse(decoded);
-
-        const clearkeys = {};
-        for (const [kidHex, keyHex] of Object.entries(keysHex)) {
-          const kidB64 = btoa(kidHex.match(/\w{2}/g).map(a => String.fromCharCode(parseInt(a, 16))).join('')).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-          const keyB64 = btoa(keyHex.match(/\w{2}/g).map(a => String.fromCharCode(parseInt(a, 16))).join('')).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-          clearkeys[kidB64] = keyB64;
-        }
-
-        this.dash.setProtectionData({
-          'org.w3.clearkey': {
-            serverURL: 'data:text/plain,dummy', // Fallback to prevent No license server URL error
-            clearkeys: clearkeys,
-            priority: 0
-          }
-        });
+        const urlKeysHex = JSON.parse(decoded);
+        keysHex = { ...(keysHex || {}), ...urlKeysHex };
 
         // Remove the ck param so the player doesn't send it to the server
         urlObj.searchParams.delete('ck');
         url = urlObj.toString();
-        console.log('[Player] DASH ClearKey configured');
       }
     } catch(e) {
       console.warn('[Player] Failed to parse ClearKey from URL', e);
+    }
+
+    if (keysHex && Object.keys(keysHex).length > 0) {
+      const clearkeys = this._buildClearKeysMap(keysHex);
+      if (Object.keys(clearkeys).length > 0) {
+        this.dash.setProtectionData({
+          'org.w3.clearkey': {
+            serverURL: 'data:text/plain,dummy', // Fallback to prevent No license server URL error
+            clearkeys,
+            priority: 0
+          }
+        });
+        console.log('[Player] DASH ClearKey configured');
+      }
+    }
+
+    if (options?.drm?.widevineLicenseUrl) {
+      this.dash.setProtectionData({
+        'com.widevine.alpha': {
+          serverURL: options.drm.widevineLicenseUrl,
+          priority: 0
+        }
+      });
     }
 
     this.dash.attachSource(url);

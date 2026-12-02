@@ -11,6 +11,8 @@ import StaggeredMenu from './components/StaggeredMenu';
 const DevLanyardModal = lazy(() => import('./components/DevLanyardModal'));
 
 const FAVORITES_KEY = 'leaf-tv-favorites';
+const PLAYLIST_ONLINE_KEY = 'leaf-tv-online-playlist';
+const CUSTOM_PLAYLIST_KEY = 'leaf-tv-custom-playlist';
 
 function shallowEqualObj(a, b) {
   if (a === b) return true;
@@ -52,6 +54,32 @@ function loadSavedFavorites() {
   }
 }
 
+function loadOnlinePlaylistPref() {
+  try {
+    return localStorage.getItem(PLAYLIST_ONLINE_KEY) !== 'false';
+  } catch {
+    return true;
+  }
+}
+
+function loadSavedCustomPlaylist() {
+  try {
+    const raw = localStorage.getItem(CUSTOM_PLAYLIST_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && Array.isArray(parsed.channels) && parsed.channels.length > 0 && parsed.grouped) {
+      return parsed;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function formatLoadedPlaylistStatus(name, count) {
+  return `${name} loaded with ${count} ${count === 1 ? 'channel' : 'channels'}`;
+}
+
 export default function App() {
   const [channels, setChannels] = useState([]);
   const [grouped, setGrouped] = useState({});
@@ -75,6 +103,14 @@ export default function App() {
   );
   const [ecoMode, setEcoMode] = useState(themeController.ecoMode);
   const [bgAnimEnabled, setBgAnimEnabled] = useState(backgroundSystem.isAnimationEnabled);
+  const [useOnlinePlaylist, setUseOnlinePlaylist] = useState(loadOnlinePlaylistPref);
+  const [customPlaylist, setCustomPlaylist] = useState(loadSavedCustomPlaylist);
+  const [playlistStatus, setPlaylistStatus] = useState(() => {
+    const saved = loadSavedCustomPlaylist();
+    return saved
+      ? formatLoadedPlaylistStatus(saved.name, saved.channels.length)
+      : 'No playlist loaded';
+  });
 
   const [leftOpenMobile, setLeftOpenMobile] = useState(false);
   const [optionsOpen, setOptionsOpen] = useState(false);
@@ -85,10 +121,18 @@ export default function App() {
   );
 
   const playerRef = useRef(null);
+  const playlistLoaderRef = useRef(null);
+  const playlistParserRef = useRef(null);
+  const playlistFileInputRef = useRef(null);
   const channelsRef = useRef([]);
   const activeChannelRef = useRef(null);
   const loadTimerRef = useRef(null);
   const optionsBtnRef = useRef(null);
+  const useOnlinePlaylistRef = useRef(useOnlinePlaylist);
+  const customPlaylistRef = useRef(customPlaylist);
+
+  useOnlinePlaylistRef.current = useOnlinePlaylist;
+  customPlaylistRef.current = customPlaylist;
 
   channelsRef.current = channels;
   activeChannelRef.current = activeChannel;
@@ -109,8 +153,41 @@ export default function App() {
     // Yield briefly so GooeyNav paints its initial animation frames before heavy stream teardown/MSE init
     clearTimeout(loadTimerRef.current);
     loadTimerRef.current = setTimeout(() => {
-      playerRef.current?.loadStream(channel.streamUrl);
+      playerRef.current?.loadStream(channel.streamUrl, {
+        clearkeys: channel.clearkeys,
+        drm: channel.drm
+      });
     }, 60);
+  }, []);
+
+  const applyPlaylistData = useCallback((loadedChannels = [], loadedGrouped = {}) => {
+    setChannels(loadedChannels);
+    setGrouped(loadedGrouped);
+    setSearchQuery('');
+    setPlaybackInfo({});
+    setStreamMeta({
+      hasTracks: false,
+      audioTracks: [],
+      qualities: [],
+      activeAudioId: -1,
+      activeQualityId: -1,
+      currentQuality: 'auto'
+    });
+
+    if (loadedChannels.length > 0) {
+      const first = loadedChannels[0];
+      setActiveChannel(first);
+      clearTimeout(loadTimerRef.current);
+      playerRef.current?.loadStream(first.streamUrl, {
+        clearkeys: first.clearkeys,
+        drm: first.drm
+      });
+    } else {
+      setActiveChannel(null);
+      clearTimeout(loadTimerRef.current);
+      playerRef.current?._destroyAll();
+      playerRef.current?.hideErrorOverlay();
+    }
   }, []);
 
   // Lazy-load heavy player & playlist engines after initial paint
@@ -118,13 +195,14 @@ export default function App() {
     let cancelled = false;
 
     async function initHeavy() {
-      const [{ PlayerSystem }, { PlaylistLoaderSystem }] = await Promise.all([
+      const [{ PlayerSystem }, { PlaylistLoaderSystem, parsePlaylistContent }] = await Promise.all([
         import('./player/player'),
         import('./core/playlist')
       ]);
 
       if (cancelled) return;
 
+      playlistParserRef.current = parsePlaylistContent;
       const playerSystem = new PlayerSystem('video', 'player-error-overlay');
       playerRef.current = playerSystem;
 
@@ -172,18 +250,21 @@ export default function App() {
       if (!ready || cancelled) return;
 
       const playlistLoader = new PlaylistLoaderSystem(AppConfig.PLAYLIST_URL);
-      const { channels: loadedChannels, grouped: loadedGrouped } =
-        await playlistLoader.fetchPlaylist();
+      playlistLoaderRef.current = playlistLoader;
 
-      if (cancelled) return;
+      if (useOnlinePlaylistRef.current) {
+        const { channels: loadedChannels, grouped: loadedGrouped } =
+          await playlistLoader.fetchPlaylist();
 
-      setChannels(loadedChannels);
-      setGrouped(loadedGrouped);
-
-      if (loadedChannels.length > 0) {
-        const first = loadedChannels[0];
-        setActiveChannel(first);
-        playerSystem.loadStream(first.streamUrl);
+        if (cancelled) return;
+        applyPlaylistData(loadedChannels, loadedGrouped);
+      } else {
+        const savedCustom = customPlaylistRef.current;
+        if (savedCustom?.channels?.length > 0) {
+          applyPlaylistData(savedCustom.channels, savedCustom.grouped);
+        } else {
+          applyPlaylistData([], {});
+        }
       }
     }
 
@@ -211,7 +292,9 @@ export default function App() {
       const list = channelsRef.current;
       const current = activeChannelRef.current;
       const currentIndex = current
-        ? list.findIndex(ch => ch.streamUrl === current.streamUrl)
+        ? list.findIndex(ch =>
+            ch.id && current.id ? ch.id === current.id : ch.streamUrl === current.streamUrl
+          )
         : -1;
 
       switch (e.key) {
@@ -328,6 +411,95 @@ export default function App() {
     themeController.setEcoMode(next);
     setEcoMode(next);
   };
+
+  const handleOnlinePlaylistToggle = useCallback(async () => {
+    const nextOnline = !useOnlinePlaylistRef.current;
+    setUseOnlinePlaylist(nextOnline);
+    try {
+      localStorage.setItem(PLAYLIST_ONLINE_KEY, String(nextOnline));
+    } catch {
+      // Ignore storage quota errors
+    }
+
+    if (nextOnline) {
+      let loader = playlistLoaderRef.current;
+      if (!loader) {
+        const { PlaylistLoaderSystem, parsePlaylistContent } = await import('./core/playlist');
+        playlistParserRef.current = parsePlaylistContent;
+        loader = new PlaylistLoaderSystem(AppConfig.PLAYLIST_URL);
+        playlistLoaderRef.current = loader;
+      }
+      const { channels: loadedChannels, grouped: loadedGrouped } = await loader.fetchPlaylist();
+      if (useOnlinePlaylistRef.current) {
+        applyPlaylistData(loadedChannels, loadedGrouped);
+      }
+    } else {
+      const savedCustom = customPlaylistRef.current;
+      if (savedCustom?.channels?.length > 0) {
+        applyPlaylistData(savedCustom.channels, savedCustom.grouped);
+      } else {
+        applyPlaylistData([], {});
+      }
+    }
+  }, [applyPlaylistData]);
+
+  const handleCustomPlaylistFileChange = useCallback(
+    async e => {
+      const file = e.target.files?.[0];
+      e.target.value = '';
+      if (!file) return;
+
+      try {
+        const text = await file.text();
+        let parser = playlistParserRef.current;
+        if (!parser) {
+          const { parsePlaylistContent } = await import('./core/playlist');
+          parser = parsePlaylistContent;
+          playlistParserRef.current = parser;
+        }
+
+        const result = parser(text, file.name);
+        if (!result?.valid || !result.channels?.length) {
+          setCustomPlaylist(null);
+          setPlaylistStatus('Unsupported playlist');
+          try {
+            localStorage.removeItem(CUSTOM_PLAYLIST_KEY);
+          } catch {
+            // Ignore storage errors
+          }
+          if (!useOnlinePlaylistRef.current) {
+            applyPlaylistData([], {});
+          }
+          return;
+        }
+
+        const nextCustom = {
+          name: file.name,
+          channels: result.channels,
+          grouped: result.grouped
+        };
+        setCustomPlaylist(nextCustom);
+        setPlaylistStatus(formatLoadedPlaylistStatus(file.name, result.channels.length));
+        try {
+          localStorage.setItem(CUSTOM_PLAYLIST_KEY, JSON.stringify(nextCustom));
+        } catch {
+          // Ignore quota limits for oversized playlists while keeping session copy
+        }
+
+        if (!useOnlinePlaylistRef.current) {
+          applyPlaylistData(result.channels, result.grouped);
+        }
+      } catch (err) {
+        console.error('Failed to read custom playlist:', err);
+        setCustomPlaylist(null);
+        setPlaylistStatus('Unsupported playlist');
+        if (!useOnlinePlaylistRef.current) {
+          applyPlaylistData([], {});
+        }
+      }
+    },
+    [applyPlaylistData]
+  );
 
   const handleAudioChange = useCallback(val => {
     playerRef.current?.setAudioLanguage(val);
@@ -470,6 +642,66 @@ export default function App() {
             </span>
           </button>
         )
+      },
+      {
+        label: 'Playlist',
+        render: (
+          <div className="sm-playlist-controls">
+            <button
+              type="button"
+              id="online-playlist-toggle"
+              className={`glass-toggle-row ${useOnlinePlaylist ? 'is-on' : ''}`}
+              aria-pressed={useOnlinePlaylist}
+              onClick={handleOnlinePlaylistToggle}
+            >
+              <div className="toggle-row-text">
+                <span className="toggle-row-title">Online vendor playlist</span>
+                <span className="toggle-row-sub" id="online-playlist-status">
+                  {useOnlinePlaylist ? 'ON' : 'OFF'}
+                </span>
+              </div>
+              <span className="toggle-switch" aria-hidden="true">
+                <span className="toggle-thumb" />
+              </span>
+            </button>
+
+            <div
+              className={`sm-playlist-custom-group ${useOnlinePlaylist ? 'is-disabled' : ''}`}
+              aria-disabled={useOnlinePlaylist}
+            >
+              <div className="sm-playlist-file-row">
+                <span className="sm-playlist-file-label">Load your own playlist</span>
+                <button
+                  type="button"
+                  id="custom-playlist-choose"
+                  className="sm-playlist-choose-btn"
+                  disabled={useOnlinePlaylist}
+                  onClick={() => playlistFileInputRef.current?.click()}
+                >
+                  Choose
+                </button>
+                <input
+                  ref={playlistFileInputRef}
+                  id="custom-playlist-file-input"
+                  type="file"
+                  accept=".m3u,.m3u8,.json,.xml,application/json,text/xml,application/xml,audio/x-mpegurl,application/vnd.apple.mpegurl"
+                  disabled={useOnlinePlaylist}
+                  className="sm-playlist-file-input"
+                  onChange={handleCustomPlaylistFileChange}
+                />
+              </div>
+
+              <div
+                id="custom-playlist-status"
+                className={`sm-playlist-status ${
+                  playlistStatus === 'Unsupported playlist' ? 'is-error' : ''
+                }`}
+              >
+                {playlistStatus}
+              </div>
+            </div>
+          </div>
+        )
       }
     ],
     [
@@ -480,8 +712,12 @@ export default function App() {
       activeQualityId,
       bgAnimEnabled,
       ecoMode,
+      useOnlinePlaylist,
+      playlistStatus,
       handleAudioChange,
-      handleQualityChange
+      handleQualityChange,
+      handleOnlinePlaylistToggle,
+      handleCustomPlaylistFileChange
     ]
   );
 

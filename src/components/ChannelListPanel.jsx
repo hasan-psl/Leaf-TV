@@ -88,7 +88,11 @@ function ChannelListPanel({
 
   const activeChannelIndex = useMemo(() => {
     if (!activeChannel) return -1;
-    return visibleChannels.findIndex(ch => ch.streamUrl === activeChannel.streamUrl);
+    return visibleChannels.findIndex(ch =>
+      ch.id && activeChannel.id
+        ? ch.id === activeChannel.id
+        : ch.streamUrl === activeChannel.streamUrl
+    );
   }, [visibleChannels, activeChannel]);
 
   const hasActiveFilter =
