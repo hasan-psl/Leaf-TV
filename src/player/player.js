@@ -61,7 +61,7 @@ export class PlayerSystem {
     console.log('[Player] Loading:', streamUrl);
 
     // Route by URL type
-    if (this._isDashUrl(streamUrl)) {
+    if (this._isDashUrl(streamUrl, options)) {
       this._loadDash(streamUrl, options);
     } else if (this._isTsUrl(streamUrl)) {
       this._loadMpegTs(streamUrl);
@@ -71,8 +71,12 @@ export class PlayerSystem {
   }
 
   /** True for DASH streams */
-  _isDashUrl(url) {
-    return /\.mpd(\?.*)?$/i.test(url);
+  _isDashUrl(url, options = {}) {
+    if (/(?:\.mpd(?:[?#].*)?$|\/mpd(?:[?#].*)?$|format=mpd)/i.test(url)) {
+      return true;
+    }
+    const hasClearKeys = options?.clearkeys && Object.keys(options.clearkeys).length > 0;
+    return Boolean(hasClearKeys && !/\.m3u8?(?:[?#].*)?$/i.test(url) && !this._isTsUrl(url));
   }
 
   /** True for bare .ts streams (raw MPEG-TS, NOT HLS segments) */
@@ -143,12 +147,15 @@ export class PlayerSystem {
 
   // ─── dash.js engine ───────────────────────────────────────────────────────
 
-  _hexToClearKeyBase64(hex) {
-    const clean = String(hex).trim().replace(/^0x/i, '');
-    const pairs = clean.match(/[0-9a-f]{2}/gi);
-    if (!pairs) return clean;
-    const raw = pairs.map((a) => String.fromCharCode(parseInt(a, 16))).join('');
-    return btoa(raw).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  _hexToClearKeyBase64(hexOrBase64) {
+    const clean = String(hexOrBase64).trim().replace(/^0x/i, '');
+    const hexOnly = clean.replace(/-/g, '');
+    if (/^[0-9a-f]+$/i.test(clean.replace(/-/g, '')) && hexOnly.length >= 16 && hexOnly.length % 2 === 0) {
+      const pairs = hexOnly.match(/[0-9a-f]{2}/gi);
+      const raw = pairs.map((a) => String.fromCharCode(parseInt(a, 16))).join('');
+      return btoa(raw).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+    return clean.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   }
 
   _buildClearKeysMap(keysHex) {
@@ -158,6 +165,86 @@ export class PlayerSystem {
       clearkeys[this._hexToClearKeyBase64(kidHex)] = this._hexToClearKeyBase64(keyHex);
     }
     return clearkeys;
+  }
+
+  /**
+   * Many ClearKey IPTV DASH manifests only advertise Widevine/PlayReady/cenc
+   * ContentProtection tags. Inject ClearKey schemeIdUri so dash.js selects
+   * org.w3.clearkey and applies the supplied keys instead of stalling on EME.
+   */
+  _patchManifestForClearKey(xmlText, keepWidevine = false) {
+    if (typeof DOMParser === 'undefined' || typeof XMLSerializer === 'undefined') {
+      return xmlText;
+    }
+
+    const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+    if (doc.querySelector('parsererror') || !doc.documentElement) {
+      return xmlText;
+    }
+
+    const CLEARKEY_SCHEME = 'urn:uuid:e2719d58-a985-b3c9-781a-b030af78d30e';
+    const W3C_CLEARKEY_SCHEME = 'urn:uuid:1077efec-c0b2-4d02-ace3-3c1e52e2fb4b';
+    const DRM_TO_STRIP = new Set([
+      'urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed', // Widevine
+      'urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95', // PlayReady
+      'urn:uuid:94ce86fb-07ff-4f43-adb8-93d2fa968ca2', // FairPlay
+      'urn:microsoft:playready',
+    ]);
+    if (keepWidevine) {
+      DRM_TO_STRIP.delete('urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed');
+    }
+
+    const cpNodes = Array.from(doc.getElementsByTagName('*')).filter(
+      (el) => el.localName === 'ContentProtection'
+    );
+
+    const containers = new Set();
+    for (const cp of cpNodes) {
+      if (cp.parentNode && cp.parentNode.nodeType === 1) {
+        containers.add(cp.parentNode);
+      }
+      const scheme = (cp.getAttribute('schemeIdUri') || '').trim().toLowerCase();
+      if (DRM_TO_STRIP.has(scheme)) {
+        cp.parentNode?.removeChild(cp);
+      }
+    }
+
+    // Fallback: if manifest lacked ContentProtection entirely, attach to AdaptationSets
+    if (containers.size === 0) {
+      const adaptationSets = Array.from(doc.getElementsByTagName('*')).filter(
+        (el) => el.localName === 'AdaptationSet'
+      );
+      for (const asEl of adaptationSets) {
+        containers.add(asEl);
+      }
+    }
+
+    const mpdNs = doc.documentElement.namespaceURI || null;
+    for (const parent of containers) {
+      const children = Array.from(parent.children || []).filter(
+        (el) => el.localName === 'ContentProtection'
+      );
+      const hasClearKey = children.some((el) => {
+        const s = (el.getAttribute('schemeIdUri') || '').trim().toLowerCase();
+        return s === CLEARKEY_SCHEME || s === W3C_CLEARKEY_SCHEME;
+      });
+
+      if (!hasClearKey) {
+        const ckNode = mpdNs
+          ? doc.createElementNS(mpdNs, 'ContentProtection')
+          : doc.createElement('ContentProtection');
+        ckNode.setAttribute('schemeIdUri', CLEARKEY_SCHEME);
+        ckNode.setAttribute('value', 'ClearKey');
+        const firstChild = parent.firstChild;
+        if (firstChild) {
+          parent.insertBefore(ckNode, firstChild);
+        } else {
+          parent.appendChild(ckNode);
+        }
+      }
+    }
+
+    return new XMLSerializer().serializeToString(doc);
   }
 
   _loadDash(url, options = {}) {
@@ -190,30 +277,80 @@ export class PlayerSystem {
       console.warn('[Player] Failed to parse ClearKey from URL', e);
     }
 
-    if (keysHex && Object.keys(keysHex).length > 0) {
+    const protectionData = {};
+    const hasClearKeys = Boolean(keysHex && Object.keys(keysHex).length > 0);
+    if (hasClearKeys) {
       const clearkeys = this._buildClearKeysMap(keysHex);
       if (Object.keys(clearkeys).length > 0) {
-        this.dash.setProtectionData({
-          'org.w3.clearkey': {
-            serverURL: 'data:text/plain,dummy', // Fallback to prevent No license server URL error
-            clearkeys,
-            priority: 0
+        this.dash.updateSettings({
+          streaming: {
+            protection: {
+              ignoreEmeEncryptedEvent: true
+            }
           }
+        });
+        protectionData['org.w3.clearkey'] = {
+          clearkeys,
+          initDataTypes: ['keyids', 'cenc'],
+          priority: 0
+        };
+        this.dash.addResponseInterceptor(async (response) => {
+          if (typeof response?.data === 'string' && response.data.includes('<MPD')) {
+            try {
+              response.data = this._patchManifestForClearKey(
+                response.data,
+                Boolean(options?.drm?.widevineLicenseUrl)
+              );
+            } catch (err) {
+              console.warn('[Player] Failed to patch MPD for ClearKey:', err);
+            }
+          }
+          return response;
         });
         console.log('[Player] DASH ClearKey configured');
       }
     }
 
     if (options?.drm?.widevineLicenseUrl) {
-      this.dash.setProtectionData({
-        'com.widevine.alpha': {
-          serverURL: options.drm.widevineLicenseUrl,
-          priority: 0
-        }
-      });
+      protectionData['com.widevine.alpha'] = {
+        serverURL: options.drm.widevineLicenseUrl,
+        priority: hasClearKeys ? 1 : 0
+      };
+    }
+
+    if (Object.keys(protectionData).length > 0) {
+      this.dash.setProtectionData(protectionData);
     }
 
     this.dash.attachSource(url);
+
+    this.dash.on(MediaPlayer.events.STREAM_INITIALIZED, () => {
+      this._notifyTracksChanged();
+    });
+
+    this.dash.on(MediaPlayer.events.QUALITY_CHANGE_RENDERED, () => {
+      this._notifyTracksChanged();
+    });
+
+    this.dash.on(MediaPlayer.events.TRACK_CHANGE_RENDERED, () => {
+      this._notifyTracksChanged();
+    });
+
+    this.dash.on(MediaPlayer.events.KEY_SYSTEM_SELECTED, (e) => {
+      if (e?.error) {
+        console.warn('[DASH DRM KeySystem Error]', e.error);
+      }
+    });
+
+    this.dash.on(MediaPlayer.events.KEY_SESSION_CREATED, (e) => {
+      if (e?.error) {
+        console.warn('[DASH DRM Session Error]', e.error);
+      }
+    });
+
+    this.dash.on(MediaPlayer.events.KEY_ERROR, (e) => {
+      console.warn('[DASH DRM Key Error]', e);
+    });
 
     this.dash.on(MediaPlayer.events.PLAYBACK_METADATA_LOADED, () => {
       console.log('[Player] DASH manifest parsed — playing');
@@ -343,13 +480,44 @@ export class PlayerSystem {
   _notifyTracksChanged() {
     if (!this.onTracksChangedCallback) return;
 
+    let activeAudioId = -1;
+    let activeQualityId = -1;
+    let currentQuality = this.prefQuality;
+
+    if (this.hls) {
+      activeAudioId = this.hls.audioTrack;
+      activeQualityId = this.hls.currentLevel;
+    } else if (this.dash) {
+      try {
+        const audioTracks = this.dash.getTracksFor('audio') || [];
+        const curAudio = this.dash.getCurrentTrackFor('audio');
+        if (curAudio) {
+          activeAudioId = audioTracks.findIndex(
+            (t) => t.id === curAudio.id && t.lang === curAudio.lang
+          );
+        }
+        const autoAbr = this.dash.getSettings?.().streaming?.abr?.autoSwitchBitrate?.video;
+        if (autoAbr === false) {
+          const reps = this.dash.getRepresentationsByType('video') || [];
+          const curRep = this.dash.getCurrentRepresentationForType('video');
+          if (curRep) {
+            activeQualityId = reps.findIndex((r) => r.id === curRep.id);
+          }
+          currentQuality = activeQualityId >= 0 ? String(activeQualityId) : 'auto';
+        } else {
+          activeQualityId = -1;
+          currentQuality = 'auto';
+        }
+      } catch (_) {}
+    }
+
     this.onTracksChangedCallback({
       audioTracks: this._getAudioTracks(),
       qualities: this._getVideoQualities(),
       currentLang: this.prefLanguage,
-      currentQuality: this.prefQuality,
-      activeAudioId: this.hls ? this.hls.audioTrack : -1,
-      activeQualityId: this.hls ? this.hls.currentLevel : -1,
+      currentQuality,
+      activeAudioId,
+      activeQualityId,
       playbackInfo: this._getPlaybackInfo(),
     });
   }
@@ -418,6 +586,30 @@ export class PlayerSystem {
       } catch (_) {}
     }
 
+    // ── dash.js source ─────────────────────────────────────────────────────
+    if (this.dash) {
+      try {
+        const rep = this.dash.getCurrentRepresentationForType?.('video');
+        if (rep) {
+          if (rep.width && rep.height)
+            info.resolution = `${rep.width}×${rep.height}`;
+          if (rep.frameRate)
+            info.fps = `${parseFloat(rep.frameRate).toFixed(2)} fps`;
+          if (rep.bandwidth)
+            info.videoBitrate = `${Math.round(rep.bandwidth / 1000)} kbps`;
+          if (rep.codecs)
+            info.videoCodec = rep.codecs;
+        }
+        const audioTrack = this.dash.getCurrentTrackFor?.('audio');
+        if (audioTrack) {
+          if (audioTrack.lang)
+            info.audioLanguage = audioTrack.lang.toUpperCase();
+          if (audioTrack.codec)
+            info.audioCodec = audioTrack.codec;
+        }
+      } catch (_) {}
+    }
+
     // ── Native video element fallback ──────────────────────────────────────
     if (this.videoElement) {
       if (!info.resolution && this.videoElement.videoWidth && this.videoElement.videoHeight)
@@ -428,6 +620,18 @@ export class PlayerSystem {
   }
 
   _getAudioTracks() {
+    if (this.dash) {
+      try {
+        const list = this.dash.getTracksFor('audio') || [];
+        return list.map((t, index) => ({
+          id: index,
+          language: t.lang || 'und',
+          name: (t.labels && t.labels[0]?.text) || t.lang || `Track ${index + 1}`
+        }));
+      } catch (_) {
+        return [];
+      }
+    }
     if (!this.hls) return [];
     try {
       const list = this.hls.audioTracks || [];
@@ -442,6 +646,24 @@ export class PlayerSystem {
   }
 
   _getVideoQualities() {
+    if (this.dash) {
+      try {
+        const list = this.dash.getRepresentationsByType('video') || [];
+        return list
+          .map((rep, index) => ({
+            id: index,
+            height: rep.height,
+            name: rep.height
+              ? `${rep.height}p`
+              : rep.bandwidth
+                ? `${Math.round(rep.bandwidth / 1000)} kbps`
+                : `Quality ${index + 1}`
+          }))
+          .sort((a, b) => (b.height || 0) - (a.height || 0));
+      } catch (_) {
+        return [];
+      }
+    }
     if (!this.hls) return [];
     try {
       const list = this.hls.levels || [];
@@ -465,6 +687,25 @@ export class PlayerSystem {
   // ─── Public API ───────────────────────────────────────────────────────────
 
   setAudioLanguage(languageOrId) {
+    if (this.dash) {
+      try {
+        const tracks = this.dash.getTracksFor('audio') || [];
+        const idx = parseInt(languageOrId, 10);
+        const target =
+          !isNaN(idx) && idx >= 0 && idx < tracks.length
+            ? tracks[idx]
+            : tracks.find((t) => (t.lang || 'und') === languageOrId);
+        if (target) {
+          this.dash.setCurrentTrack(target);
+          if (target.lang) {
+            this.prefLanguage = target.lang;
+            localStorage.setItem('player-pref-lang', this.prefLanguage);
+          }
+          this._notifyTracksChanged();
+        }
+      } catch (_) {}
+      return;
+    }
     if (!this.hls) return;
     const trackIndex = parseInt(languageOrId, 10);
     if (!isNaN(trackIndex) && trackIndex >= 0 && trackIndex < this.hls.audioTracks.length) {
@@ -485,6 +726,34 @@ export class PlayerSystem {
   }
 
   setVideoQuality(qualityIdOrHeight) {
+    if (this.dash) {
+      try {
+        if (qualityIdOrHeight === 'auto') {
+          this.prefQuality = 'auto';
+          localStorage.setItem('player-pref-quality', 'auto');
+          this.dash.updateSettings({
+            streaming: { abr: { autoSwitchBitrate: { video: true } } }
+          });
+          this._notifyTracksChanged();
+          return;
+        }
+        const reps = this.dash.getRepresentationsByType('video') || [];
+        const idx = parseInt(qualityIdOrHeight, 10);
+        const target = !isNaN(idx) && idx >= 0 && idx < reps.length ? reps[idx] : null;
+        if (target) {
+          this.dash.updateSettings({
+            streaming: { abr: { autoSwitchBitrate: { video: false } } }
+          });
+          this.dash.setRepresentationForTypeById('video', target.id, true);
+          if (target.height) {
+            this.prefQuality = String(target.height);
+            localStorage.setItem('player-pref-quality', this.prefQuality);
+          }
+          this._notifyTracksChanged();
+        }
+      } catch (_) {}
+      return;
+    }
     if (!this.hls) return;
     if (qualityIdOrHeight === 'auto') {
       this.prefQuality = 'auto';
