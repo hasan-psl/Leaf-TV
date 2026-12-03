@@ -1085,6 +1085,10 @@ export default function App() {
               <VideoControls
                 containerRef={playerContainerRef}
                 activeChannelKey={activeChannel?.id || activeChannel?.streamUrl || ''}
+                qualities={qualities}
+                currentQuality={currentQuality}
+                activeQualityId={activeQualityId}
+                onSelectQuality={handleQualityChange}
               />
               <div id="player-error-overlay" className="player-error-overlay" style={{ display: 'none' }} />
             </div>
