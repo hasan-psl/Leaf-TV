@@ -1504,3 +1504,66 @@
     padding: 7px 14px;
   }
 }
+
+/* ── Staggered Menu Minimum Buffer Control ────────────────── */
+.sm-buffer-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] .sm-buffer-control {
+  background: rgba(255, 255, 255, 0.42);
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+.sm-buffer-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--theme-text);
+  white-space: nowrap;
+}
+
+.sm-buffer-input-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.sm-buffer-input {
+  width: 62px;
+  padding: 5px 8px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--theme-accent);
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.sm-buffer-input:focus {
+  border-color: var(--theme-accent);
+  background: rgba(0, 0, 0, 0.38);
+}
+
+[data-theme="light"] .sm-buffer-input {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(0, 0, 0, 0.14);
+}
+
+.sm-buffer-unit {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--theme-text);
+  opacity: 0.75;
+}

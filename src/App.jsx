@@ -15,6 +15,8 @@ const DevLanyardModal = lazy(() => import('./components/DevLanyardModal'));
 const FAVORITES_KEY = 'leaf-tv-favorites';
 const PLAYLIST_ONLINE_KEY = 'leaf-tv-online-playlist';
 const CUSTOM_PLAYLIST_KEY = 'leaf-tv-custom-playlist';
+const MIN_BUFFER_KEY = 'player-min-buffer';
+const DEFAULT_MIN_BUFFER_SEC = 15;
 
 function shallowEqualObj(a, b) {
   if (a === b) return true;
@@ -75,6 +77,18 @@ function formatLoadedPlaylistStatus(name, count) {
   return `${name} loaded with ${count} ${count === 1 ? 'channel' : 'channels'}`;
 }
 
+function loadSavedMinBuffer() {
+  try {
+    const raw = localStorage.getItem(MIN_BUFFER_KEY);
+    if (!raw) return DEFAULT_MIN_BUFFER_SEC;
+    const parsed = parseInt(raw, 10);
+    if (!Number.isFinite(parsed)) return DEFAULT_MIN_BUFFER_SEC;
+    return Math.min(60, Math.max(5, parsed));
+  } catch {
+    return DEFAULT_MIN_BUFFER_SEC;
+  }
+}
+
 export default function App() {
   const [channels, setChannels] = useState([]);
   const [grouped, setGrouped] = useState({});
@@ -98,6 +112,7 @@ export default function App() {
   );
   const [ecoMode, setEcoMode] = useState(themeController.ecoMode);
   const [bgAnimEnabled, setBgAnimEnabled] = useState(backgroundSystem.isAnimationEnabled);
+  const [minBufferInput, setMinBufferInput] = useState(() => String(loadSavedMinBuffer()));
   const [useOnlinePlaylist, setUseOnlinePlaylist] = useState(loadOnlinePlaylistPref);
   const [customPlaylist, setCustomPlaylist] = useState(loadSavedCustomPlaylist);
   const [playlistStatus, setPlaylistStatus] = useState(() => {
@@ -412,6 +427,40 @@ export default function App() {
     themeController.setEcoMode(next);
     setEcoMode(next);
   };
+
+  const commitMinBuffer = useCallback(rawValue => {
+    const trimmed = String(rawValue ?? '').trim();
+    const parsed = trimmed === '' ? DEFAULT_MIN_BUFFER_SEC : parseInt(trimmed, 10);
+    const clamped = Number.isFinite(parsed)
+      ? Math.min(60, Math.max(5, parsed))
+      : DEFAULT_MIN_BUFFER_SEC;
+    setMinBufferInput(String(clamped));
+    try {
+      localStorage.setItem(MIN_BUFFER_KEY, String(clamped));
+    } catch {
+      // Ignore storage errors
+    }
+    playerRef.current?.setMinimumBuffer?.(clamped);
+  }, []);
+
+  const handleMinBufferInputChange = useCallback(e => {
+    const val = e.target.value;
+    setMinBufferInput(val);
+    if (val === '') return;
+    const parsed = parseInt(val, 10);
+    if (Number.isFinite(parsed) && parsed >= 5 && parsed <= 60) {
+      try {
+        localStorage.setItem(MIN_BUFFER_KEY, String(parsed));
+      } catch {
+        // Ignore storage errors
+      }
+      playerRef.current?.setMinimumBuffer?.(parsed);
+    }
+  }, []);
+
+  const handleMinBufferBlur = useCallback(() => {
+    commitMinBuffer(minBufferInput);
+  }, [commitMinBuffer, minBufferInput]);
 
   const handleOnlinePlaylistToggle = useCallback(async () => {
     const nextOnline = !useOnlinePlaylistRef.current;
@@ -841,6 +890,37 @@ export default function App() {
         )
       },
       {
+        label: 'Minimum Buffer',
+        render: (
+          <div className="sm-buffer-control">
+            <label htmlFor="min-buffer-input" className="sm-buffer-label">
+              Minimum buffer:
+            </label>
+            <div className="sm-buffer-input-group">
+              <input
+                id="min-buffer-input"
+                type="number"
+                min={5}
+                max={60}
+                step={1}
+                inputMode="numeric"
+                className="sm-buffer-input"
+                value={minBufferInput}
+                onChange={handleMinBufferInputChange}
+                onBlur={handleMinBufferBlur}
+                onKeyDown={e => {
+                  if (e.key === 'Enter') {
+                    e.currentTarget.blur();
+                  }
+                }}
+                aria-label="Minimum buffer in seconds (5 to 60)"
+              />
+              <span className="sm-buffer-unit">Seconds</span>
+            </div>
+          </div>
+        )
+      },
+      {
         label: 'Ambient Leaves',
         render: (
           <button
@@ -953,10 +1033,13 @@ export default function App() {
       activeQualityId,
       bgAnimEnabled,
       ecoMode,
+      minBufferInput,
       useOnlinePlaylist,
       playlistStatus,
       handleAudioChange,
       handleQualityChange,
+      handleMinBufferInputChange,
+      handleMinBufferBlur,
       handleOnlinePlaylistToggle,
       handleCustomPlaylistFileChange
     ]

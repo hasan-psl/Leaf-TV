@@ -9,6 +9,17 @@ import { MediaPlayer, Debug } from 'dashjs';
  *  • .ts  (raw MPEG-TS live stream) → mpegts.js
  *  • Safari / iOS → native HLS (no library needed)
  */
+const MIN_BUFFER_KEY = 'player-min-buffer';
+const DEFAULT_MIN_BUFFER_SEC = 15;
+const MIN_BUFFER_BOUND = 5;
+const MAX_BUFFER_BOUND = 60;
+
+export function clampMinBufferSeconds(value) {
+  const parsed = parseInt(value, 10);
+  if (!Number.isFinite(parsed)) return DEFAULT_MIN_BUFFER_SEC;
+  return Math.min(MAX_BUFFER_BOUND, Math.max(MIN_BUFFER_BOUND, parsed));
+}
+
 export class PlayerSystem {
   constructor(videoElementId, errorOverlayId) {
     this.videoElementId = videoElementId;
@@ -25,6 +36,7 @@ export class PlayerSystem {
 
     this.prefLanguage = localStorage.getItem('player-pref-lang') || 'und';
     this.prefQuality = localStorage.getItem('player-pref-quality') || 'auto';
+    this.minBufferSeconds = clampMinBufferSeconds(localStorage.getItem(MIN_BUFFER_KEY));
   }
 
   // ─── Init ─────────────────────────────────────────────────────────────────
@@ -100,6 +112,8 @@ export class PlayerSystem {
       return;
     }
 
+    const minBuf = clampMinBufferSeconds(this.minBufferSeconds);
+
     this.hls = new Hls({
       manifestLoadingMaxRetry: 6,
       manifestLoadingRetryDelay: 500,
@@ -108,13 +122,23 @@ export class PlayerSystem {
       levelLoadingRetryDelay: 500,
       fragLoadingMaxRetry: 6,
       fragLoadingRetryDelay: 500,
-      maxBufferLength: 60,          // Increased for smoother high-res playback
-      maxMaxBufferLength: 120,         // Allow larger buffer overall
-      maxBufferSize: 120 * 1000 * 1000, // 120MB buffer limit (prevents early dumping)
-      liveSyncDurationCount: 5,           // Stay further from the live edge to prevent stuttering
+      maxBufferLength: Math.max(minBuf + 15, 30),
+      maxMaxBufferLength: Math.max(minBuf * 2, 90),
+      maxBufferSize: 120 * 1000 * 1000, // 120MB buffer limit
+      backBufferLength: 30,
+      liveSyncDuration: minBuf + 4,
+      liveMaxLatencyDuration: Math.max(minBuf + 20, Math.round(minBuf * 1.6)),
       enableWorker: true,
-      startLevel: -1,          // Automatic initial quality
-      abrEwmaDefaultEstimate: 1500000,     // Start at 1.5 Mbps to avoid initial high-res freezing
+      startLevel: -1, // Automatic initial quality
+      // Conservative Auto ABR: verify sustained throughput before upgrading resolution
+      abrEwmaDefaultEstimate: 1000000,
+      abrEwmaFastLive: 8.0,
+      abrEwmaSlowLive: 20.0,
+      abrEwmaFastVoD: 8.0,
+      abrEwmaSlowVoD: 20.0,
+      abrBandWidthFactor: 0.85,
+      abrBandWidthUpFactor: 0.45,
+      abrMaxWithRealBitrate: true,
     });
 
     this.hls.loadSource(url);
@@ -257,11 +281,61 @@ export class PlayerSystem {
   }
 
   _loadDash(url, options = {}) {
+    const minBuf = clampMinBufferSeconds(this.minBufferSeconds);
+
     this.dash = MediaPlayer().create();
 
     this.dash.updateSettings({
       debug: {
         logLevel: Debug.LOG_LEVEL_NONE
+      },
+      streaming: {
+        timeShiftBuffer: {
+          calcFromSegmentTimeline: true,
+          fallbackToSegmentTimeline: true
+        },
+        delay: {
+          liveDelay: minBuf,
+          useSuggestedPresentationDelay: false
+        },
+        buffer: {
+          initialBufferLevel: Math.min(minBuf, 20),
+          bufferTimeDefault: Math.max(minBuf + 5, 20),
+          bufferTimeAtTopQuality: Math.max(minBuf + 15, 35),
+          bufferTimeAtTopQualityLongForm: Math.max(minBuf + 30, 60),
+          bufferToKeep: Math.max(20, Math.round(minBuf * 0.5))
+        },
+        abr: {
+          initialBitrate: {
+            video: 1000
+          },
+          rules: {
+            insufficientBufferRule: {
+              active: true
+            },
+            switchHistoryRule: {
+              active: true,
+              parameters: {
+                sampleSize: 8,
+                switchPercentageThreshold: 0.15
+              }
+            },
+            droppedFramesRule: {
+              active: true
+            }
+          },
+          throughput: {
+            bandwidthSafetyFactor: 0.55,
+            sampleSettings: {
+              live: 6,
+              vod: 6
+            },
+            ewma: {
+              throughputFastHalfLifeSeconds: 8,
+              throughputSlowHalfLifeSeconds: 18
+            }
+          }
+        }
       }
     });
 
@@ -362,8 +436,7 @@ export class PlayerSystem {
     });
 
     this.dash.on(MediaPlayer.events.PLAYBACK_METADATA_LOADED, () => {
-      console.log('[Player] DASH manifest parsed — playing');
-      this.videoElement.play().catch(e => console.warn('[Player] Autoplay blocked:', e));
+      console.log('[Player] DASH manifest parsed — buffering to target');
       this._notifyTracksChanged();
     });
 
@@ -398,13 +471,13 @@ export class PlayerSystem {
       },
       {
         enableWorker: true,
-        liveBufferLatencyChasing: false,  // Disable aggressive latency chasing to stop frame drops & choppiness
+        liveBufferLatencyChasing: false, // Keep smooth playback without chasing low latency
         fixAudioTimestampGap: true,
 
-        // Aggressive recovery
+        // Buffer & recovery aligned with minimum buffer preference
         autoCleanupSourceBuffer: true,
-        autoCleanupMaxBackwardDuration: 30,
-        autoCleanupMinBackwardDuration: 10,
+        autoCleanupMaxBackwardDuration: Math.max(30, this.minBufferSeconds),
+        autoCleanupMinBackwardDuration: Math.max(10, Math.round(this.minBufferSeconds * 0.5)),
 
         // Retry on network errors
         ioConfig: {
@@ -922,6 +995,49 @@ export class PlayerSystem {
   }
 
   // ─── Public API ───────────────────────────────────────────────────────────
+
+  setMinimumBuffer(seconds) {
+    const next = clampMinBufferSeconds(seconds);
+    this.minBufferSeconds = next;
+    try {
+      localStorage.setItem(MIN_BUFFER_KEY, String(next));
+    } catch {
+      // Ignore storage errors
+    }
+
+    if (this.hls) {
+      this.hls.config.maxBufferLength = Math.max(next + 15, 30);
+      this.hls.config.maxMaxBufferLength = Math.max(next * 2, 90);
+      this.hls.config.liveSyncDuration = next + 4;
+      this.hls.config.liveMaxLatencyDuration = Math.max(next + 20, Math.round(next * 1.6));
+    }
+
+    if (this.dash) {
+      try {
+        this.dash.updateSettings({
+          streaming: {
+            timeShiftBuffer: {
+              calcFromSegmentTimeline: true,
+              fallbackToSegmentTimeline: true
+            },
+            delay: {
+              liveDelay: next,
+              useSuggestedPresentationDelay: false
+            },
+            buffer: {
+              initialBufferLevel: Math.min(next, 20),
+              bufferTimeDefault: Math.max(next + 5, 20),
+              bufferTimeAtTopQuality: Math.max(next + 15, 35),
+              bufferTimeAtTopQualityLongForm: Math.max(next + 30, 60),
+              bufferToKeep: Math.max(20, Math.round(next * 0.5))
+            }
+          }
+        });
+      } catch (_) { }
+    }
+
+    return next;
+  }
 
   setAudioLanguage(languageOrId) {
     if (this.dash) {
