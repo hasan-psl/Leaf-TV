@@ -184,6 +184,7 @@ export class PlayerSystem {
 
     const CLEARKEY_SCHEME = 'urn:uuid:e2719d58-a985-b3c9-781a-b030af78d30e';
     const W3C_CLEARKEY_SCHEME = 'urn:uuid:1077efec-c0b2-4d02-ace3-3c1e52e2fb4b';
+    const MP4_PROTECTION_SCHEME = 'urn:mpeg:dash:mp4protection:2011';
     const DRM_TO_STRIP = new Set([
       'urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed', // Widevine
       'urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95', // PlayReady
@@ -194,53 +195,56 @@ export class PlayerSystem {
       DRM_TO_STRIP.delete('urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed');
     }
 
+    // Strip conflicting Widevine/PlayReady/FairPlay ContentProtection tags anywhere in MPD
     const cpNodes = Array.from(doc.getElementsByTagName('*')).filter(
       (el) => el.localName === 'ContentProtection'
     );
-
-    const containers = new Set();
     for (const cp of cpNodes) {
-      if (cp.parentNode && cp.parentNode.nodeType === 1) {
-        containers.add(cp.parentNode);
-      }
       const scheme = (cp.getAttribute('schemeIdUri') || '').trim().toLowerCase();
       if (DRM_TO_STRIP.has(scheme)) {
         cp.parentNode?.removeChild(cp);
       }
     }
 
-    // Fallback: if manifest lacked ContentProtection entirely, attach to AdaptationSets
-    if (containers.size === 0) {
-      const adaptationSets = Array.from(doc.getElementsByTagName('*')).filter(
-        (el) => el.localName === 'AdaptationSet'
-      );
-      for (const asEl of adaptationSets) {
-        containers.add(asEl);
-      }
-    }
-
+    // dash.js reads ContentProtection from AdaptationSet (ignoring Representation-only tags),
+    // so ensure both mp4protection (if present on a child Representation) and ClearKey exist
+    // directly on every AdaptationSet.
     const mpdNs = doc.documentElement.namespaceURI || null;
-    for (const parent of containers) {
-      const children = Array.from(parent.children || []).filter(
+    const adaptationSets = Array.from(doc.getElementsByTagName('*')).filter(
+      (el) => el.localName === 'AdaptationSet'
+    );
+
+    for (const asEl of adaptationSets) {
+      const directCps = Array.from(asEl.children || []).filter(
         (el) => el.localName === 'ContentProtection'
       );
-      const hasClearKey = children.some((el) => {
+
+      const hasDirectMp4Prot = directCps.some(
+        (el) => (el.getAttribute('schemeIdUri') || '').trim().toLowerCase() === MP4_PROTECTION_SCHEME
+      );
+      if (!hasDirectMp4Prot) {
+        const nestedMp4Prot = Array.from(asEl.getElementsByTagName('*')).find(
+          (el) =>
+            el.localName === 'ContentProtection' &&
+            (el.getAttribute('schemeIdUri') || '').trim().toLowerCase() === MP4_PROTECTION_SCHEME
+        );
+        if (nestedMp4Prot) {
+          const clonedMp4 = nestedMp4Prot.cloneNode(true);
+          asEl.insertBefore(clonedMp4, asEl.firstChild);
+        }
+      }
+
+      const hasDirectClearKey = directCps.some((el) => {
         const s = (el.getAttribute('schemeIdUri') || '').trim().toLowerCase();
         return s === CLEARKEY_SCHEME || s === W3C_CLEARKEY_SCHEME;
       });
-
-      if (!hasClearKey) {
+      if (!hasDirectClearKey) {
         const ckNode = mpdNs
           ? doc.createElementNS(mpdNs, 'ContentProtection')
           : doc.createElement('ContentProtection');
         ckNode.setAttribute('schemeIdUri', CLEARKEY_SCHEME);
         ckNode.setAttribute('value', 'ClearKey');
-        const firstChild = parent.firstChild;
-        if (firstChild) {
-          parent.insertBefore(ckNode, firstChild);
-        } else {
-          parent.appendChild(ckNode);
-        }
+        asEl.insertBefore(ckNode, asEl.firstChild);
       }
     }
 
