@@ -4,7 +4,9 @@ import { backgroundSystem } from './core/background';
 import { AppConfig } from './core/config';
 import NavClock from './components/NavClock';
 import ChannelListPanel from './components/ChannelListPanel';
-import NowPlayingBar from './components/NowPlayingBar';
+import NowPlayingBar, { formatAudioTrackLabel, formatShortCodec } from './components/NowPlayingBar';
+import VideoControls from './components/VideoControls';
+import CardNav from './components/CardNav';
 import ParticleText from './components/ParticleText';
 import StaggeredMenu from './components/StaggeredMenu';
 
@@ -33,13 +35,6 @@ function tracksEqual(a = [], b = []) {
   }
   return true;
 }
-const LANG_DISPLAY_MAP = {
-  en: 'English',
-  es: 'Spanish',
-  fr: 'French',
-  de: 'German',
-  und: 'Default'
-};
 const SOCIAL_LINKS = [{ label: 'GitHub — Hasan Imroz', link: 'https://github.com/hasan-psl' }];
 const STAGGER_COLORS_DARK = ['rgba(152, 255, 152, 0.28)', '#13221a', '#0c1218'];
 const STAGGER_COLORS_LIGHT = ['rgba(34, 139, 34, 0.22)', '#d8f3dc', '#f4f7fb'];
@@ -115,12 +110,16 @@ export default function App() {
   const [leftOpenMobile, setLeftOpenMobile] = useState(false);
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [lanyardOpen, setLanyardOpen] = useState(false);
+  const [cardNavMode, setCardNavMode] = useState(null); // null | 'resolution' | 'language' | 'media'
+  const [cardNavOpen, setCardNavOpen] = useState(false);
   const [isTouchDevice, setIsTouchDevice] = useState(() =>
     typeof window !== 'undefined' &&
     window.matchMedia?.('(hover: none) and (pointer: coarse)').matches
   );
 
   const playerRef = useRef(null);
+  const playerContainerRef = useRef(null);
+  const cardNavCloseTimerRef = useRef(null);
   const playlistLoaderRef = useRef(null);
   const playlistParserRef = useRef(null);
   const playlistFileInputRef = useRef(null);
@@ -333,15 +332,17 @@ export default function App() {
           break;
         case 'f':
         case 'F':
-        case 'Enter':
+        case 'Enter': {
           e.preventDefault();
+          const target = playerContainerRef.current || video;
           if (!document.fullscreenElement) {
-            if (video?.requestFullscreen) video.requestFullscreen();
-            else if (video?.webkitRequestFullscreen) video.webkitRequestFullscreen();
+            if (target?.requestFullscreen) target.requestFullscreen();
+            else if (target?.webkitRequestFullscreen) target.webkitRequestFullscreen();
           } else if (document.exitFullscreen) {
             document.exitFullscreen();
           }
           break;
+        }
       }
     };
 
@@ -518,6 +519,41 @@ export default function App() {
     }));
   }, []);
 
+  const handleOpenCardNav = useCallback(mode => {
+    clearTimeout(cardNavCloseTimerRef.current);
+    setCardNavMode(mode);
+    setCardNavOpen(true);
+    const live = playerRef.current?.getLiveTelemetry?.();
+    if (live) {
+      setPlaybackInfo(prev => (shallowEqualObj(prev, live) ? prev : live));
+    }
+  }, []);
+
+  const handleCardNavOpenChange = useCallback(nextOpen => {
+    setCardNavOpen(nextOpen);
+    clearTimeout(cardNavCloseTimerRef.current);
+    if (!nextOpen) {
+      cardNavCloseTimerRef.current = setTimeout(() => {
+        setCardNavMode(null);
+      }, 280);
+    }
+  }, []);
+
+  // Refresh live telemetry for FPS, Bitrate, Decoder, DRM & Buffer Length
+  useEffect(() => {
+    if (!activeChannel) return undefined;
+    const ms = cardNavMode === 'media' && cardNavOpen ? 500 : 1800;
+    const id = setInterval(() => {
+      const next = playerRef.current?.getLiveTelemetry?.();
+      if (next) {
+        setPlaybackInfo(prev => (shallowEqualObj(prev, next) ? prev : next));
+      }
+    }, ms);
+    return () => clearInterval(id);
+  }, [activeChannel, cardNavMode, cardNavOpen]);
+
+  useEffect(() => () => clearTimeout(cardNavCloseTimerRef.current), []);
+
   const handleCloseLeftMobile = useCallback(() => setLeftOpenMobile(false), []);
 
   const themeBadge =
@@ -531,6 +567,219 @@ export default function App() {
     activeQualityId = -1,
     currentQuality = 'auto'
   } = streamMeta || {};
+
+  const cardNavItems = useMemo(() => {
+    if (!cardNavMode) return [];
+
+    if (cardNavMode === 'resolution') {
+      const links =
+        qualities.length > 0
+          ? [
+              {
+                key: 'auto',
+                label: 'Auto (Adaptive)',
+                active: currentQuality === 'auto' || activeQualityId === -1,
+                value:
+                  currentQuality === 'auto' || activeQualityId === -1
+                    ? playbackInfo?.resolution || 'Active'
+                    : undefined,
+                onSelect: () => handleQualityChange('auto')
+              },
+              ...qualities.map(q => {
+                const isAct = currentQuality !== 'auto' && activeQualityId === q.id;
+                return {
+                  key: String(q.id),
+                  label: q.name,
+                  active: isAct,
+                  value: isAct ? 'Active' : undefined,
+                  onSelect: () => handleQualityChange(String(q.id))
+                };
+              })
+            ]
+          : [
+              {
+                key: 'source',
+                label: playbackInfo?.resolution
+                  ? `Source (${playbackInfo.resolution})`
+                  : 'Source Quality',
+                active: true,
+                value: 'Active',
+                onSelect: () => {}
+              }
+            ];
+
+      return [
+        {
+          label: 'Supported Resolutions',
+          description: 'Choose playback resolution for this channel',
+          links
+        }
+      ];
+    }
+
+    if (cardNavMode === 'language') {
+      const links =
+        audioTracks.length > 0
+          ? audioTracks.map((track, idx) => {
+              const label = formatAudioTrackLabel(track, idx, audioTracks.length);
+              const isAct = activeAudioId >= 0 ? activeAudioId === track.id : idx === 0;
+              return {
+                key: String(track.id),
+                label,
+                active: isAct,
+                value: isAct ? 'Active' : undefined,
+                onSelect: () => handleAudioChange(String(track.id))
+              };
+            })
+          : [
+              {
+                key: 'default',
+                label: formatAudioTrackLabel(
+                  { language: playbackInfo?.audioLanguage, name: '' },
+                  0,
+                  1
+                ),
+                active: true,
+                value: 'Active',
+                onSelect: () => {}
+              }
+            ];
+
+      return [
+        {
+          label: 'Audio Tracks',
+          description: 'Select an audio language reported by this channel',
+          links
+        }
+      ];
+    }
+
+    const activeTrackIdx = audioTracks.findIndex(t => t.id === activeAudioId);
+    const activeTrackObj =
+      activeTrackIdx >= 0
+        ? audioTracks[activeTrackIdx]
+        : audioTracks[0] || { language: playbackInfo?.audioLanguage, name: '' };
+    const activeLangText = formatAudioTrackLabel(
+      activeTrackObj,
+      activeTrackIdx >= 0 ? activeTrackIdx : 0,
+      Math.max(1, audioTracks.length)
+    );
+
+    return [
+      {
+        label: 'Video',
+        description: 'Live video decoder, DRM & stream telemetry',
+        links: [
+          {
+            key: 'v-codec',
+            label: 'Codec',
+            value: playbackInfo?.videoCodec || formatShortCodec(playbackInfo?.videoCodec, 'video'),
+            readOnly: true
+          },
+          {
+            key: 'v-res',
+            label: 'Resolution',
+            value: playbackInfo?.resolution || '—',
+            readOnly: true
+          },
+          {
+            key: 'v-dec',
+            label: 'Decoder',
+            value: playbackInfo?.videoDecoder || 'Auto',
+            readOnly: true
+          },
+          {
+            key: 'v-drm',
+            label: 'DRM Status',
+            value: playbackInfo?.drmStatus || 'Not Active',
+            readOnly: true
+          },
+          {
+            key: 'v-fps',
+            label: 'FPS (Live)',
+            value: playbackInfo?.liveFps || playbackInfo?.fps || '—',
+            readOnly: true
+          },
+          {
+            key: 'v-rate',
+            label: 'Bitrate',
+            value: playbackInfo?.videoBitrate || '—',
+            readOnly: true
+          },
+          {
+            key: 'v-buf',
+            label: 'Unplayed Buffer',
+            value: playbackInfo?.bufferLength || '0.0 s',
+            readOnly: true
+          }
+        ]
+      },
+      {
+        label: 'Audio',
+        description: 'Live audio codec, decoder & buffer telemetry',
+        links: [
+          {
+            key: 'a-codec',
+            label: 'Codec',
+            value: playbackInfo?.audioCodec || formatShortCodec(playbackInfo?.audioCodec, 'audio'),
+            readOnly: true
+          },
+          {
+            key: 'a-lang',
+            label: 'Language',
+            value: activeLangText,
+            readOnly: true
+          },
+          {
+            key: 'a-dec',
+            label: 'Decoder',
+            value: playbackInfo?.audioDecoder || 'Auto',
+            readOnly: true
+          },
+          {
+            key: 'a-drm',
+            label: 'DRM Status',
+            value: playbackInfo?.drmStatus || 'Not Active',
+            readOnly: true
+          },
+          {
+            key: 'a-rate',
+            label: 'Bitrate',
+            value: playbackInfo?.audioBitrate || '—',
+            readOnly: true
+          },
+          {
+            key: 'a-ch',
+            label: 'Channels',
+            value: playbackInfo?.audioChannels || 'Stereo',
+            readOnly: true
+          },
+          {
+            key: 'a-sr',
+            label: 'Sample Rate',
+            value: playbackInfo?.audioSampleRate || '—',
+            readOnly: true
+          },
+          {
+            key: 'a-buf',
+            label: 'Unplayed Buffer',
+            value: playbackInfo?.bufferLength || '0.0 s',
+            readOnly: true
+          }
+        ]
+      }
+    ];
+  }, [
+    cardNavMode,
+    qualities,
+    currentQuality,
+    activeQualityId,
+    audioTracks,
+    activeAudioId,
+    playbackInfo,
+    handleQualityChange,
+    handleAudioChange
+  ]);
 
   const optionsMenuItems = useMemo(
     () => [
@@ -549,21 +798,13 @@ export default function App() {
             onChange={e => handleAudioChange(e.target.value)}
           >
             {audioTracks.length > 0 ? (
-              audioTracks.map(track => {
-                const lang = track.language || 'und';
-                const langLabel = LANG_DISPLAY_MAP[lang] || lang;
-                const label =
-                  track.name && track.name !== langLabel
-                    ? `${langLabel} (${track.name})`
-                    : langLabel;
-                return (
-                  <option key={track.id} value={String(track.id)}>
-                    {label}
-                  </option>
-                );
-              })
+              audioTracks.map((track, idx) => (
+                <option key={track.id} value={String(track.id)}>
+                  {formatAudioTrackLabel(track, idx, audioTracks.length)}
+                </option>
+              ))
             ) : (
-              <option value="default">Default / Main</option>
+              <option value="default">Default Track</option>
             )}
           </select>
         )
@@ -838,9 +1079,15 @@ export default function App() {
         />
 
         <div className="player-column">
-          <div className="player-container" id="player-container">
-            <video id="video" controls autoPlay playsInline />
-            <div id="player-error-overlay" className="player-error-overlay" style={{ display: 'none' }} />
+          <div className="player-container" id="player-container" ref={playerContainerRef}>
+            <div className="player-stage">
+              <video id="video" autoPlay playsInline />
+              <VideoControls
+                containerRef={playerContainerRef}
+                activeChannelKey={activeChannel?.id || activeChannel?.streamUrl || ''}
+              />
+              <div id="player-error-overlay" className="player-error-overlay" style={{ display: 'none' }} />
+            </div>
           </div>
 
           <NowPlayingBar
@@ -848,6 +1095,9 @@ export default function App() {
             isFavorite={Boolean(activeChannel && favorites.has(activeChannel.streamUrl))}
             onToggleFavorite={handleToggleFavorite}
             playbackInfo={playbackInfo}
+            audioTracks={audioTracks}
+            activeAudioId={activeAudioId}
+            onOpenCardNav={handleOpenCardNav}
             ecoMode={ecoMode}
             isTouchDevice={isTouchDevice}
           />
@@ -895,6 +1145,50 @@ export default function App() {
             onClose={() => setLanyardOpen(false)}
           />
         </Suspense>
+      )}
+
+      {cardNavMode && (
+        <div
+          className="cardnav-overlay-backdrop"
+          onMouseDown={e => {
+            if (e.target === e.currentTarget) handleCardNavOpenChange(false);
+          }}
+        >
+          <CardNav
+            key={cardNavMode}
+            logo={
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                <img
+                  src="https://github.com/hasan-psl/Leaf-TV/blob/main/resources/logo/logo.png?raw=true"
+                  alt=""
+                  style={{ height: '22px', width: 'auto' }}
+                />
+                <span>{activeChannel?.title || 'Stream Telemetry'}</span>
+              </span>
+            }
+            logoAlt="Leaf-TV"
+            items={cardNavItems}
+            cta={{
+              label: 'Close',
+              onClick: () => handleCardNavOpenChange(false)
+            }}
+            theme={resolvedTheme}
+            surface="glass"
+            openOn="click"
+            cardEffect="rise"
+            stagger={0.12}
+            bounce={0.35}
+            speed={1}
+            cardHeight={cardNavMode === 'media' ? 230 : 176}
+            maxWidth={cardNavMode === 'media' ? 760 : 460}
+            accentColor={accentColor}
+            menuLabel={true}
+            intro={true}
+            open={cardNavOpen}
+            onOpenChange={handleCardNavOpenChange}
+            ariaLabel="Stream Options Card Navigation"
+          />
+        </div>
       )}
     </>
   );

@@ -14,14 +14,17 @@ export class PlayerSystem {
     this.videoElementId = videoElementId;
     this.errorOverlayId = errorOverlayId;
 
-    this.hls    = null; // HLS.js instance
-    this.mts    = null; // mpegts.js instance
-    this.dash   = null; // dash.js instance
+    this.hls = null; // HLS.js instance
+    this.mts = null; // mpegts.js instance
+    this.dash = null; // dash.js instance
     this.videoElement = null;
     this.onTracksChangedCallback = null;
+    this.currentStreamOptions = {};
+    this._decoderCache = new Map();
+    this._fpsSample = { frames: 0, time: 0, fps: null };
 
-    this.prefLanguage = localStorage.getItem('player-pref-lang')    || 'und';
-    this.prefQuality  = localStorage.getItem('player-pref-quality') || 'auto';
+    this.prefLanguage = localStorage.getItem('player-pref-lang') || 'und';
+    this.prefQuality = localStorage.getItem('player-pref-quality') || 'auto';
   }
 
   // ─── Init ─────────────────────────────────────────────────────────────────
@@ -33,8 +36,8 @@ export class PlayerSystem {
       return false;
     }
 
-    const hlsOk  = Hls.isSupported();
-    const mtsOk  = mpegts.isSupported();
+    const hlsOk = Hls.isSupported();
+    const mtsOk = mpegts.isSupported();
     const nativeHls = !!this.videoElement.canPlayType('application/vnd.apple.mpegurl');
 
     if (!hlsOk && !nativeHls) {
@@ -56,6 +59,8 @@ export class PlayerSystem {
 
     this.hideErrorOverlay();
     this._destroyAll();
+    this.currentStreamOptions = options || {};
+    this._fpsSample = { frames: 0, time: 0, fps: null };
 
     const streamUrl = url.trim();
     console.log('[Player] Loading:', streamUrl);
@@ -96,20 +101,20 @@ export class PlayerSystem {
     }
 
     this.hls = new Hls({
-      manifestLoadingMaxRetry:       6,
-      manifestLoadingRetryDelay:     500,
+      manifestLoadingMaxRetry: 6,
+      manifestLoadingRetryDelay: 500,
       manifestLoadingMaxRetryTimeout: 8000,
-      levelLoadingMaxRetry:          6,
-      levelLoadingRetryDelay:        500,
-      fragLoadingMaxRetry:           6,
-      fragLoadingRetryDelay:         500,
-      maxBufferLength:               60,          // Increased for smoother high-res playback
-      maxMaxBufferLength:            120,         // Allow larger buffer overall
-      maxBufferSize:                 120 * 1000 * 1000, // 120MB buffer limit (prevents early dumping)
-      liveSyncDurationCount:         5,           // Stay further from the live edge to prevent stuttering
-      enableWorker:                  true,
-      startLevel:                    -1,          // Automatic initial quality
-      abrEwmaDefaultEstimate:        1500000,     // Start at 1.5 Mbps to avoid initial high-res freezing
+      levelLoadingMaxRetry: 6,
+      levelLoadingRetryDelay: 500,
+      fragLoadingMaxRetry: 6,
+      fragLoadingRetryDelay: 500,
+      maxBufferLength: 60,          // Increased for smoother high-res playback
+      maxMaxBufferLength: 120,         // Allow larger buffer overall
+      maxBufferSize: 120 * 1000 * 1000, // 120MB buffer limit (prevents early dumping)
+      liveSyncDurationCount: 5,           // Stay further from the live edge to prevent stuttering
+      enableWorker: true,
+      startLevel: -1,          // Automatic initial quality
+      abrEwmaDefaultEstimate: 1500000,     // Start at 1.5 Mbps to avoid initial high-res freezing
     });
 
     this.hls.loadSource(url);
@@ -124,8 +129,8 @@ export class PlayerSystem {
     });
 
     this.hls.on(Hls.Events.AUDIO_TRACKS_UPDATED, () => this._notifyTracksChanged());
-    this.hls.on(Hls.Events.LEVEL_SWITCHED,        () => this._notifyTracksChanged());
-    this.hls.on(Hls.Events.FRAG_CHANGED,          () => this._notifyTracksChanged());
+    this.hls.on(Hls.Events.LEVEL_SWITCHED, () => this._notifyTracksChanged());
+    this.hls.on(Hls.Events.FRAG_CHANGED, () => this._notifyTracksChanged());
 
     this.hls.on(Hls.Events.ERROR, (_evt, data) => {
       console.warn('[HLS Error]', data.type, data.details, data.fatal ? '(FATAL)' : '');
@@ -255,9 +260,9 @@ export class PlayerSystem {
     this.dash = MediaPlayer().create();
 
     this.dash.updateSettings({
-        debug: {
-            logLevel: Debug.LOG_LEVEL_NONE
-        }
+      debug: {
+        logLevel: Debug.LOG_LEVEL_NONE
+      }
     });
 
     this.dash.initialize(this.videoElement, null, true);
@@ -277,7 +282,7 @@ export class PlayerSystem {
         urlObj.searchParams.delete('ck');
         url = urlObj.toString();
       }
-    } catch(e) {
+    } catch (e) {
       console.warn('[Player] Failed to parse ClearKey from URL', e);
     }
 
@@ -365,10 +370,10 @@ export class PlayerSystem {
     this.dash.on(MediaPlayer.events.ERROR, (e) => {
       console.warn('[DASH Error]', e);
       if (e.error === 'download') {
-         this.showErrorOverlay('Stream unreachable — network error.');
+        this.showErrorOverlay('Stream unreachable — network error.');
       } else {
-         const errMsg = typeof e.error === 'object' ? (e.error.message || e.error.code || JSON.stringify(e.error)) : e.error;
-         this.showErrorOverlay(`DASH Error: ${errMsg || 'Unknown'}`);
+        const errMsg = typeof e.error === 'object' ? (e.error.message || e.error.code || JSON.stringify(e.error)) : e.error;
+        this.showErrorOverlay(`DASH Error: ${errMsg || 'Unknown'}`);
       }
     });
   }
@@ -384,26 +389,26 @@ export class PlayerSystem {
 
     this.mts = mpegts.createPlayer(
       {
-        type:          'mpegts',
+        type: 'mpegts',
         url,
-        isLive:        true,   // treat as live — don't buffer the whole file
-        hasVideo:      true,
-        hasAudio:      true,
-        cors:          true,
+        isLive: true,   // treat as live — don't buffer the whole file
+        hasVideo: true,
+        hasAudio: true,
+        cors: true,
       },
       {
-        enableWorker:           true,
+        enableWorker: true,
         liveBufferLatencyChasing: false,  // Disable aggressive latency chasing to stop frame drops & choppiness
-        fixAudioTimestampGap:   true,
+        fixAudioTimestampGap: true,
 
         // Aggressive recovery
-        autoCleanupSourceBuffer:  true,
+        autoCleanupSourceBuffer: true,
         autoCleanupMaxBackwardDuration: 30,
         autoCleanupMinBackwardDuration: 10,
 
         // Retry on network errors
         ioConfig: {
-          fetchTimeout:           10000,
+          fetchTimeout: 10000,
         },
       }
     );
@@ -438,8 +443,8 @@ export class PlayerSystem {
           // Video is still playing — show a soft, non-blocking banner.
           const codec = failedMime.replace('audio/mp4;codecs=', '');
           const label = codec === 'ec-3' ? 'Dolby Digital Plus (EC-3)'
-                      : codec === 'ac-3' ? 'Dolby Digital (AC-3)'
-                      : codec;
+            : codec === 'ac-3' ? 'Dolby Digital (AC-3)'
+              : codec;
           this.showWarningBanner(
             `⚠ Audio unavailable — ${label} is not supported by this browser. Video only.`
           );
@@ -512,7 +517,7 @@ export class PlayerSystem {
           activeQualityId = -1;
           currentQuality = 'auto';
         }
-      } catch (_) {}
+      } catch (_) { }
     }
 
     this.onTracksChangedCallback({
@@ -526,8 +531,120 @@ export class PlayerSystem {
     });
   }
 
+  _probeDecoder(kind, rawCodec, meta = {}) {
+    if (!rawCodec || typeof navigator === 'undefined' || !navigator.mediaCapabilities?.decodingInfo) {
+      return null;
+    }
+
+    const cleanCodec = String(rawCodec).trim();
+    const contentType = cleanCodec.includes('/')
+      ? cleanCodec
+      : `${kind === 'audio' ? 'audio/mp4' : 'video/mp4'}; codecs="${cleanCodec.replace(/"/g, '')}"`;
+
+    const cacheKey = `${kind}|${contentType}|${meta.width || 0}x${meta.height || 0}|${meta.drmActive ? 1 : 0}`;
+    if (this._decoderCache.has(cacheKey)) {
+      return this._decoderCache.get(cacheKey);
+    }
+
+    // Store pending marker so we don't fire duplicate probes before resolution
+    this._decoderCache.set(cacheKey, null);
+
+    const config =
+      kind === 'audio'
+        ? {
+          type: 'media-source',
+          audio: {
+            contentType,
+            bitrate: meta.bitrate || 128000,
+            samplerate: meta.samplerate || 48000
+          }
+        }
+        : {
+          type: 'media-source',
+          video: {
+            contentType,
+            width: meta.width || 1280,
+            height: meta.height || 720,
+            bitrate: meta.bitrate || 2000000,
+            framerate: meta.framerate || 25
+          }
+        };
+
+    navigator.mediaCapabilities
+      .decodingInfo(config)
+      .then((res) => {
+        let label = 'SW';
+        if (res?.powerEfficient) {
+          label = res.smooth && ((meta.height || 0) >= 720 || (meta.framerate || 0) >= 48 || meta.drmActive)
+            ? 'HW+'
+            : 'HW';
+        } else if (!res?.supported) {
+          label = 'SW';
+        }
+        this._decoderCache.set(cacheKey, label);
+      })
+      .catch(() => {
+        this._decoderCache.set(cacheKey, 'SW');
+      });
+
+    return null;
+  }
+
+  _getUnplayedBufferSeconds() {
+    const v = this.videoElement;
+    if (!v || !v.buffered || v.buffered.length === 0) return null;
+    const cur = v.currentTime || 0;
+    for (let i = 0; i < v.buffered.length; i++) {
+      const start = v.buffered.start(i);
+      const end = v.buffered.end(i);
+      if (cur >= start - 0.5 && cur <= end + 0.5) {
+        return Math.max(0, end - cur);
+      }
+    }
+    const lastEnd = v.buffered.end(v.buffered.length - 1);
+    return lastEnd > cur ? lastEnd - cur : 0;
+  }
+
+  _getMeasuredFps() {
+    const q = this.videoElement?.getVideoPlaybackQuality?.();
+    if (!q || typeof q.totalVideoFrames !== 'number') return null;
+    const now = performance.now();
+    if (this._fpsSample.time > 0) {
+      const dt = (now - this._fpsSample.time) / 1000;
+      const df = q.totalVideoFrames - this._fpsSample.frames;
+      if (dt >= 0.45 && df >= 0) {
+        const instant = df / dt;
+        this._fpsSample = {
+          frames: q.totalVideoFrames,
+          time: now,
+          fps: instant > 0 ? instant : this._fpsSample.fps
+        };
+      }
+    } else {
+      this._fpsSample = { frames: q.totalVideoFrames, time: now, fps: null };
+    }
+    return this._fpsSample.fps;
+  }
+
+  getLiveTelemetry() {
+    return this._getPlaybackInfo();
+  }
+
   _getPlaybackInfo() {
     const info = {};
+    let drmActive = Boolean(this.videoElement?.mediaKeys);
+    let drmScheme = drmActive
+      ? this.currentStreamOptions?.drm?.widevineLicenseUrl
+        ? 'Widevine'
+        : 'ClearKey'
+      : null;
+
+    let rawWidth = this.videoElement?.videoWidth || 0;
+    let rawHeight = this.videoElement?.videoHeight || 0;
+    let rawFpsNum = 0;
+    let rawVideoBitrateNum = 0;
+    let rawAudioBitrateNum = 0;
+    let rawSampleRateNum = 0;
 
     // ── HLS.js source ──────────────────────────────────────────────────────
     if (this.hls) {
@@ -537,26 +654,44 @@ export class PlayerSystem {
       const level = (this.hls.levels || [])[levelIdx];
 
       if (level) {
+        rawWidth = level.width || rawWidth;
+        rawHeight = level.height || rawHeight;
         if (level.width && level.height)
           info.resolution = `${level.width}×${level.height}`;
-        if (level.frameRate)
-          info.fps = `${parseFloat(level.frameRate).toFixed(2)} fps`;
-        if (level.bitrate)
+        if (level.frameRate) {
+          rawFpsNum = parseFloat(level.frameRate);
+          info.fps = `${rawFpsNum.toFixed(2)} fps`;
+        }
+        if (level.bitrate) {
+          rawVideoBitrateNum = level.bitrate;
           info.videoBitrate = `${Math.round(level.bitrate / 1000)} kbps`;
+        }
         if (level.videoCodec)
           info.videoCodec = level.videoCodec;
         if (level.audioCodec)
           info.audioCodec = level.audioCodec;
+        if (level.details?.encrypted || level.details?.levelkeys) {
+          drmActive = true;
+          drmScheme = drmScheme || 'HLS-AES';
+        }
+      }
+
+      if (this.hls.bandwidthEstimate) {
+        info.downloadSpeed = `${Math.round(this.hls.bandwidthEstimate / 8000)} KB/s`;
       }
 
       // Active audio track details
       const audioTrackIdx = this.hls.audioTrack;
       const audioTrack = (this.hls.audioTracks || [])[audioTrackIdx];
       if (audioTrack) {
-        if (audioTrack.samplerate)
+        if (audioTrack.samplerate) {
+          rawSampleRateNum = audioTrack.samplerate;
           info.audioSampleRate = `${audioTrack.samplerate} Hz`;
+        }
         if (audioTrack.lang)
           info.audioLanguage = audioTrack.lang.toUpperCase();
+        if (audioTrack.audioCodec && !info.audioCodec)
+          info.audioCodec = audioTrack.audioCodec;
       }
     }
 
@@ -565,29 +700,39 @@ export class PlayerSystem {
       try {
         const mi = this.mts.mediaInfo;
         if (mi) {
+          rawWidth = mi.width || rawWidth;
+          rawHeight = mi.height || rawHeight;
           if (mi.width && mi.height)
             info.resolution = `${mi.width}×${mi.height}`;
-          if (mi.fps)
-            info.fps = `${parseFloat(mi.fps).toFixed(2)} fps`;
-          if (mi.videoDataRate || mi.videoDatarate)
+          if (mi.fps) {
+            rawFpsNum = parseFloat(mi.fps);
+            info.fps = `${rawFpsNum.toFixed(2)} fps`;
+          }
+          if (mi.videoDataRate || mi.videoDatarate) {
+            rawVideoBitrateNum = (mi.videoDataRate || mi.videoDatarate) * 1000;
             info.videoBitrate = `${Math.round((mi.videoDataRate || mi.videoDatarate))} kbps`;
+          }
           if (mi.videoCodec)
             info.videoCodec = mi.videoCodec;
           if (mi.audioCodec)
             info.audioCodec = mi.audioCodec;
-          if (mi.audioSampleRate)
+          if (mi.audioSampleRate) {
+            rawSampleRateNum = mi.audioSampleRate;
             info.audioSampleRate = `${mi.audioSampleRate} Hz`;
+          }
           if (mi.audioChannelCount)
             info.audioChannels = `${mi.audioChannelCount} ch`;
-          if (mi.audioDataRate || mi.audioDatarate)
+          if (mi.audioDataRate || mi.audioDatarate) {
+            rawAudioBitrateNum = (mi.audioDataRate || mi.audioDatarate) * 1000;
             info.audioBitrate = `${Math.round((mi.audioDataRate || mi.audioDatarate))} kbps`;
+          }
         }
 
         // Supplement with statistics
         const si = this.mts.statisticsInfo;
         if (si && si.speed)
           info.downloadSpeed = `${si.speed.toFixed(0)} KB/s`;
-      } catch (_) {}
+      } catch (_) { }
     }
 
     // ── dash.js source ─────────────────────────────────────────────────────
@@ -595,30 +740,97 @@ export class PlayerSystem {
       try {
         const rep = this.dash.getCurrentRepresentationForType?.('video');
         if (rep) {
+          rawWidth = rep.width || rawWidth;
+          rawHeight = rep.height || rawHeight;
           if (rep.width && rep.height)
             info.resolution = `${rep.width}×${rep.height}`;
-          if (rep.frameRate)
-            info.fps = `${parseFloat(rep.frameRate).toFixed(2)} fps`;
-          if (rep.bandwidth)
+          if (rep.frameRate) {
+            rawFpsNum = parseFloat(rep.frameRate);
+            info.fps = `${rawFpsNum.toFixed(2)} fps`;
+          }
+          if (rep.bandwidth) {
+            rawVideoBitrateNum = rep.bandwidth;
             info.videoBitrate = `${Math.round(rep.bandwidth / 1000)} kbps`;
+          }
           if (rep.codecs)
             info.videoCodec = rep.codecs;
         }
+        const audioRep = this.dash.getCurrentRepresentationForType?.('audio');
         const audioTrack = this.dash.getCurrentTrackFor?.('audio');
+        if (audioRep) {
+          if (audioRep.bandwidth) {
+            rawAudioBitrateNum = audioRep.bandwidth;
+            info.audioBitrate = `${Math.round(audioRep.bandwidth / 1000)} kbps`;
+          }
+          if (audioRep.codecs && !info.audioCodec)
+            info.audioCodec = audioRep.codecs;
+        }
         if (audioTrack) {
           if (audioTrack.lang)
             info.audioLanguage = audioTrack.lang.toUpperCase();
           if (audioTrack.codec)
             info.audioCodec = audioTrack.codec;
+          if (audioTrack.audioSamplingRate || audioRep?.audioSamplingRate) {
+            rawSampleRateNum = Number(audioTrack.audioSamplingRate || audioRep?.audioSamplingRate);
+            if (rawSampleRateNum > 0) {
+              info.audioSampleRate = `${rawSampleRateNum} Hz`;
+            }
+          }
+          if (audioTrack.audioChannelConfiguration?.length)
+            info.audioChannels = `${audioTrack.audioChannelConfiguration[0].value || 2} ch`;
         }
-      } catch (_) {}
+        const avgThroughput = this.dash.getAverageThroughput?.('video');
+        if (avgThroughput) {
+          info.downloadSpeed = `${Math.round(avgThroughput / 8)} KB/s`;
+        }
+      } catch (_) { }
     }
 
-    // ── Native video element fallback ──────────────────────────────────────
+    // ── Native video element & real-time measurements ──────────────────────
     if (this.videoElement) {
-      if (!info.resolution && this.videoElement.videoWidth && this.videoElement.videoHeight)
+      if (!info.resolution && this.videoElement.videoWidth && this.videoElement.videoHeight) {
         info.resolution = `${this.videoElement.videoWidth}×${this.videoElement.videoHeight}`;
+      }
+      const measuredFps = this._getMeasuredFps();
+      if (measuredFps && !info.fps) {
+        rawFpsNum = measuredFps;
+        info.fps = `${measuredFps.toFixed(2)} fps`;
+      } else if (measuredFps) {
+        info.liveFps = `${measuredFps.toFixed(1)} fps`;
+      }
+
+      const bufSec = this._getUnplayedBufferSeconds();
+      if (bufSec !== null) {
+        info.bufferLength = `${bufSec.toFixed(1)} s`;
+      }
     }
+
+    if (
+      !drmActive &&
+      ((this.currentStreamOptions?.clearkeys && Object.keys(this.currentStreamOptions.clearkeys).length > 0) ||
+        this.currentStreamOptions?.drm?.widevineLicenseUrl)
+    ) {
+      drmActive = Boolean(this.videoElement?.mediaKeys);
+    }
+
+    info.drmStatus = drmActive ? 'Active' : 'Not Active';
+    if (drmScheme) info.drmScheme = drmScheme;
+
+    const vDec = this._probeDecoder('video', info.videoCodec, {
+      width: rawWidth,
+      height: rawHeight,
+      bitrate: rawVideoBitrateNum,
+      framerate: rawFpsNum,
+      drmActive
+    });
+    if (vDec) info.videoDecoder = vDec;
+
+    const aDec = this._probeDecoder('audio', info.audioCodec, {
+      bitrate: rawAudioBitrateNum,
+      samplerate: rawSampleRateNum,
+      drmActive
+    });
+    if (aDec) info.audioDecoder = aDec;
 
     return info;
   }
@@ -653,17 +865,30 @@ export class PlayerSystem {
     if (this.dash) {
       try {
         const list = this.dash.getRepresentationsByType('video') || [];
+        const heightCounts = new Map();
+        for (const rep of list) {
+          if (rep.height) {
+            heightCounts.set(rep.height, (heightCounts.get(rep.height) || 0) + 1);
+          }
+        }
         return list
-          .map((rep, index) => ({
-            id: index,
-            height: rep.height,
-            name: rep.height
-              ? `${rep.height}p`
-              : rep.bandwidth
-                ? `${Math.round(rep.bandwidth / 1000)} kbps`
-                : `Quality ${index + 1}`
-          }))
-          .sort((a, b) => (b.height || 0) - (a.height || 0));
+          .map((rep, index) => {
+            const kbps = rep.bandwidth ? `${Math.round(rep.bandwidth / 1000)} kbps` : '';
+            const resText = rep.width && rep.height ? `${rep.width}×${rep.height}` : rep.height ? `${rep.height}p` : '';
+            const duplicateHeight = rep.height && (heightCounts.get(rep.height) || 0) > 1;
+            const name = resText
+              ? duplicateHeight && kbps
+                ? `${rep.height}p · ${kbps}`
+                : `${rep.height}p${rep.width ? ` (${resText})` : ''}`
+              : kbps || `Quality ${index + 1}`;
+            return {
+              id: index,
+              height: rep.height,
+              bandwidth: rep.bandwidth || 0,
+              name
+            };
+          })
+          .sort((a, b) => (b.height || 0) - (a.height || 0) || (b.bandwidth || 0) - (a.bandwidth || 0));
       } catch (_) {
         return [];
       }
@@ -675,11 +900,19 @@ export class PlayerSystem {
         .map((l, index) => ({
           id: index,
           height: l.height,
-          name: l.height ? `${l.height}p` : `Quality ${index + 1}`
+          bandwidth: l.bitrate || 0,
+          name: l.height
+            ? `${l.height}p${l.width ? ` (${l.width}×${l.height})` : ''}`
+            : l.bitrate
+              ? `${Math.round(l.bitrate / 1000)} kbps`
+              : `Quality ${index + 1}`
         }))
         .sort((a, b) => {
-          if (a.height && b.height) {
+          if (a.height && b.height && a.height !== b.height) {
             return b.height - a.height;
+          }
+          if (b.bandwidth !== a.bandwidth) {
+            return b.bandwidth - a.bandwidth;
           }
           return b.id - a.id;
         });
@@ -707,7 +940,7 @@ export class PlayerSystem {
           }
           this._notifyTracksChanged();
         }
-      } catch (_) {}
+      } catch (_) { }
       return;
     }
     if (!this.hls) return;
@@ -727,6 +960,7 @@ export class PlayerSystem {
         this.hls.audioTrack = foundIdx;
       }
     }
+    this._notifyTracksChanged();
   }
 
   setVideoQuality(qualityIdOrHeight) {
@@ -755,7 +989,7 @@ export class PlayerSystem {
           }
           this._notifyTracksChanged();
         }
-      } catch (_) {}
+      } catch (_) { }
       return;
     }
     if (!this.hls) return;
@@ -782,6 +1016,7 @@ export class PlayerSystem {
       const foundIdx = (this.hls.levels || []).findIndex(l => l.height === targetHeight);
       this.hls.currentLevel = foundIdx !== -1 ? foundIdx : -1;
     }
+    this._notifyTracksChanged();
   }
 
   _applyPersistedQuality() {
@@ -810,11 +1045,11 @@ export class PlayerSystem {
 
   _hlsErrorMessage(data) {
     const map = {
-      [Hls.ErrorDetails.MANIFEST_LOAD_ERROR]:              'Stream unreachable — manifest failed to load.',
-      [Hls.ErrorDetails.MANIFEST_LOAD_TIMEOUT]:            'Stream timed out — server not responding.',
-      [Hls.ErrorDetails.MANIFEST_PARSING_ERROR]:           'Invalid stream — manifest could not be parsed.',
-      [Hls.ErrorDetails.LEVEL_LOAD_ERROR]:                 'Stream error — quality level unavailable.',
-      [Hls.ErrorDetails.FRAG_LOAD_ERROR]:                  'Stream error — segment failed to load.',
+      [Hls.ErrorDetails.MANIFEST_LOAD_ERROR]: 'Stream unreachable — manifest failed to load.',
+      [Hls.ErrorDetails.MANIFEST_LOAD_TIMEOUT]: 'Stream timed out — server not responding.',
+      [Hls.ErrorDetails.MANIFEST_PARSING_ERROR]: 'Invalid stream — manifest could not be parsed.',
+      [Hls.ErrorDetails.LEVEL_LOAD_ERROR]: 'Stream error — quality level unavailable.',
+      [Hls.ErrorDetails.FRAG_LOAD_ERROR]: 'Stream error — segment failed to load.',
       [Hls.ErrorDetails.BUFFER_INCOMPATIBLE_CODECS_ERROR]: 'Codec unsupported — browser cannot decode this stream.',
     };
     return map[data.details] || `Stream error: ${data.details}`;
