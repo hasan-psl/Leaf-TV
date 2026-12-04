@@ -17,6 +17,16 @@ const PLAYLIST_ONLINE_KEY = 'leaf-tv-online-playlist';
 const CUSTOM_PLAYLIST_KEY = 'leaf-tv-custom-playlist';
 const MIN_BUFFER_KEY = 'player-min-buffer';
 const DEFAULT_MIN_BUFFER_SEC = 15;
+const INITIAL_STREAM_META = {
+  hasTracks: false,
+  audioTracks: [],
+  subtitleTracks: [],
+  qualities: [],
+  activeAudioId: -1,
+  activeQualityId: -1,
+  activeSubtitleId: -1,
+  currentQuality: 'auto'
+};
 
 function shallowEqualObj(a, b) {
   if (a === b) return true;
@@ -97,14 +107,8 @@ export default function App() {
   const [favorites, setFavorites] = useState(loadSavedFavorites);
 
   const [playbackInfo, setPlaybackInfo] = useState({});
-  const [streamMeta, setStreamMeta] = useState({
-    hasTracks: false,
-    audioTracks: [],
-    qualities: [],
-    activeAudioId: -1,
-    activeQualityId: -1,
-    currentQuality: 'auto'
-  });
+  const [streamMeta, setStreamMeta] = useState(INITIAL_STREAM_META);
+  const [playerWarning, setPlayerWarning] = useState('');
 
   const [themeMode, setThemeMode] = useState(themeController.currentMode);
   const [resolvedTheme, setResolvedTheme] = useState(() =>
@@ -134,6 +138,7 @@ export default function App() {
 
   const playerRef = useRef(null);
   const playerContainerRef = useRef(null);
+  const subtitleContainerRef = useRef(null);
   const cardNavCloseTimerRef = useRef(null);
   const playlistLoaderRef = useRef(null);
   const playlistParserRef = useRef(null);
@@ -156,14 +161,8 @@ export default function App() {
     setActiveChannel(channel);
     setLeftOpenMobile(false);
     setPlaybackInfo({});
-    setStreamMeta({
-      hasTracks: false,
-      audioTracks: [],
-      qualities: [],
-      activeAudioId: -1,
-      activeQualityId: -1,
-      currentQuality: 'auto'
-    });
+    setPlayerWarning('');
+    setStreamMeta(INITIAL_STREAM_META);
     // Yield briefly so GooeyNav paints its initial animation frames before heavy stream teardown/MSE init
     clearTimeout(loadTimerRef.current);
     loadTimerRef.current = setTimeout(() => {
@@ -179,14 +178,8 @@ export default function App() {
     setGrouped(loadedGrouped);
     setSearchQuery('');
     setPlaybackInfo({});
-    setStreamMeta({
-      hasTracks: false,
-      audioTracks: [],
-      qualities: [],
-      activeAudioId: -1,
-      activeQualityId: -1,
-      currentQuality: 'auto'
-    });
+    setPlayerWarning('');
+    setStreamMeta(INITIAL_STREAM_META);
 
     if (loadedChannels.length > 0) {
       const first = loadedChannels[0];
@@ -219,13 +212,22 @@ export default function App() {
       playlistParserRef.current = parsePlaylistContent;
       const playerSystem = new PlayerSystem('video', 'player-error-overlay');
       playerRef.current = playerSystem;
+      if (subtitleContainerRef.current) {
+        playerSystem.setSubtitleContainer(subtitleContainerRef.current);
+      }
+
+      playerSystem.onWarningCallback = (msg) => {
+        if (!cancelled) setPlayerWarning(msg || '');
+      };
 
       playerSystem.onTracksChangedCallback = ({
         audioTracks,
+        subtitleTracks,
         qualities,
         currentQuality,
         activeAudioId,
         activeQualityId,
+        activeSubtitleId,
         playbackInfo: nextInfo
       }) => {
         if (cancelled) return;
@@ -233,9 +235,11 @@ export default function App() {
         setPlaybackInfo(prev => (shallowEqualObj(prev, safeInfo) ? prev : safeInfo));
 
         const nextAudio = audioTracks || [];
+        const nextSubtitles = subtitleTracks || [];
         const nextQualities = qualities || [];
         const nextAudioId = activeAudioId ?? -1;
         const nextQualityId = activeQualityId ?? -1;
+        const nextSubtitleId = activeSubtitleId ?? -1;
         const nextCurrentQuality = currentQuality || 'auto';
 
         setStreamMeta(prev => {
@@ -243,8 +247,10 @@ export default function App() {
             prev.hasTracks &&
             prev.activeAudioId === nextAudioId &&
             prev.activeQualityId === nextQualityId &&
+            prev.activeSubtitleId === nextSubtitleId &&
             prev.currentQuality === nextCurrentQuality &&
             tracksEqual(prev.audioTracks, nextAudio) &&
+            tracksEqual(prev.subtitleTracks, nextSubtitles) &&
             tracksEqual(prev.qualities, nextQualities)
           ) {
             return prev;
@@ -252,9 +258,11 @@ export default function App() {
           return {
             hasTracks: true,
             audioTracks: nextAudio,
+            subtitleTracks: nextSubtitles,
             qualities: nextQualities,
             activeAudioId: nextAudioId,
             activeQualityId: nextQualityId,
+            activeSubtitleId: nextSubtitleId,
             currentQuality: nextCurrentQuality
           };
         });
@@ -568,6 +576,22 @@ export default function App() {
     }));
   }, []);
 
+  const handleSubtitleChange = useCallback(val => {
+    playerRef.current?.setSubtitleTrack(val);
+    const parsed = parseInt(val, 10);
+    setStreamMeta(prev => ({
+      ...prev,
+      activeSubtitleId: Number.isFinite(parsed) ? parsed : -1
+    }));
+  }, []);
+
+  const handleMountSubtitleContainer = useCallback(el => {
+    subtitleContainerRef.current = el;
+    playerRef.current?.setSubtitleContainer(el);
+  }, []);
+
+  const handleDismissWarning = useCallback(() => setPlayerWarning(''), []);
+
   const handleOpenCardNav = useCallback(mode => {
     clearTimeout(cardNavCloseTimerRef.current);
     setCardNavMode(mode);
@@ -611,9 +635,11 @@ export default function App() {
 
   const {
     audioTracks = [],
+    subtitleTracks = [],
     qualities = [],
     activeAudioId = -1,
     activeQualityId = -1,
+    activeSubtitleId = -1,
     currentQuality = 'auto'
   } = streamMeta || {};
 
@@ -1172,6 +1198,12 @@ export default function App() {
                 currentQuality={currentQuality}
                 activeQualityId={activeQualityId}
                 onSelectQuality={handleQualityChange}
+                subtitleTracks={subtitleTracks}
+                activeSubtitleId={activeSubtitleId}
+                onSelectSubtitle={handleSubtitleChange}
+                warningMessage={playerWarning}
+                onDismissWarning={handleDismissWarning}
+                onMountSubtitleContainer={handleMountSubtitleContainer}
               />
               <div id="player-error-overlay" className="player-error-overlay" style={{ display: 'none' }} />
             </div>

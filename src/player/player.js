@@ -29,14 +29,27 @@ export class PlayerSystem {
     this.mts = null; // mpegts.js instance
     this.dash = null; // dash.js instance
     this.videoElement = null;
+    this.subtitleContainer = null;
     this.onTracksChangedCallback = null;
+    this.onWarningCallback = null;
     this.currentStreamOptions = {};
     this._decoderCache = new Map();
     this._fpsSample = { frames: 0, time: 0, fps: null };
+    this._removedVideoCodec = null;
+    this._videoCheckTimer = null;
 
     this.prefLanguage = localStorage.getItem('player-pref-lang') || 'und';
     this.prefQuality = localStorage.getItem('player-pref-quality') || 'auto';
     this.minBufferSeconds = clampMinBufferSeconds(localStorage.getItem(MIN_BUFFER_KEY));
+  }
+
+  setSubtitleContainer(element) {
+    this.subtitleContainer = element || null;
+    if (this.dash && this.subtitleContainer) {
+      try {
+        this.dash.attachTTMLRenderingDiv(this.subtitleContainer);
+      } catch (_) {}
+    }
   }
 
   // ─── Init ─────────────────────────────────────────────────────────────────
@@ -146,13 +159,17 @@ export class PlayerSystem {
 
     this.hls.on(Hls.Events.MANIFEST_PARSED, () => {
       console.log('[Player] HLS manifest parsed — playing');
+      this._filterUnsupportedHlsHdrLevels();
       this.videoElement.play().catch(e => console.warn('[Player] Autoplay blocked:', e));
       this._applyPersistedQuality();
       this._applyPersistedAudio();
       this._notifyTracksChanged();
+      this._scheduleAudioOnlyCheck();
     });
 
     this.hls.on(Hls.Events.AUDIO_TRACKS_UPDATED, () => this._notifyTracksChanged());
+    this.hls.on(Hls.Events.SUBTITLE_TRACKS_UPDATED, () => this._notifyTracksChanged());
+    this.hls.on(Hls.Events.SUBTITLE_TRACK_SWITCH, () => this._notifyTracksChanged());
     this.hls.on(Hls.Events.LEVEL_SWITCHED, () => this._notifyTracksChanged());
     this.hls.on(Hls.Events.FRAG_CHANGED, () => this._notifyTracksChanged());
 
@@ -280,8 +297,75 @@ export class PlayerSystem {
     return new XMLSerializer().serializeToString(doc);
   }
 
+  _isFirefoxDesktop() {
+    if (typeof navigator === 'undefined') return false;
+    const ua = navigator.userAgent || '';
+    return /Firefox\//i.test(ua) && !/Android|Mobile|Tablet/i.test(ua);
+  }
+
+  _isHdrOrHevcCodec(codec = '') {
+    return /^(?:hvc1|hev1|dvhe|dvh1|vp09\.0[23]|av01\.0\.\d+M\.1[02])/i.test(String(codec).trim());
+  }
+
+  _canPlayVideoCodec(codec) {
+    if (!codec || typeof MediaSource === 'undefined') return true;
+    const mime = codec.includes('/')
+      ? codec
+      : `video/mp4; codecs="${String(codec).replace(/"/g, '')}"`;
+    try {
+      return MediaSource.isTypeSupported(mime);
+    } catch {
+      return false;
+    }
+  }
+
+  _filterUnsupportedHlsHdrLevels() {
+    if (!this.hls || !Array.isArray(this.hls.levels) || this.hls.levels.length === 0) return;
+    const levels = this.hls.levels;
+    const hasSdrFallback = levels.some(
+      (lvl) => lvl.videoCodec && !this._isHdrOrHevcCodec(lvl.videoCodec) && this._canPlayVideoCodec(lvl.videoCodec)
+    );
+    if (hasSdrFallback && this._isFirefoxDesktop()) {
+      // Prevent ABR from switching into an HEVC/HDR tier when SDR AVC fallback exists
+      const highestSdrIdx = levels.reduce(
+        (best, lvl, idx) => (!this._isHdrOrHevcCodec(lvl.videoCodec || '') ? idx : best),
+        -1
+      );
+      if (highestSdrIdx >= 0 && this.hls.levels.some((l) => this._isHdrOrHevcCodec(l.videoCodec || ''))) {
+        this.hls.autoLevelCapping = highestSdrIdx;
+      }
+    }
+    const allUnsupported = levels.every(
+      (lvl) => lvl.videoCodec && !this._canPlayVideoCodec(lvl.videoCodec)
+    );
+    if (allUnsupported) {
+      const sampleCodec = levels[0]?.videoCodec || 'HDR/HEVC';
+      this.showWarningBanner(
+        `Video codec (${sampleCodec}) is unsupported by this browser — playing audio only.`
+      );
+    }
+  }
+
+  _scheduleAudioOnlyCheck() {
+    clearTimeout(this._videoCheckTimer);
+    this._videoCheckTimer = setTimeout(() => {
+      const v = this.videoElement;
+      if (!v) return;
+      // If stream is actively running / has audio readyState >= 2 yet zero video dimensions
+      if (v.readyState >= 2 && v.videoWidth === 0 && v.videoHeight === 0) {
+        const codecLabel = this._removedVideoCodec || this._getPlaybackInfo()?.videoCodec || 'HEVC / HDR';
+        this.showWarningBanner(
+          `Video track (${codecLabel}) cannot be decoded by this browser — playing audio only.`
+        );
+      } else if (v.videoWidth > 0) {
+        this._hideWarningBanner();
+      }
+    }, 4500);
+  }
+
   _loadDash(url, options = {}) {
     const minBuf = clampMinBufferSeconds(this.minBufferSeconds);
+    const isFirefoxDesktop = this._isFirefoxDesktop();
 
     this.dash = MediaPlayer().create();
 
@@ -290,6 +374,13 @@ export class PlayerSystem {
         logLevel: Debug.LOG_LEVEL_NONE
       },
       streaming: {
+        capabilities: {
+          // Desktop Firefox MediaCapabilities rejects PQ/HLG transferFunction/HDR metadata
+          // even when MediaSource can decode the bitstream, causing dash.js to drop all video tracks.
+          useMediaCapabilitiesApi: !isFirefoxDesktop,
+          filterVideoColorimetryEssentialProperties: false,
+          filterHDRMetadataFormatEssentialProperties: false,
+        },
         timeShiftBuffer: {
           calcFromSegmentTimeline: true,
           fallbackToSegmentTimeline: true
@@ -340,6 +431,12 @@ export class PlayerSystem {
     });
 
     this.dash.initialize(this.videoElement, null, true);
+
+    if (this.subtitleContainer) {
+      try {
+        this.dash.attachTTMLRenderingDiv(this.subtitleContainer);
+      } catch (_) {}
+    }
 
     let keysHex = options?.clearkeys ? { ...options.clearkeys } : null;
 
@@ -408,6 +505,26 @@ export class PlayerSystem {
     this.dash.attachSource(url);
 
     this.dash.on(MediaPlayer.events.STREAM_INITIALIZED, () => {
+      const videoTracks = this.dash?.getTracksFor?.('video') || [];
+      const audioTracks = this.dash?.getTracksFor?.('audio') || [];
+      if (videoTracks.length === 0 && audioTracks.length > 0) {
+        const codecLabel = this._removedVideoCodec || 'HEVC / HDR';
+        this.showWarningBanner(
+          `Video track (${codecLabel}) is not supported by this browser — playing audio only.`
+        );
+      }
+      this._notifyTracksChanged();
+      this._scheduleAudioOnlyCheck();
+    });
+
+    this.dash.on(MediaPlayer.events.ADAPTATION_SET_REMOVED_NO_CAPABILITIES, (e) => {
+      const as = e?.adaptationSet;
+      if (as?.mimeType?.startsWith('video')) {
+        this._removedVideoCodec = as.codecs || 'HEVC / HDR';
+      }
+    });
+
+    this.dash.on(MediaPlayer.events.TEXT_TRACKS_ADDED, () => {
       this._notifyTracksChanged();
     });
 
@@ -533,7 +650,13 @@ export class PlayerSystem {
   // ─── Cleanup ──────────────────────────────────────────────────────────────
 
   _destroyAll() {
+    clearTimeout(this._videoCheckTimer);
+    this._videoCheckTimer = null;
+    this._removedVideoCodec = null;
     this._hideWarningBanner();
+    if (this.subtitleContainer) {
+      this.subtitleContainer.innerHTML = '';
+    }
     if (this.hls) {
       this.hls.destroy();
       this.hls = null;
@@ -564,11 +687,13 @@ export class PlayerSystem {
 
     let activeAudioId = -1;
     let activeQualityId = -1;
+    let activeSubtitleId = -1;
     let currentQuality = this.prefQuality;
 
     if (this.hls) {
       activeAudioId = this.hls.audioTrack;
       activeQualityId = this.hls.currentLevel;
+      activeSubtitleId = typeof this.hls.subtitleTrack === 'number' ? this.hls.subtitleTrack : -1;
     } else if (this.dash) {
       try {
         const audioTracks = this.dash.getTracksFor('audio') || [];
@@ -577,6 +702,17 @@ export class PlayerSystem {
           activeAudioId = audioTracks.findIndex(
             (t) => t.id === curAudio.id && t.lang === curAudio.lang
           );
+        }
+        if (this.dash.isTextEnabled?.()) {
+          const textTracks = this.dash.getTracksFor('text') || [];
+          const curText = this.dash.getCurrentTrackFor('text');
+          if (curText) {
+            activeSubtitleId = textTracks.findIndex(
+              (t) => t.id === curText.id && t.lang === curText.lang
+            );
+          }
+        } else {
+          activeSubtitleId = -1;
         }
         const autoAbr = this.dash.getSettings?.().streaming?.abr?.autoSwitchBitrate?.video;
         if (autoAbr === false) {
@@ -591,15 +727,22 @@ export class PlayerSystem {
           currentQuality = 'auto';
         }
       } catch (_) { }
+    } else if (this.videoElement?.textTracks) {
+      const tracks = Array.from(this.videoElement.textTracks).filter(
+        (t) => t.kind === 'subtitles' || t.kind === 'captions'
+      );
+      activeSubtitleId = tracks.findIndex((t) => t.mode === 'showing');
     }
 
     this.onTracksChangedCallback({
       audioTracks: this._getAudioTracks(),
+      subtitleTracks: this._getSubtitleTracks(),
       qualities: this._getVideoQualities(),
       currentLang: this.prefLanguage,
       currentQuality,
       activeAudioId,
       activeQualityId,
+      activeSubtitleId,
       playbackInfo: this._getPlaybackInfo(),
     });
   }
@@ -934,6 +1077,44 @@ export class PlayerSystem {
     }
   }
 
+  _getSubtitleTracks() {
+    if (this.dash) {
+      try {
+        const list = this.dash.getTracksFor('text') || [];
+        return list.map((t, index) => ({
+          id: index,
+          language: t.lang || 'und',
+          name: (t.labels && t.labels[0]?.text) || t.lang || `Subtitle ${index + 1}`
+        }));
+      } catch (_) {
+        return [];
+      }
+    }
+    if (this.hls) {
+      try {
+        const list = this.hls.subtitleTracks || [];
+        return list.map((t, index) => ({
+          id: index,
+          language: t.lang || 'und',
+          name: t.name || t.lang || `Subtitle ${index + 1}`
+        }));
+      } catch (_) {
+        return [];
+      }
+    }
+    if (this.videoElement?.textTracks) {
+      const tracks = Array.from(this.videoElement.textTracks).filter(
+        (t) => t.kind === 'subtitles' || t.kind === 'captions'
+      );
+      return tracks.map((t, index) => ({
+        id: index,
+        language: t.language || 'und',
+        name: t.label || t.language || `Subtitle ${index + 1}`
+      }));
+    }
+    return [];
+  }
+
   _getVideoQualities() {
     if (this.dash) {
       try {
@@ -995,6 +1176,53 @@ export class PlayerSystem {
   }
 
   // ─── Public API ───────────────────────────────────────────────────────────
+
+  setSubtitleTrack(trackIdOrOff) {
+    const isOff =
+      trackIdOrOff === 'off' ||
+      trackIdOrOff === -1 ||
+      trackIdOrOff === '-1' ||
+      trackIdOrOff === null ||
+      trackIdOrOff === undefined;
+    const idx = isOff ? -1 : parseInt(trackIdOrOff, 10);
+
+    if (this.dash) {
+      try {
+        if (idx < 0 || Number.isNaN(idx)) {
+          this.dash.enableText(false);
+        } else {
+          this.dash.enableText(true);
+          this.dash.setTextTrack(idx);
+        }
+      } catch (_) {}
+      this._notifyTracksChanged();
+      return;
+    }
+
+    if (this.hls) {
+      try {
+        if (idx < 0 || Number.isNaN(idx)) {
+          this.hls.subtitleTrack = -1;
+          this.hls.subtitleDisplay = false;
+        } else {
+          this.hls.subtitleDisplay = true;
+          this.hls.subtitleTrack = idx;
+        }
+      } catch (_) {}
+      this._notifyTracksChanged();
+      return;
+    }
+
+    if (this.videoElement?.textTracks) {
+      const tracks = Array.from(this.videoElement.textTracks).filter(
+        (t) => t.kind === 'subtitles' || t.kind === 'captions'
+      );
+      tracks.forEach((t, i) => {
+        t.mode = i === idx ? 'showing' : 'disabled';
+      });
+      this._notifyTracksChanged();
+    }
+  }
 
   setMinimumBuffer(seconds) {
     const next = clampMinBufferSeconds(seconds);
@@ -1183,9 +1411,10 @@ export class PlayerSystem {
 
   showWarningBanner(message) {
     console.warn('[Player Warning]:', message);
+    this.onWarningCallback?.(message || '');
   }
 
   _hideWarningBanner() {
-    // No-op since banner UI is disabled
+    this.onWarningCallback?.('');
   }
 }

@@ -1,4 +1,5 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { formatAudioTrackLabel } from './NowPlayingBar';
 
 function formatClock(totalSeconds) {
   if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return '00:00';
@@ -57,7 +58,13 @@ function VideoControls({
   qualities = [],
   currentQuality = 'auto',
   activeQualityId = -1,
-  onSelectQuality
+  onSelectQuality,
+  subtitleTracks = [],
+  activeSubtitleId = -1,
+  onSelectSubtitle,
+  warningMessage = '',
+  onDismissWarning,
+  onMountSubtitleContainer
 }) {
   const [paused, setPaused] = useState(true);
   const [buffering, setBuffering] = useState(false);
@@ -67,7 +74,7 @@ function VideoControls({
   const [visible, setVisible] = useState(true);
   const [volumeTrayOpen, setVolumeTrayOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [openSelect, setOpenSelect] = useState(null); // 'quality' | 'speed' | null
+  const [openSelect, setOpenSelect] = useState(null); // 'quality' | 'subtitle' | 'speed' | null
   const [playbackSpeed, setPlaybackSpeed] = useState('1');
   const [hoverPreview, setHoverPreview] = useState({ visible: false, pct: 0, text: '00:00' });
 
@@ -90,6 +97,11 @@ function VideoControls({
   const volSliderRef = useRef(null);
   const settingsPanelRef = useRef(null);
   const settingsBtnRef = useRef(null);
+  const subtitleContainerRef = useRef(null);
+
+  useEffect(() => {
+    onMountSubtitleContainer?.(subtitleContainerRef.current);
+  }, [onMountSubtitleContainer]);
 
   settingsOpenRef.current = settingsOpen;
 
@@ -432,6 +444,26 @@ function VideoControls({
     return SPEED_OPTIONS.find(s => s.value === playbackSpeed)?.label || 'Normal';
   }, [playbackSpeed]);
 
+  const hasSubtitles = subtitleTracks.length > 0;
+
+  const subtitleOptions = useMemo(() => {
+    if (!hasSubtitles) return [];
+    return [
+      { value: '-1', label: 'Off' },
+      ...subtitleTracks.map((t, idx) => ({
+        value: String(t.id),
+        label: formatAudioTrackLabel(t, idx, subtitleTracks.length)
+      }))
+    ];
+  }, [hasSubtitles, subtitleTracks]);
+
+  const activeSubtitleLabel = useMemo(() => {
+    if (!hasSubtitles) return 'None';
+    if (activeSubtitleId < 0) return 'Off';
+    const match = subtitleOptions.find(opt => opt.value === String(activeSubtitleId));
+    return match ? match.label : 'Off';
+  }, [hasSubtitles, activeSubtitleId, subtitleOptions]);
+
   const progressPct =
     timeline.max > timeline.min
       ? Math.min(100, Math.max(0, ((timeline.value - timeline.min) / (timeline.max - timeline.min)) * 100))
@@ -475,6 +507,26 @@ function VideoControls({
           <feDisplacementMap in="SourceGraphic" in2="softMap" scale="110" xChannelSelector="R" yChannelSelector="G" />
         </filter>
       </svg>
+
+      {/* Subtitle rendering stage (used by DASH TTML captions) */}
+      <div ref={subtitleContainerRef} className="lg-subtitle-layer" aria-live="polite" />
+
+      {/* Browser codec / HDR audio-only warning banner */}
+      {warningMessage && (
+        <div className="lg-warning-toast" role="status" onClick={e => e.stopPropagation()}>
+          <span className="lg-warning-text">{warningMessage}</span>
+          {onDismissWarning && (
+            <button
+              type="button"
+              className="lg-warning-dismiss"
+              aria-label="Dismiss warning"
+              onClick={onDismissWarning}
+            >
+              ×
+            </button>
+          )}
+        </div>
+      )}
 
       {/* Clickable stage for play/pause & double-click fullscreen */}
       <div
@@ -586,6 +638,52 @@ function VideoControls({
                   );
                 })}
               </div>
+            </div>
+          </div>
+
+          <div className="lg-setting-item">
+            <span>Subtitle</span>
+            <div
+              className={`lg-glass-select ${openSelect === 'subtitle' ? 'open' : ''} ${
+                !hasSubtitles ? 'is-disabled' : ''
+              }`}
+              aria-disabled={!hasSubtitles}
+            >
+              <button
+                type="button"
+                id="player-subtitle-trigger"
+                className="lg-glass-select-trigger"
+                disabled={!hasSubtitles}
+                onClick={() => {
+                  if (!hasSubtitles) return;
+                  setOpenSelect(prev => (prev === 'subtitle' ? null : 'subtitle'));
+                }}
+              >
+                <span className="lg-glass-select-value">{activeSubtitleLabel}</span>
+                <svg className="lg-glass-select-arrow" viewBox="0 0 10 6">
+                  <path d="M0 0l5 6 5-6z" fill="white" />
+                </svg>
+              </button>
+              {hasSubtitles && (
+                <div className="lg-glass-select-options">
+                  {subtitleOptions.map(opt => {
+                    const isSel = String(activeSubtitleId) === opt.value;
+                    return (
+                      <button
+                        type="button"
+                        key={opt.value}
+                        className={`lg-glass-select-option ${isSel ? 'selected' : ''}`}
+                        onClick={() => {
+                          onSelectSubtitle?.(opt.value);
+                          setOpenSelect(null);
+                        }}
+                      >
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </div>
           </div>
 
