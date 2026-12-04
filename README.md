@@ -28,7 +28,7 @@
   <img src="resources/screenshots/desktop-dark-overview.png" alt="Leaf-TV Desktop Overview — Dark Theme" width="100%" />
 </p>
 <p align="center">
-  <sub><strong>Caption:</strong> Full desktop interface in Dark theme showing the header with the interactive <code>Leaf-TV</code> particle wordmark and live clock, the frosted channel sidebar with <code>GooeyNav</code> category/channel pills and magnetic <code>FluidGlass</code> hover refraction, the 16:9 Liquid Glass video player, and the bottom Now Playing telemetry bar.</sub>
+  <sub>Full desktop interface in Dark theme showing the header with the interactive <code>Leaf-TV</code> particle wordmark and live clock, the frosted channel sidebar with <code>GooeyNav</code> category/channel pills and magnetic <code>FluidGlass</code> hover refraction, the 16:9 Liquid Glass video player, and the bottom Now Playing telemetry bar.</sub>
 </p>
 
 ### Liquid Glass Video Player & Settings Flyout
@@ -36,7 +36,7 @@
   <img src="resources/screenshots/player-liquid-glass-controls.png" alt="Liquid Glass Player Controls and Settings Cog Menu" width="90%" />
 </p>
 <p align="center">
-  <sub><strong>Caption:</strong> Auto-hiding Liquid Glass player overlay featuring centered glass Play/Pause and ±10s seek bubbles, the relative <code>Elapsed &lt;seekbar&gt; Buffered</code> timeline with live-edge catch-up badge, vertical glass volume slider, and the Settings flyout displaying Quality, Subtitle, and Playback Speed controls.</sub>
+  <sub>Auto-hiding Liquid Glass player overlay featuring centered glass Play/Pause and ±10s seek bubbles, the relative <code>Elapsed &lt;seekbar&gt; Buffered</code> timeline with live-edge catch-up badge, vertical glass volume slider, and the Settings flyout displaying Quality, Subtitle, and Playback Speed controls.</sub>
 </p>
 
 ### `<CardNav />` Telemetry, Resolution & Language Inspectors
@@ -45,12 +45,12 @@
     <td width="50%" align="center">
       <img src="resources/screenshots/cardnav-video-audio-telemetry.png" alt="CardNav Video and Audio Stream Telemetry" width="100%" />
       <br />
-      <sub><strong>Caption 1 — Video & Audio Telemetry:</strong> Two-card <code>&lt;CardNav /&gt;</code> inspector opened from the Now Playing codec stack, displaying full codec strings, <code>HW</code>/<code>HW+</code>/<code>SW</code> decoder detection, DRM status, live FPS, bitrate, and real-time unplayed buffer length.</sub>
+      <sub><strong>Video & Audio Telemetry:</strong> Two-card <code>&lt;CardNav /&gt;</code> inspector opened from the Now Playing codec stack, displaying full codec strings, <code>HW</code>/<code>HW+</code>/<code>SW</code> decoder detection, DRM status, live FPS, bitrate, and real-time unplayed buffer length.</sub>
     </td>
     <td width="50%" align="center">
       <img src="resources/screenshots/cardnav-resolution-language.png" alt="CardNav Resolution and Audio Track Selector" width="100%" />
       <br />
-      <sub><strong>Caption 2 — Resolution & Language Pickers:</strong> Scrollable <code>&lt;CardNav /&gt;</code> selector cards triggered from the <code>RES</code> or <code>LANG</code> telemetry pills, showing adaptive/manual resolutions and localized language names (e.g., <code>English</code>, <code>Portuguese</code>, or <code>Default Track</code>).</sub>
+      <sub><strong>Resolution & Language Pickers:</strong> Scrollable <code>&lt;CardNav /&gt;</code> selector cards triggered from the <code>RES</code> or <code>LANG</code> telemetry pills, showing adaptive/manual resolutions and localized language names (e.g., <code>English</code>, <code>Portuguese</code>, or <code>Default Track</code>).</sub>
     </td>
   </tr>
 </table>
@@ -61,12 +61,12 @@
     <td width="50%" align="center">
       <img src="resources/screenshots/staggered-menu-playlist.png" alt="Staggered Options Drawer and Custom Playlist Manager" width="100%" />
       <br />
-      <sub><strong>Caption 1 — Options Drawer & Playlists:</strong> GSAP-animated right-hand <code>StaggeredMenu</code> showing Audio Track, Video Quality, Minimum Buffer (<code>5–60s</code>), Falling Leaves toggle, Eco Mode toggle, and the Playlist Manager (Online vendor toggle + local <code>.m3u</code>/<code>.json</code>/<code>.xml</code> chooser and status line).</sub>
+      <sub><strong>Options Drawer & Playlists:</strong> GSAP-animated right-hand <code>StaggeredMenu</code> showing Audio Track, Video Quality, Minimum Buffer (<code>5–60s</code>), Falling Leaves toggle, Eco Mode toggle, and the Playlist Manager (Online vendor toggle + local <code>.m3u</code>/<code>.json</code>/<code>.xml</code> chooser and status line).</sub>
     </td>
     <td width="50%" align="center">
       <img src="resources/screenshots/light-theme-and-eco-mode.png" alt="Leaf-TV Light Theme Interface" width="100%" />
       <br />
-      <sub><strong>Caption 2 — Light Theme & Contrast:</strong> Leaf-TV in Light mode showing adaptive frosted surface tints, deep emerald accents, and clean readability across the sidebar, player bar, and ambient backdrop.</sub>
+      <sub><strong>Light Theme & Contrast:</strong> Leaf-TV in Light mode showing adaptive frosted surface tints, deep emerald accents, and clean readability across the sidebar, player bar, and ambient backdrop.</sub>
     </td>
   </tr>
 </table>
@@ -77,12 +77,12 @@
     <td width="60%" align="center">
       <img src="resources/screenshots/dev-lanyard-3d.png" alt="3D Holographic Developer Lanyard Modal" width="100%" />
       <br />
-      <sub><strong>Caption 1 — 3D Developer Badge:</strong> Interactive Three.js holographic <code>&lt;Lanyard /&gt;</code> badge triggered from the footer (<em>"Curious about the dev?"</em>), lazy-loaded on demand.</sub>
+      <sub><strong>3D Developer Badge:</strong> Interactive Three.js holographic <code>&lt;Lanyard /&gt;</code> badge triggered from the footer (<em>"Curious about the dev?"</em>), lazy-loaded on demand.</sub>
     </td>
     <td width="40%" align="center">
       <img src="resources/screenshots/mobile-responsive.png" alt="Leaf-TV Mobile Responsive Drawer and Player" width="100%" />
       <br />
-      <sub><strong>Caption 2 — Mobile Layout:</strong> Touch-optimized mobile viewport with top view channels list card, full-width player, and compact telemetry bar.</sub>
+      <sub><strong>Mobile Layout:</strong> Touch-optimized mobile viewport with top view channels list card, full-width player, and compact telemetry bar.</sub>
     </td>
   </tr>
 </table>
