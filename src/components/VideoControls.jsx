@@ -85,24 +85,42 @@ function VideoControls({
   const hideTimerRef = useRef(null);
   const seekingRef = useRef(false);
   const draggingVolRef = useRef(false);
+  const settingsOpenRef = useRef(settingsOpen);
   const progressBarRef = useRef(null);
   const volSliderRef = useRef(null);
   const settingsPanelRef = useRef(null);
   const settingsBtnRef = useRef(null);
 
-  const resetAutoHide = useCallback(() => {
-    setVisible(true);
+  settingsOpenRef.current = settingsOpen;
+
+  const scheduleAutoHide = useCallback((delayMs = 2500) => {
     clearTimeout(hideTimerRef.current);
     const video = document.getElementById('video');
-    if (video && !video.paused && !settingsOpen) {
+    if (video && !video.paused && !settingsOpenRef.current) {
       hideTimerRef.current = setTimeout(() => {
-        if (!seekingRef.current && !draggingVolRef.current) {
+        if (!seekingRef.current && !draggingVolRef.current && !settingsOpenRef.current) {
           setVisible(false);
           setVolumeTrayOpen(false);
+          setHoverPreview(prev => ({ ...prev, visible: false }));
         }
-      }, 2800);
+      }, delayMs);
     }
-  }, [settingsOpen]);
+  }, []);
+
+  const resetAutoHide = useCallback(() => {
+    setVisible(true);
+    scheduleAutoHide(2500);
+  }, [scheduleAutoHide]);
+
+  // Restart auto-hide timer when Settings panel is closed
+  useEffect(() => {
+    if (!settingsOpen) {
+      scheduleAutoHide(2500);
+    } else {
+      clearTimeout(hideTimerRef.current);
+      setVisible(true);
+    }
+  }, [settingsOpen, scheduleAutoHide]);
 
   // Reset timeline anchor and playback speed per channel switch
   useEffect(() => {
@@ -424,11 +442,13 @@ function VideoControls({
   return (
     <div
       className={`lg-player-overlay ${visible || settingsOpen ? 'is-visible' : ''}`}
+      onPointerMove={resetAutoHide}
       onMouseMove={resetAutoHide}
       onTouchStart={resetAutoHide}
       onMouseLeave={() => {
         setVolumeTrayOpen(false);
         setHoverPreview(prev => ({ ...prev, visible: false }));
+        scheduleAutoHide(350);
       }}
     >
       {/* Shared SVG displacement distortion filter for Liquid Glass surfaces */}
