@@ -778,6 +778,25 @@ const FluidGlass = ({
     let lost = false;
     let current = null;
 
+    let cachedContainerRect = null;
+    let cachedCandidates = [];
+    let rectsDirty = true;
+
+    const refreshRectCache = () => {
+      const s = settingsRef.current;
+      cachedContainerRect = container.getBoundingClientRect();
+      if (s?.magneticSelector) {
+        const nodes = container.querySelectorAll(s.magneticSelector);
+        cachedCandidates = Array.from(nodes, el => {
+          const rect = el.getBoundingClientRect();
+          return { el, rect };
+        }).filter(item => item.rect.width > 0 && item.rect.height > 0);
+      } else {
+        cachedCandidates = [];
+      }
+      rectsDirty = false;
+    };
+
     const updateMagnet = () => {
       const s = settingsRef.current;
       if (!s.magneticSelector || !pointer.inside) {
@@ -785,17 +804,21 @@ const FluidGlass = ({
         magnet.el = null;
         return;
       }
+      if (rectsDirty || !cachedContainerRect) {
+        refreshRectCache();
+      }
       const hit = document.elementFromPoint(pointer.clientX, pointer.clientY);
       let targetEl = hit && container.contains(hit) ? hit.closest(s.magneticSelector) : null;
+      let targetRect = null;
 
-      // Bridge small gaps (e.g., 4px margin between channel entries or side padding)
-      // by snapping to the nearest visible entry within tolerance instead of dismissing.
-      if (!targetEl) {
-        const candidates = container.querySelectorAll(s.magneticSelector);
+      if (targetEl) {
+        const found = cachedCandidates.find(c => c.el === targetEl);
+        targetRect = found ? found.rect : targetEl.getBoundingClientRect();
+      } else {
+        // Bridge small gaps (e.g., 4px margin between channel entries) using cached rects
         let bestDist = 22;
-        for (const el of candidates) {
-          const rect = el.getBoundingClientRect();
-          if (!rect.width || !rect.height) continue;
+        for (const item of cachedCandidates) {
+          const rect = item.rect;
           const dx =
             pointer.clientX < rect.left
               ? rect.left - pointer.clientX
@@ -811,19 +834,13 @@ const FluidGlass = ({
           const dist = Math.hypot(dx, dy);
           if (dist < bestDist) {
             bestDist = dist;
-            targetEl = el;
+            targetEl = item.el;
+            targetRect = rect;
           }
         }
       }
 
-      if (!targetEl || !container.contains(targetEl)) {
-        magnet.active = false;
-        magnet.el = null;
-        return;
-      }
-      const containerRect = container.getBoundingClientRect();
-      const elRect = targetEl.getBoundingClientRect();
-      if (!elRect.width || !elRect.height) {
+      if (!targetEl || !container.contains(targetEl) || !targetRect?.width || !targetRect?.height) {
         magnet.active = false;
         magnet.el = null;
         return;
@@ -831,11 +848,11 @@ const FluidGlass = ({
       const prevEl = magnet.el;
       magnet.active = true;
       magnet.el = targetEl;
-      magnet.cx = elRect.left - containerRect.left + elRect.width / 2;
-      magnet.cy = elRect.top - containerRect.top + elRect.height / 2;
+      magnet.cx = targetRect.left - cachedContainerRect.left + targetRect.width / 2;
+      magnet.cy = targetRect.top - cachedContainerRect.top + targetRect.height / 2;
       // Match the full hovered entry's width & height ratio (accounting slightly for perspective zoom)
-      magnet.targetSize = clamp(elRect.width * 0.93, 48, s.size);
-      magnet.targetRatio = clamp((elRect.height / Math.max(1, elRect.width)) * 0.96, 0.13, 0.48);
+      magnet.targetSize = clamp(targetRect.width * 0.93, 48, s.size);
+      magnet.targetRatio = clamp((targetRect.height / Math.max(1, targetRect.width)) * 0.96, 0.13, 0.48);
       if (prevEl !== targetEl) {
         if (!prevEl && s.hoverOnly && presence < 0.05) {
           body.x = magnet.cx;
@@ -1375,7 +1392,10 @@ const FluidGlass = ({
     };
 
     const locate = event => {
-      const rect = container.getBoundingClientRect();
+      if (rectsDirty || !cachedContainerRect) {
+        cachedContainerRect = container.getBoundingClientRect();
+      }
+      const rect = cachedContainerRect;
       return {
         x: event.clientX - rect.left,
         y: event.clientY - rect.top,
@@ -1399,6 +1419,7 @@ const FluidGlass = ({
       wake();
     };
     const onScroll = () => {
+      rectsDirty = true;
       if (!pointer.inside) return;
       updateMagnet();
       calm = false;
@@ -1465,7 +1486,12 @@ const FluidGlass = ({
       }
       wake();
     };
-    window.addEventListener('pointermove', onPointerMove, { passive: true });
+    const localHoverOnly = settingsRef.current.hoverOnly && settingsRef.current.interaction !== 'drag';
+    const moveTarget = localHoverOnly ? container : window;
+    moveTarget.addEventListener('pointermove', onPointerMove, { passive: true });
+    if (localHoverOnly) {
+      container.addEventListener('pointerleave', onLeave, { passive: true });
+    }
     window.addEventListener('pointerdown', onPointerDown, { passive: true });
     window.addEventListener('pointerup', onPointerUp, { passive: true });
     window.addEventListener('pointercancel', onLeave, { passive: true });
@@ -1483,10 +1509,15 @@ const FluidGlass = ({
     canvas.addEventListener('webglcontextrestored', onRestored);
 
     const resizeObserver = new ResizeObserver(() => {
+      rectsDirty = true;
       resize();
       wake();
     });
     resizeObserver.observe(container);
+    const childObserver = new MutationObserver(() => {
+      rectsDirty = true;
+    });
+    childObserver.observe(container, { childList: true, subtree: true });
     const playback = () => {
       if (!media.clip) return;
       if (visible && pageVisible) media.clip.play().catch(() => {});
@@ -1532,9 +1563,13 @@ const FluidGlass = ({
       cancelAnimationFrame(raf);
       wakeRef.current = null;
       resizeObserver.disconnect();
+      childObserver.disconnect();
       intersection.disconnect();
       themeObserver.disconnect();
-      window.removeEventListener('pointermove', onPointerMove);
+      moveTarget.removeEventListener('pointermove', onPointerMove);
+      if (localHoverOnly) {
+        container.removeEventListener('pointerleave', onLeave);
+      }
       window.removeEventListener('pointerdown', onPointerDown);
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('pointercancel', onLeave);

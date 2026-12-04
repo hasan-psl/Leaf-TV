@@ -1,6 +1,29 @@
-import Hls from 'hls.js';
-import mpegts from 'mpegts.js';
-import { MediaPlayer, Debug } from 'dashjs';
+// Engines (hls.js, mpegts.js, dashjs) are dynamically imported per stream format
+// so low-end clients only parse/compile the engine required for the active channel.
+let _hlsMod = null;
+let _mpegtsMod = null;
+let _dashMod = null;
+
+async function loadHlsLib() {
+  if (!_hlsMod) {
+    _hlsMod = (await import('hls.js')).default;
+  }
+  return _hlsMod;
+}
+
+async function loadMpegtsLib() {
+  if (!_mpegtsMod) {
+    _mpegtsMod = (await import('mpegts.js')).default;
+  }
+  return _mpegtsMod;
+}
+
+async function loadDashLib() {
+  if (!_dashMod) {
+    _dashMod = await import('dashjs');
+  }
+  return _dashMod;
+}
 
 /**
  * PlayerSystem — dual-engine video player
@@ -37,6 +60,7 @@ export class PlayerSystem {
     this._fpsSample = { frames: 0, time: 0, fps: null };
     this._removedVideoCodec = null;
     this._videoCheckTimer = null;
+    this._loadSeq = 0;
 
     this.prefLanguage = localStorage.getItem('player-pref-lang') || 'und';
     this.prefQuality = localStorage.getItem('player-pref-quality') || 'auto';
@@ -61,19 +85,15 @@ export class PlayerSystem {
       return false;
     }
 
-    const hlsOk = Hls.isSupported();
-    const mtsOk = mpegts.isSupported();
+    const mseOk = typeof MediaSource !== 'undefined' || typeof window?.ManagedMediaSource !== 'undefined';
     const nativeHls = !!this.videoElement.canPlayType('application/vnd.apple.mpegurl');
 
-    if (!hlsOk && !nativeHls) {
+    if (!mseOk && !nativeHls) {
       this.showErrorOverlay('Your browser does not support HLS streaming.');
       return false;
     }
-    if (!mtsOk) {
-      console.warn('[Player] mpegts.js not supported — .ts streams may not play');
-    }
 
-    console.log(`[Player] Ready  HLS.js=${hlsOk}  mpegts.js=${mtsOk}  native-HLS=${nativeHls}`);
+    console.log(`[Player] Ready  MSE=${mseOk}  native-HLS=${nativeHls}`);
     return true;
   }
 
@@ -82,6 +102,7 @@ export class PlayerSystem {
   async loadStream(url, options = {}) {
     if (!this.videoElement) return;
 
+    const loadId = ++this._loadSeq;
     this.hideErrorOverlay();
     this._destroyAll();
     this.currentStreamOptions = options || {};
@@ -92,11 +113,11 @@ export class PlayerSystem {
 
     // Route by URL type
     if (this._isDashUrl(streamUrl, options)) {
-      this._loadDash(streamUrl, options);
+      await this._loadDash(streamUrl, options, loadId);
     } else if (this._isTsUrl(streamUrl)) {
-      this._loadMpegTs(streamUrl);
+      await this._loadMpegTs(streamUrl, loadId);
     } else {
-      this._loadHls(streamUrl);
+      await this._loadHls(streamUrl, loadId);
     }
   }
 
@@ -117,7 +138,10 @@ export class PlayerSystem {
 
   // ─── HLS.js engine ────────────────────────────────────────────────────────
 
-  _loadHls(url) {
+  async _loadHls(url, loadId) {
+    const Hls = await loadHlsLib();
+    if (loadId !== this._loadSeq || !this.videoElement) return;
+
     // Safari / iOS: native HLS — no library needed
     if (!Hls.isSupported()) {
       this.videoElement.src = url;
@@ -186,7 +210,7 @@ export class PlayerSystem {
       } else {
         this.hls.destroy();
         this.hls = null;
-        this.showErrorOverlay(this._hlsErrorMessage(data));
+        this.showErrorOverlay(this._hlsErrorMessage(data, Hls));
       }
     });
   }
@@ -363,7 +387,10 @@ export class PlayerSystem {
     }, 4500);
   }
 
-  _loadDash(url, options = {}) {
+  async _loadDash(url, options = {}, loadId) {
+    const { MediaPlayer, Debug } = await loadDashLib();
+    if (loadId !== this._loadSeq || !this.videoElement) return;
+
     const minBuf = clampMinBufferSeconds(this.minBufferSeconds);
     const isFirefoxDesktop = this._isFirefoxDesktop();
 
@@ -571,7 +598,10 @@ export class PlayerSystem {
 
   // ─── mpegts.js engine ─────────────────────────────────────────────────────
 
-  _loadMpegTs(url) {
+  async _loadMpegTs(url, loadId) {
+    const mpegts = await loadMpegtsLib();
+    if (loadId !== this._loadSeq || !this.videoElement) return;
+
     if (!mpegts.isSupported()) {
       this.showErrorOverlay('Raw .ts streams require MSE support (not available in this browser).');
       return;
@@ -743,7 +773,7 @@ export class PlayerSystem {
       activeAudioId,
       activeQualityId,
       activeSubtitleId,
-      playbackInfo: this._getPlaybackInfo(),
+      playbackInfo: this._getPlaybackInfo({ includeRealtime: false }),
     });
   }
 
@@ -842,11 +872,11 @@ export class PlayerSystem {
     return this._fpsSample.fps;
   }
 
-  getLiveTelemetry() {
-    return this._getPlaybackInfo();
+  getLiveTelemetry(opts = {}) {
+    return this._getPlaybackInfo({ includeRealtime: opts.includeRealtime !== false });
   }
 
-  _getPlaybackInfo() {
+  _getPlaybackInfo({ includeRealtime = true } = {}) {
     const info = {};
     let drmActive = Boolean(this.videoElement?.mediaKeys);
     let drmScheme = drmActive
@@ -1007,17 +1037,21 @@ export class PlayerSystem {
       if (!info.resolution && this.videoElement.videoWidth && this.videoElement.videoHeight) {
         info.resolution = `${this.videoElement.videoWidth}×${this.videoElement.videoHeight}`;
       }
-      const measuredFps = this._getMeasuredFps();
-      if (measuredFps && !info.fps) {
-        rawFpsNum = measuredFps;
-        info.fps = `${measuredFps.toFixed(2)} fps`;
-      } else if (measuredFps) {
-        info.liveFps = `${measuredFps.toFixed(1)} fps`;
+      if (includeRealtime || !info.fps) {
+        const measuredFps = this._getMeasuredFps();
+        if (measuredFps && !info.fps) {
+          rawFpsNum = measuredFps;
+          info.fps = `${measuredFps.toFixed(2)} fps`;
+        } else if (measuredFps && includeRealtime) {
+          info.liveFps = `${measuredFps.toFixed(1)} fps`;
+        }
       }
 
-      const bufSec = this._getUnplayedBufferSeconds();
-      if (bufSec !== null) {
-        info.bufferLength = `${bufSec.toFixed(1)} s`;
+      if (includeRealtime) {
+        const bufSec = this._getUnplayedBufferSeconds();
+        if (bufSec !== null) {
+          info.bufferLength = `${bufSec.toFixed(1)} s`;
+        }
       }
     }
 
@@ -1387,14 +1421,15 @@ export class PlayerSystem {
 
   // ─── Error Messages ───────────────────────────────────────────────────────
 
-  _hlsErrorMessage(data) {
+  _hlsErrorMessage(data, HlsLib = _hlsMod) {
+    const ErrorDetails = HlsLib?.ErrorDetails || {};
     const map = {
-      [Hls.ErrorDetails.MANIFEST_LOAD_ERROR]: 'Stream unreachable — manifest failed to load.',
-      [Hls.ErrorDetails.MANIFEST_LOAD_TIMEOUT]: 'Stream timed out — server not responding.',
-      [Hls.ErrorDetails.MANIFEST_PARSING_ERROR]: 'Invalid stream — manifest could not be parsed.',
-      [Hls.ErrorDetails.LEVEL_LOAD_ERROR]: 'Stream error — quality level unavailable.',
-      [Hls.ErrorDetails.FRAG_LOAD_ERROR]: 'Stream error — segment failed to load.',
-      [Hls.ErrorDetails.BUFFER_INCOMPATIBLE_CODECS_ERROR]: 'Codec unsupported — browser cannot decode this stream.',
+      [ErrorDetails.MANIFEST_LOAD_ERROR]: 'Stream unreachable — manifest failed to load.',
+      [ErrorDetails.MANIFEST_LOAD_TIMEOUT]: 'Stream timed out — server not responding.',
+      [ErrorDetails.MANIFEST_PARSING_ERROR]: 'Invalid stream — manifest could not be parsed.',
+      [ErrorDetails.LEVEL_LOAD_ERROR]: 'Stream error — quality level unavailable.',
+      [ErrorDetails.FRAG_LOAD_ERROR]: 'Stream error — segment failed to load.',
+      [ErrorDetails.BUFFER_INCOMPATIBLE_CODECS_ERROR]: 'Codec unsupported — browser cannot decode this stream.',
     };
     return map[data.details] || `Stream error: ${data.details}`;
   }

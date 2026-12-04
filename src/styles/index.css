@@ -441,13 +441,16 @@ body {
   gap: 36px;
   z-index: 3;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.22s ease;
+  transition: opacity 0.22s ease, visibility 0s linear 0.22s;
 }
 
 .lg-player-overlay.is-visible .lg-c-ctrls {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
+  transition: opacity 0.22s ease, visibility 0s;
 }
 
 .lg-seek-b,
@@ -509,14 +512,17 @@ body {
   padding: 12px 14px;
   z-index: 4;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.22s ease;
+  transition: opacity 0.22s ease, visibility 0s linear 0.22s;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent);
 }
 
 .lg-player-overlay.is-visible .lg-ctrl-ctr {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
+  transition: opacity 0.22s ease, visibility 0s;
 }
 
 .lg-ctrls {

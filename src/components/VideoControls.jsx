@@ -19,7 +19,15 @@ const SPEED_OPTIONS = [
   { value: '2', label: '2×' }
 ];
 
-function LiquidGlassChrome({ children, className = '', onClick, title, ariaLabel, role = 'button', ...rest }) {
+const LiquidGlassChrome = memo(function LiquidGlassChrome({
+  children,
+  className = '',
+  onClick,
+  title,
+  ariaLabel,
+  role = 'button',
+  ...rest
+}) {
   return (
     <div
       role={role}
@@ -46,7 +54,24 @@ function LiquidGlassChrome({ children, className = '', onClick, title, ariaLabel
       <div className="lg-content">{children}</div>
     </div>
   );
-}
+});
+
+const LiquidGlassDefs = memo(function LiquidGlassDefs() {
+  return (
+    <svg className="lg-svg-defs" aria-hidden="true" focusable="false">
+      <filter id="lg-glass-distortion" x="0%" y="0%" width="100%" height="100%" filterUnits="objectBoundingBox">
+        <feTurbulence type="fractalNoise" baseFrequency="0.01 0.01" numOctaves="1" seed="5" result="turbulence" />
+        <feComponentTransfer in="turbulence" result="mapped">
+          <feFuncR type="gamma" amplitude="1" exponent="10" offset="0.5" />
+          <feFuncG type="gamma" amplitude="0" exponent="1" offset="0" />
+          <feFuncB type="gamma" amplitude="1" exponent="1" offset="0.5" />
+        </feComponentTransfer>
+        <feGaussianBlur in="turbulence" stdDeviation="3" result="softMap" />
+        <feDisplacementMap in="SourceGraphic" in2="softMap" scale="110" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+  );
+});
 
 /**
  * Liquid Glass UI Video Player overlay inspired by b4-behroz/Liquid-Glass-UI-Video-Player,
@@ -90,9 +115,12 @@ function VideoControls({
   const originRef = useRef(null);
   const channelLoadAtRef = useRef(Date.now());
   const hideTimerRef = useRef(null);
+  const lastActivityRef = useRef(0);
   const seekingRef = useRef(false);
   const draggingVolRef = useRef(false);
+  const visibleRef = useRef(visible);
   const settingsOpenRef = useRef(settingsOpen);
+  const syncTimelineRef = useRef(null);
   const progressBarRef = useRef(null);
   const volSliderRef = useRef(null);
   const settingsPanelRef = useRef(null);
@@ -103,6 +131,7 @@ function VideoControls({
     onMountSubtitleContainer?.(subtitleContainerRef.current);
   }, [onMountSubtitleContainer]);
 
+  visibleRef.current = visible;
   settingsOpenRef.current = settingsOpen;
 
   const scheduleAutoHide = useCallback((delayMs = 2500) => {
@@ -111,16 +140,27 @@ function VideoControls({
     if (video && !video.paused && !settingsOpenRef.current) {
       hideTimerRef.current = setTimeout(() => {
         if (!seekingRef.current && !draggingVolRef.current && !settingsOpenRef.current) {
+          visibleRef.current = false;
           setVisible(false);
           setVolumeTrayOpen(false);
-          setHoverPreview(prev => ({ ...prev, visible: false }));
+          setHoverPreview(prev => (prev.visible ? { ...prev, visible: false } : prev));
         }
       }, delayMs);
     }
   }, []);
 
   const resetAutoHide = useCallback(() => {
-    setVisible(true);
+    const now = performance.now();
+    const wasHidden = !visibleRef.current;
+    if (!wasHidden && now - lastActivityRef.current < 150) {
+      return;
+    }
+    lastActivityRef.current = now;
+    if (wasHidden) {
+      visibleRef.current = true;
+      setVisible(true);
+      syncTimelineRef.current?.(true);
+    }
     scheduleAutoHide(2500);
   }, [scheduleAutoHide]);
 
@@ -157,8 +197,9 @@ function VideoControls({
     const video = document.getElementById('video');
     if (!video) return undefined;
 
-    const syncTimeline = () => {
+    const syncTimeline = (force = false) => {
       if (seekingRef.current) return;
+      if (!force && !visibleRef.current && !settingsOpenRef.current) return;
 
       const cur = Number.isFinite(video.currentTime) ? video.currentTime : 0;
       const buffered = video.buffered;
@@ -201,15 +242,32 @@ function VideoControls({
       const liveEdge = buffered && buffered.length > 0 ? buffered.end(buffered.length - 1) : bufEnd;
       const behindLive = ready && liveEdge - cur > 6;
 
-      setTimeline({
-        elapsedText: formatClock(elapsedSec),
-        bufferedText: formatClock(bufferedSec),
-        min,
-        max,
-        value: Math.min(max, Math.max(min, cur)),
-        behindLive
+      const elapsedText = formatClock(elapsedSec);
+      const bufferedText = formatClock(bufferedSec);
+      const nextValue = Math.min(max, Math.max(min, cur));
+
+      setTimeline(prev => {
+        if (
+          prev.elapsedText === elapsedText &&
+          prev.bufferedText === bufferedText &&
+          prev.behindLive === behindLive &&
+          Math.abs(prev.min - min) < 0.05 &&
+          Math.abs(prev.max - max) < 0.05 &&
+          Math.abs(prev.value - nextValue) < 0.05
+        ) {
+          return prev;
+        }
+        return {
+          elapsedText,
+          bufferedText,
+          min,
+          max,
+          value: nextValue,
+          behindLive
+        };
       });
     };
+    syncTimelineRef.current = syncTimeline;
 
     const syncPlayState = () => {
       setPaused(video.paused);
@@ -269,6 +327,7 @@ function VideoControls({
     }, 300);
 
     return () => {
+      syncTimelineRef.current = null;
       clearInterval(interval);
       clearTimeout(hideTimerRef.current);
       video.removeEventListener('timeupdate', syncTimeline);
@@ -475,38 +534,15 @@ function VideoControls({
     <div
       className={`lg-player-overlay ${visible || settingsOpen ? 'is-visible' : ''}`}
       onPointerMove={resetAutoHide}
-      onMouseMove={resetAutoHide}
       onTouchStart={resetAutoHide}
       onMouseLeave={() => {
         setVolumeTrayOpen(false);
-        setHoverPreview(prev => ({ ...prev, visible: false }));
+        setHoverPreview(prev => (prev.visible ? { ...prev, visible: false } : prev));
         scheduleAutoHide(350);
       }}
     >
       {/* Shared SVG displacement distortion filter for Liquid Glass surfaces */}
-      <svg className="lg-svg-defs" aria-hidden="true" focusable="false">
-        <filter id="lg-glass-distortion" x="0%" y="0%" width="100%" height="100%" filterUnits="objectBoundingBox">
-          <feTurbulence type="fractalNoise" baseFrequency="0.01 0.01" numOctaves="1" seed="5" result="turbulence" />
-          <feComponentTransfer in="turbulence" result="mapped">
-            <feFuncR type="gamma" amplitude="1" exponent="10" offset="0.5" />
-            <feFuncG type="gamma" amplitude="0" exponent="1" offset="0" />
-            <feFuncB type="gamma" amplitude="1" exponent="1" offset="0.5" />
-          </feComponentTransfer>
-          <feGaussianBlur in="turbulence" stdDeviation="3" result="softMap" />
-          <feSpecularLighting
-            in="softMap"
-            surfaceScale="5"
-            specularConstant="1"
-            specularExponent="100"
-            lightingColor="white"
-            result="specLight"
-          >
-            <fePointLight x="-200" y="-200" z="300" />
-          </feSpecularLighting>
-          <feComposite in="specLight" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="litImage" />
-          <feDisplacementMap in="SourceGraphic" in2="softMap" scale="110" xChannelSelector="R" yChannelSelector="G" />
-        </filter>
-      </svg>
+      <LiquidGlassDefs />
 
       {/* Subtitle rendering stage (used by DASH TTML captions) */}
       <div ref={subtitleContainerRef} className="lg-subtitle-layer" aria-live="polite" />

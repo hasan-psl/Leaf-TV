@@ -596,7 +596,7 @@ export default function App() {
     clearTimeout(cardNavCloseTimerRef.current);
     setCardNavMode(mode);
     setCardNavOpen(true);
-    const live = playerRef.current?.getLiveTelemetry?.();
+    const live = playerRef.current?.getLiveTelemetry?.({ includeRealtime: mode === 'media' });
     if (live) {
       setPlaybackInfo(prev => (shallowEqualObj(prev, live) ? prev : live));
     }
@@ -612,12 +612,15 @@ export default function App() {
     }
   }, []);
 
-  // Refresh live telemetry for FPS, Bitrate, Decoder, DRM & Buffer Length
+  // Refresh live telemetry (only poll frequently when detailed media CardNav is open)
   useEffect(() => {
     if (!activeChannel) return undefined;
-    const ms = cardNavMode === 'media' && cardNavOpen ? 500 : 1800;
+    const isMediaModalOpen = cardNavMode === 'media' && cardNavOpen;
+    const ms = isMediaModalOpen ? 500 : 3500;
     const id = setInterval(() => {
-      const next = playerRef.current?.getLiveTelemetry?.();
+      const next = playerRef.current?.getLiveTelemetry?.({
+        includeRealtime: isMediaModalOpen
+      });
       if (next) {
         setPlaybackInfo(prev => (shallowEqualObj(prev, next) ? prev : next));
       }

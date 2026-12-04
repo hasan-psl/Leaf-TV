@@ -1,4 +1,4 @@
-import { memo, useCallback, useMemo, useState } from 'react';
+import { memo, useCallback, useDeferredValue, useMemo, useState } from 'react';
 import GlassSurface from './GlassSurface';
 import GooeyNav from './GooeyNav';
 import FluidGlass from './FluidGlass';
@@ -31,7 +31,9 @@ function ChannelListPanel({
   const [filterMode, setFilterMode] = useState('all'); // 'all' | 'favorites'
   const [selectedCategory, setSelectedCategory] = useState('All');
 
-  const normalizedQuery = searchQuery.trim().toLowerCase();
+  const deferredSearch = useDeferredValue(searchQuery);
+  const normalizedQuery = deferredSearch.trim().toLowerCase();
+  const hasRawQuery = searchQuery.trim().length > 0;
   const isLight = theme === 'light';
 
   const pillColor = isLight ? '#228b22' : '#98ff98';
@@ -368,7 +370,7 @@ function ChannelListPanel({
               className="filter-gooey-nav"
             />
 
-            {normalizedQuery && (
+            {hasRawQuery && (
               <div className="search-filter-chip">
                 <span className="search-filter-text">
                   Filter: &ldquo;{searchQuery.trim()}&rdquo;
@@ -407,7 +409,7 @@ function ChannelListPanel({
                 idle={false}
                 morphOnClick={false}
                 intro={false}
-                maxDevicePixelRatio={2}
+                maxDevicePixelRatio={1.5}
                 magneticSelector={MAGNETIC_TARGETS}
                 magneticPull={0.12}
                 hoverOnly={true}

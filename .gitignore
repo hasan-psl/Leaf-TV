@@ -29,6 +29,7 @@ build/
 
 .env
 .env.*
+.m3u
 
 .DS_Store
 Thumbs.db

@@ -513,6 +513,12 @@
   gap: 5px;
 }
 
+.channel-gooey-nav .gooey-nav__item,
+.channel-unmatched-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 46px;
+}
+
 .channel-item {
   padding: 7px 9px;
   border-radius: 12px;

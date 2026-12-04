@@ -70,9 +70,10 @@ export const StaggeredMenu = ({
       preLayerElsRef.current = preLayers;
 
       const offscreen = position === 'left' ? -100 : 100;
-      gsap.set([panel, ...preLayers], { xPercent: openRef.current ? 0 : offscreen, opacity: 1 });
+      const initVis = openRef.current ? 'visible' : 'hidden';
+      gsap.set([panel, ...preLayers], { xPercent: openRef.current ? 0 : offscreen, opacity: 1, visibility: initVis });
       if (preContainer) {
-        gsap.set(preContainer, { xPercent: 0, opacity: 1 });
+        gsap.set(preContainer, { xPercent: 0, opacity: 1, visibility: initVis });
       }
       if (plusH) gsap.set(plusH, { transformOrigin: '50% 50%', rotate: 0 });
       if (plusV) gsap.set(plusV, { transformOrigin: '50% 50%', rotate: 90 });
@@ -123,6 +124,7 @@ export const StaggeredMenu = ({
     }
 
     const tl = gsap.timeline({ paused: true });
+    gsap.set([panel, ...layers, preLayersRef.current].filter(Boolean), { visibility: 'visible' });
 
     layerStates.forEach((ls, i) => {
       tl.fromTo(ls.el, { xPercent: ls.start }, { xPercent: 0, duration: 0.45, ease: 'power4.out' }, i * 0.06);
@@ -258,6 +260,7 @@ export const StaggeredMenu = ({
         const socialLinks = Array.from(panel.querySelectorAll('.sm-socials-link'));
         if (socialTitle) gsap.set(socialTitle, { opacity: 0 });
         if (socialLinks.length) gsap.set(socialLinks, { y: 25, opacity: 0 });
+        gsap.set([panel, ...layers, preLayersRef.current].filter(Boolean), { visibility: 'hidden' });
         busyRef.current = false;
       }
     });

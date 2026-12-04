@@ -1,10 +1,10 @@
-import { useState, useEffect } from 'react';
+import { memo, useState, useEffect } from 'react';
 
 /**
  * Renders a channel logo inside a frosted glass well, gracefully falling back
  * to a clean initial/leaf badge if the image is missing or fails to load.
  */
-export default function ChannelLogo({ src, title, size = 34, className = '' }) {
+function ChannelLogo({ src, title, size = 34, className = '' }) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -33,3 +33,5 @@ export default function ChannelLogo({ src, title, size = 34, className = '' }) {
     </div>
   );
 }
+
+export default memo(ChannelLogo);
