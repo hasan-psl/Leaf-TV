@@ -23,8 +23,6 @@
 
 ## 📸 Screenshots
 
-> **Note for repository setup:** Save your screenshots under `resources/screenshots/` using the filenames below to replace each placeholder automatically.
-
 ### Desktop Overview (Dark Theme)
 <p align="center">
   <img src="resources/screenshots/desktop-dark-overview.png" alt="Leaf-TV Desktop Overview — Dark Theme" width="100%" />
@@ -84,7 +82,7 @@
     <td width="40%" align="center">
       <img src="resources/screenshots/mobile-responsive.png" alt="Leaf-TV Mobile Responsive Drawer and Player" width="100%" />
       <br />
-      <sub><strong>Caption 2 — Mobile Layout:</strong> Touch-optimized mobile viewport with slide-out channel drawer, full-width player, and compact telemetry bar.</sub>
+      <sub><strong>Caption 2 — Mobile Layout:</strong> Touch-optimized mobile viewport with top view channels list card, full-width player, and compact telemetry bar.</sub>
     </td>
   </tr>
 </table>
