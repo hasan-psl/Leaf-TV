@@ -30,6 +30,7 @@ build/
 .env
 .env.*
 .m3u
+Design.md
 
 .DS_Store
 Thumbs.db
