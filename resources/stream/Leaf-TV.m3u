@@ -42,6 +42,9 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=897453&e
 #EXTINF:-1 tvg-id="897454" tvg-name="Real Madrid TV 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Sports 🏅",Real Madrid TV 🇪🇸
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=897454&extension=ts&play_token=OaEakSIv7e
 
+#EXTINF:-1 tvg-id="897454" tvg-name="Real Madrid TV 🇦🇷" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="Sports 🏅",beIN Sports 2 🇦🇷
+http://dinofox.sbs:80/play/live.php?mac=00:1A:79:58:01:F1&stream=971250&extension=ts&play_token=R70ebB3cZW
+
 #EXTINF:-1 tvg-id="1091859" tvg-name="Fox Sports Deportes HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-deportes-us.png" group-title="Sports 🏅",Fox Sports Deportes HD 🇲🇽
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091859&extension=ts&play_token=A3nZ59g6Ch
 
