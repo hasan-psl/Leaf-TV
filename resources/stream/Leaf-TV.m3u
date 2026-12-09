@@ -1,101 +1,349 @@
-<!-- Movies -->
-#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-movies-hd-in.png",Star Movies HD
-https://url-conv.vercel.app/play/a021/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-movies-select-hd-in.png",Star Movies SELECT HD
-https://url-conv.vercel.app/play/a020/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-max-hd-in.png",Sony Max HD
-https://url-conv.vercel.app/play/a071/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_26.png",Gem 💎 ONYX
-https://url-conv.vercel.app/play/a041/index.m3u8
+#EXTM3U
 
-<!-- Documentary -->
-#EXTINF:-1 group-title="Documentary" tvg-logo="https://logos-world.net/imageup/Animal_Planet_13042023/Animal_Planet_logo_PNG_(1).png",Animal Planet HD
-https://url-conv.vercel.app/play/a001/index.m3u8
-#EXTINF:-1 group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Discovery_Turbo_logo.svg",Discovery Turbo
-https://url-conv.vercel.app/play/a016/index.m3u8
-#EXTINF:-1 group-title="Documentary" tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_14.png",Gem Documentary
-https://url-conv.vercel.app/play/a042/index.m3u8
-#EXTINF:-1 group-title="Documentary" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Travelxp_HD.svg",TravelXP HD
-https://url-conv.vercel.app/play/a075/index.m3u8
+#EXTINF:-1 tvg-id="373209" tvg-name="D Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/eurosport-in.png" group-title="Sports 🏅",D Sports HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373209&extension=ts&play_token=rafkq7O7Sz
 
-<!-- Sports -->
-#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/Star_Sports_1_HD.png",Star Sports 1 HD
-https://url-conv.vercel.app/play/a009/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/Star_Sports_1_HD.png",Star Sports 1 HD (Backup)
-https://url-conv.vercel.app/play/a072/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png",Ten Sports HD
-https://url-conv.vercel.app/play/a018/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sony_Sports_Ten_5.png",Sony Sports 5 HD
-https://url-conv.vercel.app/play/a010/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-ten-3-in.png",Sony Sports 3 HD
-https://url-conv.vercel.app/play/a024/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png",A Sports HD
-https://url-conv.vercel.app/play/a032/index.m3u8
+#EXTINF:-1 tvg-id="373206" tvg-name="Star Sports 1 HD English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-1-in.png" group-title="Sports 🏅",Star Sports 1 HD English
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373206&extension=ts&play_token=XdxvHtecQP
 
-<!-- Movies -->
-#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/colors-cineplex-hd-in.png",COLORS Cineplex HD
-https://url-conv.vercel.app/play/a076/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-gold-2-in.png",Star Gold 2 HD
-https://url-conv.vercel.app/play/a077/index.m3u8
+#EXTINF:-1 tvg-id="373204" tvg-name="Star Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-2-in.png" group-title="Sports 🏅",Star Sports 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373204&extension=ts&play_token=MYQoXwkFBX
 
-<!-- Entertainment -->
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/sony-entertainment-television-hd-in.png",Sony Entertainment HD
-https://url-conv.vercel.app/play/a005/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/star-plus-hd-in.png",Star Plus HD
-https://url-conv.vercel.app/play/a008/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/colors-infinity-hd-in.png",COLORS Infinity HD
-https://url-conv.vercel.app/play/a014/index.m3u8
-#EXTINF:-1 group-title="Entertainment" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_13.png",Gem 💎 Comedy
-https://url-conv.vercel.app/play/a049/index.m3u8
+#EXTINF:-1 tvg-id="373203" tvg-name="Star Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-3-in.png" group-title="Sports 🏅",Star Sports 3
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373203&extension=ts&play_token=62RwCqdGJS
 
-<!-- Kids -->
-#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/disney-plus-int.png",DisneyP HD
-https://url-conv.vercel.app/play/a070/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/disney-channel-int.png",DisneyP International HD
-https://url-conv.vercel.app/play/a078/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/hungama-in.png",Hungama TV
-https://url-conv.vercel.app/play/a023/index.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/nick-hd-plus-in.png",Nick HD+
-https://url-conv.vercel.app/play/a027/index.m3u8
+#EXTINF:-1 tvg-id="373202" tvg-name="Star Sports Select 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-select-1-in.png" group-title="Sports 🏅",Star Sports Select 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373202&extension=ts&play_token=fMqLBElTiU
 
-<!-- Music -->
-#EXTINF:-1 group-title="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bb/ARY_Musik_logo.png",ARY Musik HD
-https://url-conv.vercel.app/play/a036/index.m3u8
-#EXTINF:-1 group-title="Music" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_2.png",Gem 💎 24B
-https://url-conv.vercel.app/play/a044/index.m3u8
+#EXTINF:-1 tvg-id="373201" tvg-name="Star Sports Select 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-select-2-in.png" group-title="Sports 🏅",Star Sports Select 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373201&extension=ts&play_token=zklJk2qN9c
 
-<!-- Sports-Events -->
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-1-ca.png",TSN 1 [Canada]
-https://url-conv2.vercel.app/CA-TSN1
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png",TSN 2 [Canada]
-https://url-conv2.vercel.app/CA-TSN2
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-3-ca.png",TSN 3 [Canada]
-https://url-conv2.vercel.app/CA-TSN3
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png",TSN 4 [Canada]
-https://url-conv2.vercel.app/CA-TSN4
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-4-ca.png",TSN 4 (Backup) [Canada]
-https://url-conv2.vercel.app/CA-TSN4-Backup
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-5-ca.png?raw=true",TSN 5 [Canada]
-https://url-conv2.vercel.app/CA-TSN5
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-us.png",BEIN Sports 1 - HD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports1-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-us.png",BEIN Sports 1 - SD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports1-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-2-us.png",BEIN Sports 2 - HD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports2-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-2-us.png",BEIN Sports 2 - SD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports2-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-3-us.png",BEIN Sports 3 - HD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports3-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-3-us.png",BEIN Sports 3 - SD [Australia]
-https://url-conv2.vercel.app/AUS-BEINSports3-SD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/espn-deportes-us.png",ESPN Deportes [USA]
-https://url-conv2.vercel.app/US-ESPNDeportes
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-1-uk.png",Premier Sports 1 - FHD [UK]
-https://url-conv2.vercel.app/UK-PremierSports1-FHD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-1-uk.png",Premier Sports 1 - HD [UK]
-https://url-conv2.vercel.app/UK-PremierSports1-HD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-2-uk.png",Premier Sports 2 - FHD [UK]
-https://url-conv2.vercel.app/UK-PremierSports2-FHD
-#EXTINF:-1 group-title="Sports-Events" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/premier-sports-2-uk.png",Premier Sports 2 - HD [UK]
-https://url-conv2.vercel.app/UK-PremierSports2-HD
+#EXTINF:-1 tvg-id="373200" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-1-hd-in.png" group-title="Sports 🏅",Sony Ten Sports 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373200&extension=ts&play_token=oucKHRYyn5
+
+#EXTINF:-1 tvg-id="373199" tvg-name="Sony Ten Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-2-hd-in.png" group-title="Sports 🏅",Sony Ten Sports 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373199&extension=ts&play_token=R2BVmbUoDi
+
+#EXTINF:-1 tvg-id="373198" tvg-name="Sony Ten Sports 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-3-hd-in.png" group-title="Sports 🏅",Sony Ten Sports 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373198&extension=ts&play_token=5NR9e4YkqA
+
+#EXTINF:-1 tvg-id="373197" tvg-name="Willow Cricket HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="Sports 🏅",Willow Cricket HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373197&extension=ts&play_token=SsddfDDkGF
+
+#EXTINF:-1 tvg-id="373196" tvg-name="Sony Ten Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-5-hd-in.png" group-title="Sports 🏅",Sony Ten Sports 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373196&extension=ts&play_token=DRamj4VdWK
+
+#EXTINF:-1 tvg-id="373194" tvg-name="Eurosport HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/eurosport-in.png" group-title="Sports 🏅",Eurosport HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373194&extension=ts&play_token=baXpqpNpjE
+
+#EXTINF:-1 tvg-id="897453" tvg-name="Real Madrid TV HD 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Sports 🏅",Real Madrid TV HD 🇪🇸
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=897453&extension=ts&play_token=nVcYHmMqCz
+
+#EXTINF:-1 tvg-id="897454" tvg-name="Real Madrid TV 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Sports 🏅",Real Madrid TV 🇪🇸
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=897454&extension=ts&play_token=OaEakSIv7e
+
+#EXTINF:-1 tvg-id="1091859" tvg-name="Fox Sports Deportes HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-deportes-us.png" group-title="Sports 🏅",Fox Sports Deportes HD 🇲🇽
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091859&extension=ts&play_token=A3nZ59g6Ch
+
+#EXTINF:-1 tvg-id="1091862" tvg-name="Fox Sports Deportes HD 🇲🇽 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-deportes-us.png" group-title="Sports 🏅",Fox Sports Deportes HD 🇲🇽 [Alt]
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091862&extension=ts&play_token=Zi57klNWqo
+
+#EXTINF:-1 tvg-id="1091856" tvg-name="La Octava Deportes PPV HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Sports 🏅",La Octava Deportes PPV HD 🇲🇽
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091856&extension=ts&play_token=X5wPC9AhNe
+
+#EXTINF:-1 tvg-id="1091875" tvg-name="ViX Deportes HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/vix-lam.png" group-title="Sports 🏅",ViX Deportes HD 🇲🇽
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091875&extension=ts&play_token=5fxmpexOC4
+
+#EXTINF:-1 tvg-id="1091864" tvg-name="ITV Deportes FHD 🇲🇽" tvg-logo="" group-title="Sports 🏅",ITV Deportes FHD 🇲🇽
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091864&extension=ts&play_token=lze4EleF3i
+
+#EXTINF:-1 tvg-id="1091865" tvg-name="TVC Deportes HD 🇲🇽" tvg-logo="" group-title="Sports 🏅",TVC Deportes HD 🇲🇽
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1091865&extension=ts&play_token=ad6zroWIYy
+
+#EXTINF:-1 tvg-id="1312727" tvg-name="Premier Sports 1 RAW 50FPS FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 RAW 50FPS FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312727&extension=ts&play_token=QTsFCfEeU0
+
+#EXTINF:-1 tvg-id="1312728" tvg-name="Premier Sports 2 RAW 50FPS FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 RAW 50FPS FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312728&extension=ts&play_token=Wx8rQ94NY0
+
+#EXTINF:-1 tvg-id="1312717" tvg-name="Premier Sports 1 HEVC FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 HEVC FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312717&extension=ts&play_token=bByYb1oGJX
+
+#EXTINF:-1 tvg-id="1312718" tvg-name="Premier Sports 2 HEVC FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 HEVC FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312718&extension=ts&play_token=SNc6joMQs5
+
+#EXTINF:-1 tvg-id="1312719" tvg-name="Premier Sports 1 HEVC HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 HEVC HD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312719&extension=ts&play_token=o07oGGDggm
+
+#EXTINF:-1 tvg-id="1312720" tvg-name="Premier Sports 2 HEVC HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 HEVC HD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312720&extension=ts&play_token=5VmJeIrU7R
+
+#EXTINF:-1 tvg-id="1312725" tvg-name="Premier Sports 1 FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312725&extension=ts&play_token=k2ZY4GJ1ah
+
+#EXTINF:-1 tvg-id="1312726" tvg-name="Premier Sports 2 FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 FHD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312726&extension=ts&play_token=ghKBzSKcEB
+
+#EXTINF:-1 tvg-id="1312723" tvg-name="Premier Sports 1 HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 HD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312723&extension=ts&play_token=KWFr3mtSBC
+
+#EXTINF:-1 tvg-id="1312724" tvg-name="Premier Sports 2 HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 HD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312724&extension=ts&play_token=WmtfxueuCV
+
+#EXTINF:-1 tvg-id="1312721" tvg-name="Premier Sports 1 SD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-1-uk.png" group-title="Sports 🏅",Premier Sports 1 SD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312721&extension=ts&play_token=amRM5tix9I
+
+#EXTINF:-1 tvg-id="1312722" tvg-name="Premier Sports 2 SD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-2-uk.png" group-title="Sports 🏅",Premier Sports 2 SD (Ireland) 🇮🇪
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312722&extension=ts&play_token=r2xJxc6Mc2
+
+#EXTINF:-1 tvg-id="1312729" tvg-name="Premier Sports 1 FHD (UK) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Sports 🏅",Premier Sports 1 FHD (UK) 🇬🇧
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312729&extension=ts&play_token=mBkSdOU3x0
+
+#EXTINF:-1 tvg-id="1312730" tvg-name="Premier Sports 2 FHD (UK) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="Sports 🏅",Premier Sports 2 FHD (UK) 🇬🇧
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1312730&extension=ts&play_token=7GxTMPCV3g
+
+#EXTINF:-1 tvg-id="908649" tvg-name="T Sports 🇧🇩" tvg-logo="" group-title="Sports 🏅",T Sports 🇧🇩
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908649&extension=ts&play_token=CXmcyfd824
+
+#EXTINF:-1 tvg-id="373338" tvg-name="Colors Infinity HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-infinity-hd-in.png" group-title="Entertainment 🎭",Colors Infinity HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373338&extension=ts&play_token=Qmuo0jk9nh
+
+#EXTINF:-1 tvg-id="373337" tvg-name="Comedy Central HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/comedy-central-hd-us.png" group-title="Entertainment 🎭",Comedy Central HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373337&extension=ts&play_token=EcIaYvEXwP
+
+#EXTINF:-1 tvg-id="373312" tvg-name="Zee Cafe HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cafe-hd-in.png" group-title="Entertainment 🎭",Zee Cafe HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373312&extension=ts&play_token=SWnn7SZII9
+
+#EXTINF:-1 tvg-id="735398" tvg-name="Zee TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tv-hd-in.png" group-title="Entertainment 🎭",Zee TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=735398&extension=ts&play_token=fYqQMMKND6
+
+#EXTINF:-1 tvg-id="671571" tvg-name="Star Plus HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" group-title="Entertainment 🎭",Star Plus HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=671571&extension=ts&play_token=OETj2AeVmT
+
+#EXTINF:-1 tvg-id="943925" tvg-name="Star Utsav HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-in.png" group-title="Entertainment 🎭",Star Utsav HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=943925&extension=ts&play_token=yrqdoQdjpA
+
+#EXTINF:-1 tvg-id="943926" tvg-name="Sony Entertainment Television HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Entertainment 🎭",Sony Entertainment Television HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=943926&extension=ts&play_token=TYpX7UkUj5
+
+#EXTINF:-1 tvg-id="944604" tvg-name="Sony SAB HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-hd-in.png" group-title="Entertainment 🎭",Sony SAB HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944604&extension=ts&play_token=NOqhh2W4YY
+
+#EXTINF:-1 tvg-id="373069" tvg-name="Sony Pal HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pal-hd-in.png" group-title="Entertainment 🎭",Sony Pal HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373069&extension=ts&play_token=FykGe4f0o6
+
+#EXTINF:-1 tvg-id="944612" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Entertainment 🎭",Colors HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944612&extension=ts&play_token=RJx9iXBMIG
+
+#EXTINF:-1 tvg-id="944622" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" group-title="Entertainment 🎭",&TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944622&extension=ts&play_token=hpK8sYWqgQ
+
+#EXTINF:-1 tvg-id="908658" tvg-name="Aakash Aath (Bangla)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aakash-aath-in.png" group-title="Entertainment 🎭",Aakash Aath (Bangla)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908658&extension=ts&play_token=ui5U4t93ov
+
+#EXTINF:-1 tvg-id="908654" tvg-name="Colors Bangla FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Entertainment 🎭",Colors Bangla FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908654&extension=ts&play_token=J9bz3YBAPD
+
+#EXTINF:-1 tvg-id="908674" tvg-name="Sony Aath" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-aath-in.png" group-title="Entertainment 🎭",Sony Aath
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908674&extension=ts&play_token=SAQHnWqM5E
+
+#EXTINF:-1 tvg-id="908657" tvg-name="Star Jalsha+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-in.png" group-title="Entertainment 🎭",Star Jalsha+
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908657&extension=ts&play_token=wX19E0BTCk
+
+#EXTINF:-1 tvg-id="908682" tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-hd-in.png" group-title="Entertainment 🎭",Star Jalsha HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908682&extension=ts&play_token=n0zwEjIHub
+
+#EXTINF:-1 tvg-id="908680" tvg-name="Zee Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-in.png" group-title="Entertainment 🎭",Zee Bangla
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908680&extension=ts&play_token=i5CGntOkIK
+
+#EXTINF:-1 tvg-id="908681" tvg-name="Zee Bangla HD (Back-Up)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-hd-in.png" group-title="Entertainment 🎭",Zee Bangla HD (Back-Up)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908681&extension=ts&play_token=oL2ByeT5Uq
+
+#EXTINF:-1 tvg-id="373343" tvg-name="And Flix HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-flix-hd-in.png" group-title="Movies 🎬",And Flix HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373343&extension=ts&play_token=QhCKfT6ZjQ
+
+#EXTINF:-1 tvg-id="373330" tvg-name="MN+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mn-plus-hd-in.png" group-title="Movies 🎬",MN+ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373330&extension=ts&play_token=JIQTwRDy1N
+
+#EXTINF:-1 tvg-id="373329" tvg-name="MNX HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mnx-hd-in.png" group-title="Movies 🎬",MNX HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373329&extension=ts&play_token=EuFnf10qm3
+
+#EXTINF:-1 tvg-id="373328" tvg-name="Movies Now HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/movies-now-hd-in.png" group-title="Movies 🎬",Movies Now HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373328&extension=ts&play_token=K8Nngvir8V
+
+#EXTINF:-1 tvg-id="373320" tvg-name="Star Movies Select HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-select-hd-in.png" group-title="Movies 🎬",Star Movies Select HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373320&extension=ts&play_token=bWrwKh6I9q
+
+#EXTINF:-1 tvg-id="373304" tvg-name="Star Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-hd-in.png" group-title="Movies 🎬",Star Movies HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373304&extension=ts&play_token=86G2FwCAQm
+
+#EXTINF:-1 tvg-id="735399" tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cinema-hd-in.png" group-title="Movies 🎬",Zee Cinema HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=735399&extension=ts&play_token=dDkka1rpsN
+
+#EXTINF:-1 tvg-id="735400" tvg-name="Zee Action HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-action-in.png" group-title="Movies 🎬",Zee Action HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=735400&extension=ts&play_token=LOHwcbgmFV
+
+#EXTINF:-1 tvg-id="735401" tvg-name="Zee Classic HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-classic-in.png" group-title="Movies 🎬",Zee Classic HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=735401&extension=ts&play_token=gJDw28uqr4
+
+#EXTINF:-1 tvg-id="737322" tvg-name="Star Utsav Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-movies-in.png" group-title="Movies 🎬",Star Utsav Movies HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=737322&extension=ts&play_token=niJi3UxTS1
+
+#EXTINF:-1 tvg-id="737323" tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-hd-in.png" group-title="Movies 🎬",Star Gold HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=737323&extension=ts&play_token=pNyZEYw19H
+
+#EXTINF:-1 tvg-id="737325" tvg-name="Star Gold Select HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-select-hd-in.png" group-title="Movies 🎬",Star Gold Select HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=737325&extension=ts&play_token=TT6mdiIaTl
+
+#EXTINF:-1 tvg-id="373074" tvg-name="Sony Max HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-hd-in.png" group-title="Movies 🎬",Sony Max HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373074&extension=ts&play_token=MIPHCgEkXM
+
+#EXTINF:-1 tvg-id="373073" tvg-name="Sony Max 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-2-hd-in.png" group-title="Movies 🎬",Sony Max 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373073&extension=ts&play_token=SptoV5xArp
+
+#EXTINF:-1 tvg-id="943971" tvg-name="Sony Pix HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pix-hd-in.png" group-title="Movies 🎬",Sony Pix HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=943971&extension=ts&play_token=621AN2GdxJ
+
+#EXTINF:-1 tvg-id="944607" tvg-name="Sony Wah HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-wah-hd-in.png" group-title="Movies 🎬",Sony Wah HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944607&extension=ts&play_token=RGsZTm1mYp
+
+#EXTINF:-1 tvg-id="944610" tvg-name="B4U Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-movies-in.png" group-title="Movies 🎬",B4U Movies HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944610&extension=ts&play_token=cN8h99lt0o
+
+#EXTINF:-1 tvg-id="944627" tvg-name="Colors Cineplex HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" group-title="Movies 🎬",Colors Cineplex HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944627&extension=ts&play_token=QrcE9MV2f5
+
+#EXTINF:-1 tvg-id="944620" tvg-name="&pictures HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png" group-title="Movies 🎬",&pictures HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944620&extension=ts&play_token=aKRbyY6Mh6
+
+#EXTINF:-1 tvg-id="373034" tvg-name="Enterr10 Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/enterr10-movies-in.png" group-title="Movies 🎬",Enterr10 Movies
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373034&extension=ts&play_token=W1arwPHXto
+
+#EXTINF:-1 tvg-id="373023" tvg-name="Miniplex HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/movies/movies1.png" group-title="Movies 🎬",Miniplex HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373023&extension=ts&play_token=l6KP1BONBH
+
+#EXTINF:-1 tvg-id="373022" tvg-name="Movies Active" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/movies/cinema1.png" group-title="Movies 🎬",Movies Active
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373022&extension=ts&play_token=ghdj7HmHUj
+
+#EXTINF:-1 tvg-id="372989" tvg-name="And Flix HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-flix-hd-in.png" group-title="Movies 🎬",And Flix HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372989&extension=ts&play_token=eqWxGoHDV8
+
+#EXTINF:-1 tvg-id="372982" tvg-name="MNX HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mnx-hd-in.png" group-title="Movies 🎬",MNX HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372982&extension=ts&play_token=ZcI8yBFKiZ
+
+#EXTINF:-1 tvg-id="908656" tvg-name="Jalsha Movies FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jalsha-movies-hd-in.png" group-title="Movies 🎬",Jalsha Movies FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908656&extension=ts&play_token=r8kYp2hRFO
+
+#EXTINF:-1 tvg-id="908675" tvg-name="Star Jalsha Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jalsha-movies-in.png" group-title="Movies 🎬",Star Jalsha Movies
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908675&extension=ts&play_token=n55Utz0kbv
+
+#EXTINF:-1 tvg-id="373340" tvg-name="Cartoon Network (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cartoon-network-in.png" group-title="Kids 🛝",Cartoon Network (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373340&extension=ts&play_token=n8d3zjb8pa
+
+#EXTINF:-1 tvg-id="373336" tvg-name="Disney International HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/disney-channel-int.png" group-title="Kids 🛝",Disney International HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373336&extension=ts&play_token=kQGR5MK5rS
+
+#EXTINF:-1 tvg-id="373310" tvg-name="Discovery Kids (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids 🛝",Discovery Kids (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373310&extension=ts&play_token=CDxKnmCB4q
+
+#EXTINF:-1 tvg-id="373067" tvg-name="Sony Yay HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-yay-in.png" group-title="Kids 🛝",Sony Yay HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373067&extension=ts&play_token=6CWaIl69yl
+
+#EXTINF:-1 tvg-id="372993" tvg-name="Pogo Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/pogo-in.png" group-title="Kids 🛝",Pogo Kids
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372993&extension=ts&play_token=RHN79vnusu
+
+#EXTINF:-1 tvg-id="372983" tvg-name="Nick+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/nick-hd-plus-in.png" group-title="Kids 🛝",Nick+ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372983&extension=ts&play_token=dKc880sc9B
+
+#EXTINF:-1 tvg-id="372979" tvg-name="Disney International HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/disney-channel-int.png" group-title="Kids 🛝",Disney International HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372979&extension=ts&play_token=xKGwThd17l
+
+#EXTINF:-1 tvg-id="372972" tvg-name="Cartoon Network (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cartoon-network-in.png" group-title="Kids 🛝",Cartoon Network (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372972&extension=ts&play_token=z1juHetNBI
+
+#EXTINF:-1 tvg-id="372928" tvg-name="Discovery Kids (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids 🛝",Discovery Kids (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372928&extension=ts&play_token=dZV2aDs7bB
+
+#EXTINF:-1 tvg-id="1433165" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="Kids 🛝",Disney Junior
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1433165&extension=ts&play_token=m5sUYjnQNb
+
+#EXTINF:-1 tvg-id="1433211" tvg-name="Hungama Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/hungama-in.png" group-title="Kids 🛝",Hungama Kids
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1433211&extension=ts&play_token=rZEkyLO5ok
+
+#EXTINF:-1 tvg-id="1433214" tvg-name="Nick+ HD [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/nick-hd-plus-in.png" group-title="Kids 🛝",Nick+ HD [Alt]
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1433214&extension=ts&play_token=Hcd4hNs130
+
+#EXTINF:-1 tvg-id="373331" tvg-name="History TV 18 HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Knowledge ⏳",History TV 18 HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373331&extension=ts&play_token=DDVkWTQ2vq
+
+#EXTINF:-1 tvg-id="373327" tvg-name="Animal Planet World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Knowledge ⏳",Animal Planet World HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373327&extension=ts&play_token=VvNEyCC97u
+
+#EXTINF:-1 tvg-id="373326" tvg-name="Discovery World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png" group-title="Knowledge ⏳",Discovery World HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373326&extension=ts&play_token=N7qYz1yzWj
+
+#EXTINF:-1 tvg-id="373325" tvg-name="Nat Geo Wild HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Knowledge ⏳",Nat Geo Wild HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373325&extension=ts&play_token=mFzg5NB37M
+
+#EXTINF:-1 tvg-id="373324" tvg-name="National Geographic HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Knowledge ⏳",National Geographic HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373324&extension=ts&play_token=KW9q3Nr0Y5
+
+#EXTINF:-1 tvg-id="373323" tvg-name="Nat Geo English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Knowledge ⏳",Nat Geo English HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373323&extension=ts&play_token=sgIymMr9IM
+
+#EXTINF:-1 tvg-id="373321" tvg-name="Sony BBC Earth English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Knowledge ⏳",Sony BBC Earth English HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373321&extension=ts&play_token=majMAhbH7y
+
+#EXTINF:-1 tvg-id="373316" tvg-name="TLC World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png" group-title="Knowledge ⏳",TLC World HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373316&extension=ts&play_token=Nc2239DJWL
+
+#EXTINF:-1 tvg-id="373315" tvg-name="Travel XP HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/travelxp-hd-in.png" group-title="Knowledge ⏳",Travel XP HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373315&extension=ts&play_token=q71CHt1iUo
+
+#EXTINF:-1 tvg-id="373311" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-science-us.png" group-title="Knowledge ⏳",Discovery Science
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373311&extension=ts&play_token=ZtYsdmlTuM
+
+#EXTINF:-1 tvg-id="373309" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-turbo-us.png" group-title="Knowledge ⏳",Discovery Turbo
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373309&extension=ts&play_token=4FReNasvNY
+
+#EXTINF:-1 tvg-id="373306" tvg-name="Animal Planet HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Knowledge ⏳",Animal Planet HD (English)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373306&extension=ts&play_token=fCH3uQtzN3
+
+#EXTINF:-1 tvg-id="373071" tvg-name="Sony BBC Earth HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Knowledge ⏳",Sony BBC Earth HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373071&extension=ts&play_token=5II5LaIywy
+
+#EXTINF:-1 tvg-id="944624" tvg-name="Animal Planet HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Knowledge ⏳",Animal Planet HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=944624&extension=ts&play_token=ycG73PSn79
+
+#EXTINF:-1 tvg-id="373031" tvg-name="History TV 18 HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Knowledge ⏳",History TV 18 HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373031&extension=ts&play_token=9XfsAwLBul
+
+#EXTINF:-1 tvg-id="373018" tvg-name="Nat Geo Wild HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Knowledge ⏳",Nat Geo Wild HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373018&extension=ts&play_token=9kXZh4FQfs
+
+#EXTINF:-1 tvg-id="373017" tvg-name="National Geographic HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Knowledge ⏳",National Geographic HD (Hindi)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373017&extension=ts&play_token=Fqu6qLVFyq
+
+#EXTINF:-1 tvg-id="908684" tvg-name="Discovery HD (Bangla)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Knowledge ⏳",Discovery HD (Bangla)
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=908684&extension=ts&play_token=3rVzj4c3lu
+
+#EXTINF:-1 tvg-id="373314" tvg-name="VH1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/vh1-us.png" group-title="Music 🎵",VH1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373314&extension=ts&play_token=z3kZTYHzao
+
+#EXTINF:-1 tvg-id="373064" tvg-name="9X Jalwa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jalwa-in.png" group-title="Music 🎵",9X Jalwa
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373064&extension=ts&play_token=xcwv1Ro03K
+
+#EXTINF:-1 tvg-id="373019" tvg-name="Music India" tvg-logo="" group-title="Music 🎵",Music India
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=373019&extension=ts&play_token=1l4t068Yf9
+
+#EXTINF:-1 tvg-id="372970" tvg-name="B4U Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-music-in.png" group-title="Music 🎵",B4U Music
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372970&extension=ts&play_token=NrMirFHzKz
+
+#EXTINF:-1 tvg-id="372933" tvg-name="9XM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9xm-in.png" group-title="Music 🎵",9XM
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=372933&extension=ts&play_token=rsojlv0wJd
+
+#EXTINF:-1 tvg-id="1433162" tvg-name="MTV+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-hd-plus-in.png" group-title="Music 🎵",MTV+ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1433162&extension=ts&play_token=Hr94e1aKUn
+
+#EXTINF:-1 tvg-id="1433242" tvg-name="MTV+ HD [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-hd-plus-in.png" group-title="Music 🎵",MTV+ HD [Alt]
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:F5:0E:EE&stream=1433242&extension=ts&play_token=L6EhhlYKkH
