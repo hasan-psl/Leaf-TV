@@ -1,1657 +1,1657 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="594509" tvg-name="beIN Sports 1 English HEVC (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English HEVC (60fps) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishHEVC60fps
+https://url-conv.vercel.app/BeINSports1EnglishHEVC60fps.m3u8
 
 #EXTINF:-1 tvg-id="594508" tvg-name="beIN Sports 2 English HEVC (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English HEVC (60fps) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishHEVC60fps
+https://url-conv.vercel.app/BeINSports2EnglishHEVC60fps.m3u8
 
 #EXTINF:-1 tvg-id="550405" tvg-name="beIN Sports 1 English Ultra FHD (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English Ultra FHD (60fps) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishUltraFHD60fps
+https://url-conv.vercel.app/BeINSports1EnglishUltraFHD60fps.m3u8
 
 #EXTINF:-1 tvg-id="550404" tvg-name="beIN Sports 2 English Ultra FHD (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English Ultra FHD (60fps) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishUltraFHD60fps
+https://url-conv.vercel.app/BeINSports2EnglishUltraFHD60fps.m3u8
 
 #EXTINF:-1 tvg-id="653617" tvg-name="beIN Sports 1 English 4K (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English 4K (60fps) 🌐
-https://url-conv.vercel.app/BeINSports1English4K60fps
+https://url-conv.vercel.app/BeINSports1English4K60fps.m3u8
 
 #EXTINF:-1 tvg-id="653616" tvg-name="beIN Sports 2 English 4K (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English 4K (60fps) 🌐
-https://url-conv.vercel.app/BeINSports2English4K60fps
+https://url-conv.vercel.app/BeINSports2English4K60fps.m3u8
 
 #EXTINF:-1 tvg-id="1178374" tvg-name="beIN Sports 1 English RAW (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English RAW (60fps) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishRAW60fps
+https://url-conv.vercel.app/BeINSports1EnglishRAW60fps.m3u8
 
 #EXTINF:-1 tvg-id="1178373" tvg-name="beIN Sports 2 English RAW (60fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English RAW (60fps) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishRAW60fps
+https://url-conv.vercel.app/BeINSports2EnglishRAW60fps.m3u8
 
 #EXTINF:-1 tvg-id="1284559" tvg-name="Sky Sport 4K [Live Event]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-uhd-uk.png" group-title="4K & Raw Sports ⚡",Sky Sport 4K [Live Event]
-https://url-conv.vercel.app/SkySport4KLiveEvent
+https://url-conv.vercel.app/SkySport4KLiveEvent.m3u8
 
 #EXTINF:-1 tvg-id="1284558" tvg-name="Sky Sports UHD [Event]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-uhd-uk.png" group-title="4K & Raw Sports ⚡",Sky Sports UHD [Event]
-https://url-conv.vercel.app/SkySportsUHDEvent
+https://url-conv.vercel.app/SkySportsUHDEvent.m3u8
 
 #EXTINF:-1 tvg-id="1284556" tvg-name="Sky Sports 2 UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-2-hd-de.png" group-title="4K & Raw Sports ⚡",Sky Sports 2 UHD
-https://url-conv.vercel.app/SkySports2UHD
+https://url-conv.vercel.app/SkySports2UHD.m3u8
 
 #EXTINF:-1 tvg-id="1284552" tvg-name="TNT Ultimate 4K+ [Live Event]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-box-office-hd-uk.png" group-title="4K & Raw Sports ⚡",TNT Ultimate 4K+ [Live Event]
-https://url-conv.vercel.app/TNTUltimate4KPlusLiveEvent
+https://url-conv.vercel.app/TNTUltimate4KPlusLiveEvent.m3u8
 
 #EXTINF:-1 tvg-id="1284551" tvg-name="TNT Sports UHD [Event]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png" group-title="4K & Raw Sports ⚡",TNT Sports UHD [Event]
-https://url-conv.vercel.app/TNTSportsUHDEvent
+https://url-conv.vercel.app/TNTSportsUHDEvent.m3u8
 
 #EXTINF:-1 tvg-id="1284548" tvg-name="Sportsnet 360 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/sportsnet-360-hd-ca.png" group-title="4K & Raw Sports ⚡",Sportsnet 360 UHD 🇨🇦
-https://url-conv.vercel.app/Sportsnet360UHDCA
+https://url-conv.vercel.app/Sportsnet360UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="1284544" tvg-name="DAZN LaLiga TV UHD 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-laliga-es.png" group-title="4K & Raw Sports ⚡",DAZN LaLiga TV UHD 🇪🇸
-https://url-conv.vercel.app/DAZNLaLigaTVUHDES
+https://url-conv.vercel.app/DAZNLaLigaTVUHDES.m3u8
 
 #EXTINF:-1 tvg-id="1284543" tvg-name="Liga Campeones UHD 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/liga-de-campeones-uhd-por-movistar-plus-es.png" group-title="4K & Raw Sports ⚡",Liga Campeones UHD 🇪🇸
-https://url-conv.vercel.app/LigaCampeonesUHDES
+https://url-conv.vercel.app/LigaCampeonesUHDES.m3u8
 
 #EXTINF:-1 tvg-id="1178441" tvg-name="beIN Sports 1 English HD (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English HD (8K) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishHD8K
+https://url-conv.vercel.app/BeINSports1EnglishHD8K.m3u8
 
 #EXTINF:-1 tvg-id="1178440" tvg-name="beIN Sports 2 English HD (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English HD (8K) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishHD8K
+https://url-conv.vercel.app/BeINSports2EnglishHD8K.m3u8
 
 #EXTINF:-1 tvg-id="1178391" tvg-name="beIN Sports 1 English HEVC (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English HEVC (8K) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishHEVC8K
+https://url-conv.vercel.app/BeINSports1EnglishHEVC8K.m3u8
 
 #EXTINF:-1 tvg-id="1178390" tvg-name="beIN Sports 2 English HEVC (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English HEVC (8K) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishHEVC8K
+https://url-conv.vercel.app/BeINSports2EnglishHEVC8K.m3u8
 
 #EXTINF:-1 tvg-id="1178374" tvg-name="beIN Sports 1 English RAW (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 1 English RAW (8K) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishRAW8K
+https://url-conv.vercel.app/BeINSports1EnglishRAW8K.m3u8
 
 #EXTINF:-1 tvg-id="1178373" tvg-name="beIN Sports 2 English RAW (8K) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="4K & Raw Sports ⚡",beIN Sports 2 English RAW (8K) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishRAW8K
+https://url-conv.vercel.app/BeINSports2EnglishRAW8K.m3u8
 
 #EXTINF:-1 tvg-id="373209" tvg-name="D Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/eurosport-in.png" group-title="Cricket & Desi Sports 🏏",D Sports HD
-https://url-conv.vercel.app/DSportsHD
+https://url-conv.vercel.app/DSportsHD.m3u8
 
 #EXTINF:-1 tvg-id="373206" tvg-name="Star Sports 1 HD English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-1-in.png" group-title="Cricket & Desi Sports 🏏",Star Sports 1 HD English
-https://url-conv.vercel.app/StarSports1HDEnglish
+https://url-conv.vercel.app/StarSports1HDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373204" tvg-name="Star Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-2-in.png" group-title="Cricket & Desi Sports 🏏",Star Sports 2 HD
-https://url-conv.vercel.app/StarSports2HD
+https://url-conv.vercel.app/StarSports2HD.m3u8
 
 #EXTINF:-1 tvg-id="373203" tvg-name="Star Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-3-in.png" group-title="Cricket & Desi Sports 🏏",Star Sports 3
-https://url-conv.vercel.app/StarSports3
+https://url-conv.vercel.app/StarSports3.m3u8
 
 #EXTINF:-1 tvg-id="373202" tvg-name="Star Sports Select 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-select-1-in.png" group-title="Cricket & Desi Sports 🏏",Star Sports Select 1 HD
-https://url-conv.vercel.app/StarSportsSelect1HD
+https://url-conv.vercel.app/StarSportsSelect1HD.m3u8
 
 #EXTINF:-1 tvg-id="373201" tvg-name="Star Sports Select 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-select-2-in.png" group-title="Cricket & Desi Sports 🏏",Star Sports Select 2 HD
-https://url-conv.vercel.app/StarSportsSelect2HD
+https://url-conv.vercel.app/StarSportsSelect2HD.m3u8
 
 #EXTINF:-1 tvg-id="373200" tvg-name="Sony Ten Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-1-hd-in.png" group-title="Cricket & Desi Sports 🏏",Sony Ten Sports 1 HD
-https://url-conv.vercel.app/SonyTenSports1HD
+https://url-conv.vercel.app/SonyTenSports1HD.m3u8
 
 #EXTINF:-1 tvg-id="373199" tvg-name="Sony Ten Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-2-hd-in.png" group-title="Cricket & Desi Sports 🏏",Sony Ten Sports 2 HD
-https://url-conv.vercel.app/SonyTenSports2HD
+https://url-conv.vercel.app/SonyTenSports2HD.m3u8
 
 #EXTINF:-1 tvg-id="373198" tvg-name="Sony Ten Sports 3 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-3-hd-in.png" group-title="Cricket & Desi Sports 🏏",Sony Ten Sports 3 HD
-https://url-conv.vercel.app/SonyTenSports3HD
+https://url-conv.vercel.app/SonyTenSports3HD.m3u8
 
 #EXTINF:-1 tvg-id="373197" tvg-name="Willow Cricket HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="Cricket & Desi Sports 🏏",Willow Cricket HD
-https://url-conv.vercel.app/WillowCricketHD
+https://url-conv.vercel.app/WillowCricketHD.m3u8
 
 #EXTINF:-1 tvg-id="373196" tvg-name="Sony Ten Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-5-hd-in.png" group-title="Cricket & Desi Sports 🏏",Sony Ten Sports 5 HD
-https://url-conv.vercel.app/SonyTenSports5HD
+https://url-conv.vercel.app/SonyTenSports5HD.m3u8
 
 #EXTINF:-1 tvg-id="373194" tvg-name="Eurosport HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/eurosport-in.png" group-title="Cricket & Desi Sports 🏏",Eurosport HD
-https://url-conv.vercel.app/EurosportHD
+https://url-conv.vercel.app/EurosportHD.m3u8
 
 #EXTINF:-1 tvg-id="908649" tvg-name="T Sports 🇧🇩" tvg-logo="" group-title="Cricket & Desi Sports 🏏",T Sports 🇧🇩
-https://url-conv.vercel.app/TSportsBD
+https://url-conv.vercel.app/TSportsBD.m3u8
 
 #EXTINF:-1 tvg-id="577991" tvg-name="Sky Sports Cricket UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-cricket-hd-uk.png" group-title="Cricket & Desi Sports 🏏",Sky Sports Cricket UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsCricketUHDUK
+https://url-conv.vercel.app/SkySportsCricketUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577973" tvg-name="Sky Sports Cricket FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-cricket-hd-uk.png" group-title="Cricket & Desi Sports 🏏",Sky Sports Cricket FHD 🇬🇧
-https://url-conv.vercel.app/SkySportsCricketFHDUK
+https://url-conv.vercel.app/SkySportsCricketFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577916" tvg-name="SuperSport Cricket UHD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/supersport-cricket-za.png" group-title="Cricket & Desi Sports 🏏",SuperSport Cricket UHD 🇿🇦
-https://url-conv.vercel.app/SuperSportCricketUHDZA
+https://url-conv.vercel.app/SuperSportCricketUHDZA.m3u8
 
 #EXTINF:-1 tvg-id="897453" tvg-name="Real Madrid TV HD 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Football & Club TV ⚽",Real Madrid TV HD 🇪🇸
-https://url-conv.vercel.app/RealMadridTVHDES
+https://url-conv.vercel.app/RealMadridTVHDES.m3u8
 
 #EXTINF:-1 tvg-id="897454" tvg-name="Real Madrid TV 🇪🇸" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" group-title="Football & Club TV ⚽",Real Madrid TV 🇪🇸
-https://url-conv.vercel.app/RealMadridTVES
+https://url-conv.vercel.app/RealMadridTVES.m3u8
 
 #EXTINF:-1 tvg-id="577983" tvg-name="Premier Sports LaLiga TV UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Football & Club TV ⚽",Premier Sports LaLiga TV UHD 🇬🇧
-https://url-conv.vercel.app/PremierSportsLaLigaTVUHDUK
+https://url-conv.vercel.app/PremierSportsLaLigaTVUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577976" tvg-name="Sky Sports Football FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-football-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Football FHD 🇬🇧
-https://url-conv.vercel.app/SkySportsFootballFHDUK
+https://url-conv.vercel.app/SkySportsFootballFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577941" tvg-name="Sky Sports Football 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-football-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Football 🇬🇧
-https://url-conv.vercel.app/SkySportsFootballUK
+https://url-conv.vercel.app/SkySportsFootballUK.m3u8
 
 #EXTINF:-1 tvg-id="699773" tvg-name="Sky Bundesliga 1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-1-hd-de.png" group-title="Football & Club TV ⚽",Sky Bundesliga 1 HD 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga1HDDE
+https://url-conv.vercel.app/SkyBundesliga1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699772" tvg-name="Sky Bundesliga 1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-1-hd-de.png" group-title="Football & Club TV ⚽",Sky Bundesliga 1 UHD 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga1UHDDE
+https://url-conv.vercel.app/SkyBundesliga1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="750142" tvg-name="Sky Sport Premier League FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-premier-league-hd-de.png" group-title="Football & Club TV ⚽",Sky Sport Premier League FHD 🇩🇪
-https://url-conv.vercel.app/SkySportPremierLeagueFHDDE
+https://url-conv.vercel.app/SkySportPremierLeagueFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699725" tvg-name="Sportdigital Fußball UHD 🇩🇪" tvg-logo="" group-title="Football & Club TV ⚽",Sportdigital Fußball UHD 🇩🇪
-https://url-conv.vercel.app/SportdigitalFussballUHDDE
+https://url-conv.vercel.app/SportdigitalFussballUHDDE.m3u8
 
 #EXTINF:-1 tvg-id="577996" tvg-name="Sky Sports Premier League UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-premier-league-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Premier League UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsPremierLeagueUHDUK
+https://url-conv.vercel.app/SkySportsPremierLeagueUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577995" tvg-name="Sky Sports Football UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-football-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Football UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsFootballUHDUK
+https://url-conv.vercel.app/SkySportsFootballUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577983" tvg-name="Premier Sports LaLiga TV UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Football & Club TV ⚽",Premier Sports LaLiga TV UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/PremierSportsLaLigaTVUHDUKAlt
+https://url-conv.vercel.app/PremierSportsLaLigaTVUHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577976" tvg-name="Sky Sports Football FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-football-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Football FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsFootballFHDUKAlt
+https://url-conv.vercel.app/SkySportsFootballFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577961" tvg-name="Premier Sports LaLiga TV FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="Football & Club TV ⚽",Premier Sports LaLiga TV FHD 🇬🇧
-https://url-conv.vercel.app/PremierSportsLaLigaTVFHDUK
+https://url-conv.vercel.app/PremierSportsLaLigaTVFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577952" tvg-name="MUTV (Man United) FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/mutv-hd-uk.png" group-title="Football & Club TV ⚽",MUTV (Man United) FHD 🇬🇧
-https://url-conv.vercel.app/MUTVManUnitedFHDUK
+https://url-conv.vercel.app/MUTVManUnitedFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577941" tvg-name="Sky Sports Football 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-football-hd-uk.png" group-title="Football & Club TV ⚽",Sky Sports Football 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsFootballUKAlt
+https://url-conv.vercel.app/SkySportsFootballUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="1312727" tvg-name="Premier Sports 1 RAW 50FPS FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 RAW 50FPS FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1RAW50FPSFHDIrelandIE
+https://url-conv.vercel.app/PremierSports1RAW50FPSFHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312728" tvg-name="Premier Sports 2 RAW 50FPS FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 RAW 50FPS FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2RAW50FPSFHDIrelandIE
+https://url-conv.vercel.app/PremierSports2RAW50FPSFHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312717" tvg-name="Premier Sports 1 HEVC FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 HEVC FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1HEVCFHDIrelandIE
+https://url-conv.vercel.app/PremierSports1HEVCFHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312718" tvg-name="Premier Sports 2 HEVC FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 HEVC FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2HEVCFHDIrelandIE
+https://url-conv.vercel.app/PremierSports2HEVCFHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312719" tvg-name="Premier Sports 1 HEVC HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 HEVC HD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1HEVCHDIrelandIE
+https://url-conv.vercel.app/PremierSports1HEVCHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312720" tvg-name="Premier Sports 2 HEVC HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 HEVC HD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2HEVCHDIrelandIE
+https://url-conv.vercel.app/PremierSports2HEVCHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312725" tvg-name="Premier Sports 1 FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1FHDIrelandIE
+https://url-conv.vercel.app/PremierSports1FHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312726" tvg-name="Premier Sports 2 FHD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 FHD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2FHDIrelandIE
+https://url-conv.vercel.app/PremierSports2FHDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312723" tvg-name="Premier Sports 1 HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 HD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1HDIrelandIE
+https://url-conv.vercel.app/PremierSports1HDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312724" tvg-name="Premier Sports 2 HD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 HD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2HDIrelandIE
+https://url-conv.vercel.app/PremierSports2HDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312721" tvg-name="Premier Sports 1 SD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-1-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 SD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports1SDIrelandIE
+https://url-conv.vercel.app/PremierSports1SDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312722" tvg-name="Premier Sports 2 SD (Ireland) 🇮🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/premier-sports-2-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 SD (Ireland) 🇮🇪
-https://url-conv.vercel.app/PremierSports2SDIrelandIE
+https://url-conv.vercel.app/PremierSports2SDIrelandIE.m3u8
 
 #EXTINF:-1 tvg-id="1312729" tvg-name="Premier Sports 1 FHD (UK) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 FHD (UK) 🇬🇧
-https://url-conv.vercel.app/PremierSports1FHDUKUK
+https://url-conv.vercel.app/PremierSports1FHDUKUK.m3u8
 
 #EXTINF:-1 tvg-id="1312730" tvg-name="Premier Sports 2 FHD (UK) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 FHD (UK) 🇬🇧
-https://url-conv.vercel.app/PremierSports2FHDUKUK
+https://url-conv.vercel.app/PremierSports2FHDUKUK.m3u8
 
 #EXTINF:-1 tvg-id="577997" tvg-name="Sky Sports Main Event UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-uhd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsMainEventUHDUK
+https://url-conv.vercel.app/SkySportsMainEventUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577989" tvg-name="Sky Sports Mix HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-mix-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Mix HD 🇬🇧
-https://url-conv.vercel.app/SkySportsMixHDUK
+https://url-conv.vercel.app/SkySportsMixHDUK.m3u8
 
 #EXTINF:-1 tvg-id="578001" tvg-name="TNT Sports 1 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 1 UHD 🇬🇧
-https://url-conv.vercel.app/TNTSports1UHDUK
+https://url-conv.vercel.app/TNTSports1UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="578000" tvg-name="TNT Sports 2 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 2 UHD 🇬🇧
-https://url-conv.vercel.app/TNTSports2UHDUK
+https://url-conv.vercel.app/TNTSports2UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577999" tvg-name="TNT Sports 3 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-3-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 3 UHD 🇬🇧
-https://url-conv.vercel.app/TNTSports3UHDUK
+https://url-conv.vercel.app/TNTSports3UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="782732" tvg-name="TNT Sports 4 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 4 UHD 🇬🇧
-https://url-conv.vercel.app/TNTSports4UHDUK
+https://url-conv.vercel.app/TNTSports4UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="804331" tvg-name="TNT Sports Ultimate 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-box-office-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports Ultimate 🇬🇧
-https://url-conv.vercel.app/TNTSportsUltimateUK
+https://url-conv.vercel.app/TNTSportsUltimateUK.m3u8
 
 #EXTINF:-1 tvg-id="577998" tvg-name="TNT Sports ESPN UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports ESPN UHD 🇬🇧
-https://url-conv.vercel.app/TNTSportsESPNUHDUK
+https://url-conv.vercel.app/TNTSportsESPNUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="766852" tvg-name="SuperSport 1 HD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-1-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 1 HD 🇿🇦
-https://url-conv.vercel.app/SuperSport1HDZA
+https://url-conv.vercel.app/SuperSport1HDZA.m3u8
 
 #EXTINF:-1 tvg-id="766853" tvg-name="SuperSport 2 HD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-2-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 2 HD 🇿🇦
-https://url-conv.vercel.app/SuperSport2HDZA
+https://url-conv.vercel.app/SuperSport2HDZA.m3u8
 
 #EXTINF:-1 tvg-id="766855" tvg-name="SuperSport 4 HD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-4-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 4 HD 🇿🇦
-https://url-conv.vercel.app/SuperSport4HDZA
+https://url-conv.vercel.app/SuperSport4HDZA.m3u8
 
 #EXTINF:-1 tvg-id="577982" tvg-name="Premier Sports 1 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 1 UHD 🇬🇧
-https://url-conv.vercel.app/PremierSports1UHDUK
+https://url-conv.vercel.app/PremierSports1UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577981" tvg-name="Premier Sports 2 UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 UHD 🇬🇧
-https://url-conv.vercel.app/PremierSports2UHDUK
+https://url-conv.vercel.app/PremierSports2UHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577978" tvg-name="Sky Sports Main Event FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event FHD 🇬🇧
-https://url-conv.vercel.app/SkySportsMainEventFHDUK
+https://url-conv.vercel.app/SkySportsMainEventFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577970" tvg-name="Sky Sports Mix FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-mix-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Mix FHD 🇬🇧
-https://url-conv.vercel.app/SkySportsMixFHDUK
+https://url-conv.vercel.app/SkySportsMixFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577967" tvg-name="TNT Sports 1 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 1 FHD 🇬🇧
-https://url-conv.vercel.app/TNTSports1FHDUK
+https://url-conv.vercel.app/TNTSports1FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577966" tvg-name="TNT Sports 2 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 2 FHD 🇬🇧
-https://url-conv.vercel.app/TNTSports2FHDUK
+https://url-conv.vercel.app/TNTSports2FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577965" tvg-name="TNT Sports 3 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-3-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 3 FHD 🇬🇧
-https://url-conv.vercel.app/TNTSports3FHDUK
+https://url-conv.vercel.app/TNTSports3FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577964" tvg-name="TNT Sports ESPN FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports ESPN FHD 🇬🇧
-https://url-conv.vercel.app/TNTSportsESPNFHDUK
+https://url-conv.vercel.app/TNTSportsESPNFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577959" tvg-name="Premier Sports 2 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 FHD 🇬🇧
-https://url-conv.vercel.app/PremierSports2FHDUK
+https://url-conv.vercel.app/PremierSports2FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577947" tvg-name="Sky Sports Main Event 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event 🇬🇧
-https://url-conv.vercel.app/SkySportsMainEventUK
+https://url-conv.vercel.app/SkySportsMainEventUK.m3u8
 
 #EXTINF:-1 tvg-id="577997" tvg-name="Sky Sports Main Event UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-uhd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsMainEventUHDUKAlt
+https://url-conv.vercel.app/SkySportsMainEventUHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577994" tvg-name="Sky Sports News UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-news-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports News UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsNewsUHDUK
+https://url-conv.vercel.app/SkySportsNewsUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577993" tvg-name="Sky Sports NFL UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-nfl-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports NFL UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsNFLUHDUK
+https://url-conv.vercel.app/SkySportsNFLUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577992" tvg-name="Sky Sports Arena UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-arena-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Arena UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsArenaUHDUK
+https://url-conv.vercel.app/SkySportsArenaUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577989" tvg-name="Sky Sports Mix HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-mix-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Mix HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsMixHDUKAlt
+https://url-conv.vercel.app/SkySportsMixHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577988" tvg-name="Sky Sports Racing UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-racing-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Racing UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsRacingUHDUK
+https://url-conv.vercel.app/SkySportsRacingUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577987" tvg-name="Sky Sports Golf UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-golf-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Golf UHD 🇬🇧
-https://url-conv.vercel.app/SkySportsGolfUHDUK
+https://url-conv.vercel.app/SkySportsGolfUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="578001" tvg-name="TNT Sports 1 UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 1 UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports1UHDUKAlt
+https://url-conv.vercel.app/TNTSports1UHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="578000" tvg-name="TNT Sports 2 UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 2 UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports2UHDUKAlt
+https://url-conv.vercel.app/TNTSports2UHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577999" tvg-name="TNT Sports 3 UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-3-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 3 UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports3UHDUKAlt
+https://url-conv.vercel.app/TNTSports3UHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="782732" tvg-name="TNT Sports 4 UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 4 UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports4UHDUKAlt
+https://url-conv.vercel.app/TNTSports4UHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="804331" tvg-name="TNT Sports Ultimate 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-box-office-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports Ultimate 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSportsUltimateUKAlt
+https://url-conv.vercel.app/TNTSportsUltimateUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577998" tvg-name="TNT Sports ESPN UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports ESPN UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSportsESPNUHDUKAlt
+https://url-conv.vercel.app/TNTSportsESPNUHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="766852" tvg-name="SuperSport 1 HD 🇿🇦 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-1-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 1 HD 🇿🇦 [Alt]
-https://url-conv.vercel.app/SuperSport1HDZAAlt
+https://url-conv.vercel.app/SuperSport1HDZAAlt.m3u8
 
 #EXTINF:-1 tvg-id="766853" tvg-name="SuperSport 2 HD 🇿🇦 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-2-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 2 HD 🇿🇦 [Alt]
-https://url-conv.vercel.app/SuperSport2HDZAAlt
+https://url-conv.vercel.app/SuperSport2HDZAAlt.m3u8
 
 #EXTINF:-1 tvg-id="766854" tvg-name="SuperSport 3 HD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-3-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 3 HD 🇿🇦
-https://url-conv.vercel.app/SuperSport3HDZA
+https://url-conv.vercel.app/SuperSport3HDZA.m3u8
 
 #EXTINF:-1 tvg-id="766855" tvg-name="SuperSport 4 HD 🇿🇦 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/obsolete/supersport-4-za-obsolete.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport 4 HD 🇿🇦 [Alt]
-https://url-conv.vercel.app/SuperSport4HDZAAlt
+https://url-conv.vercel.app/SuperSport4HDZAAlt.m3u8
 
 #EXTINF:-1 tvg-id="577981" tvg-name="Premier Sports 2 UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/PremierSports2UHDUKAlt
+https://url-conv.vercel.app/PremierSports2UHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577978" tvg-name="Sky Sports Main Event FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsMainEventFHDUKAlt
+https://url-conv.vercel.app/SkySportsMainEventFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577932" tvg-name="Sky Sports F1 HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-f1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports F1 HD 🇬🇧
-https://url-conv.vercel.app/SkySportsF1HDUK
+https://url-conv.vercel.app/SkySportsF1HDUK.m3u8
 
 #EXTINF:-1 tvg-id="577970" tvg-name="Sky Sports Mix FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-mix-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Mix FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsMixFHDUKAlt
+https://url-conv.vercel.app/SkySportsMixFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="1089330" tvg-name="Sky Sports Tennis HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-tennis-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Tennis HD 🇬🇧
-https://url-conv.vercel.app/SkySportsTennisHDUK
+https://url-conv.vercel.app/SkySportsTennisHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577967" tvg-name="TNT Sports 1 FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 1 FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports1FHDUKAlt
+https://url-conv.vercel.app/TNTSports1FHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577966" tvg-name="TNT Sports 2 FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 2 FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports2FHDUKAlt
+https://url-conv.vercel.app/TNTSports2FHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577965" tvg-name="TNT Sports 3 FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-3-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports 3 FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSports3FHDUKAlt
+https://url-conv.vercel.app/TNTSports3FHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577964" tvg-name="TNT Sports ESPN FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tnt-sports-4-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",TNT Sports ESPN FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TNTSportsESPNFHDUKAlt
+https://url-conv.vercel.app/TNTSportsESPNFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577960" tvg-name="Viaplay Sport 1 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/viaplay-sports-1-uk.png" group-title="UK & Ireland Sports 🇬🇧",Viaplay Sport 1 FHD 🇬🇧
-https://url-conv.vercel.app/ViaplaySport1FHDUK
+https://url-conv.vercel.app/ViaplaySport1FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577959" tvg-name="Premier Sports 2 FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/premier-sports-2-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Premier Sports 2 FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/PremierSports2FHDUKAlt
+https://url-conv.vercel.app/PremierSports2FHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577947" tvg-name="Sky Sports Main Event 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-main-event-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Main Event 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkySportsMainEventUKAlt
+https://url-conv.vercel.app/SkySportsMainEventUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577939" tvg-name="Sky Sports Mix 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-sports-mix-hd-uk.png" group-title="UK & Ireland Sports 🇬🇧",Sky Sports Mix 🇬🇧
-https://url-conv.vercel.app/SkySportsMixUK
+https://url-conv.vercel.app/SkySportsMixUK.m3u8
 
 #EXTINF:-1 tvg-id="577928" tvg-name="SuperSport Tennis UHD 🇿🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/supersport-tennis-za.png" group-title="UK & Ireland Sports 🇬🇧",SuperSport Tennis UHD 🇿🇦
-https://url-conv.vercel.app/SuperSportTennisUHDZA
+https://url-conv.vercel.app/SuperSportTennisUHDZA.m3u8
 
 #EXTINF:-1 tvg-id="971250" tvg-name="beIN Sports 2 🇦🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 🇦🇷
-https://url-conv.vercel.app/BeINSports2AR
+https://url-conv.vercel.app/BeINSports2AR.m3u8
 
 #EXTINF:-1 tvg-id="828089" tvg-name="beIN Sports 1 English HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 English HD 🇬🇧
-https://url-conv.vercel.app/BeINSports1EnglishHDUK
+https://url-conv.vercel.app/BeINSports1EnglishHDUK.m3u8
 
 #EXTINF:-1 tvg-id="828088" tvg-name="beIN Sports 2 English HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 English HD 🇬🇧
-https://url-conv.vercel.app/BeINSports2EnglishHDUK
+https://url-conv.vercel.app/BeINSports2EnglishHDUK.m3u8
 
 #EXTINF:-1 tvg-id="828087" tvg-name="beIN Sports 3 English HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-3-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 3 English HD 🇬🇧
-https://url-conv.vercel.app/BeINSports3EnglishHDUK
+https://url-conv.vercel.app/BeINSports3EnglishHDUK.m3u8
 
 #EXTINF:-1 tvg-id="828083" tvg-name="beIN Sports 1 HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 HD 🇬🇧
-https://url-conv.vercel.app/BeINSports1HDUK
+https://url-conv.vercel.app/BeINSports1HDUK.m3u8
 
 #EXTINF:-1 tvg-id="828082" tvg-name="beIN Sports 2 HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 HD 🇬🇧
-https://url-conv.vercel.app/BeINSports2HDUK
+https://url-conv.vercel.app/BeINSports2HDUK.m3u8
 
 #EXTINF:-1 tvg-id="828081" tvg-name="beIN Sports 3 HD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-3-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 3 HD 🇬🇧
-https://url-conv.vercel.app/BeINSports3HDUK
+https://url-conv.vercel.app/BeINSports3HDUK.m3u8
 
 #EXTINF:-1 tvg-id="971268" tvg-name="beIN Sports 1 English HEVC (50fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 English HEVC (50fps) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishHEVC50fps
+https://url-conv.vercel.app/BeINSports1EnglishHEVC50fps.m3u8
 
 #EXTINF:-1 tvg-id="971269" tvg-name="beIN Sports 2 English HEVC (50fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 English HEVC (50fps) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishHEVC50fps
+https://url-conv.vercel.app/BeINSports2EnglishHEVC50fps.m3u8
 
 #EXTINF:-1 tvg-id="971249" tvg-name="beIN Sports 1 English FHD (50fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 English FHD (50fps) 🌐
-https://url-conv.vercel.app/BeINSports1EnglishFHD50fps
+https://url-conv.vercel.app/BeINSports1EnglishFHD50fps.m3u8
 
 #EXTINF:-1 tvg-id="971250" tvg-name="beIN Sports 2 English FHD (50fps) 🌐" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 English FHD (50fps) 🌐
-https://url-conv.vercel.app/BeINSports2EnglishFHD50fps
+https://url-conv.vercel.app/BeINSports2EnglishFHD50fps.m3u8
 
 #EXTINF:-1 tvg-id="828089" tvg-name="beIN Sports 1 English HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 English HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports1EnglishHDUKAlt
+https://url-conv.vercel.app/BeINSports1EnglishHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="828088" tvg-name="beIN Sports 2 English HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 English HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports2EnglishHDUKAlt
+https://url-conv.vercel.app/BeINSports2EnglishHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="828087" tvg-name="beIN Sports 3 English HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-3-english-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 3 English HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports3EnglishHDUKAlt
+https://url-conv.vercel.app/BeINSports3EnglishHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="828083" tvg-name="beIN Sports 1 HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 1 HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports1HDUKAlt
+https://url-conv.vercel.app/BeINSports1HDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="828082" tvg-name="beIN Sports 2 HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 2 HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports2HDUKAlt
+https://url-conv.vercel.app/BeINSports2HDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="828081" tvg-name="beIN Sports 3 HD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-3-hz-mea.png" group-title="beIN Sports Multiplex 🌐",beIN Sports 3 HD 🇬🇧 [Alt]
-https://url-conv.vercel.app/BeINSports3HDUKAlt
+https://url-conv.vercel.app/BeINSports3HDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="1410044" tvg-name="DAZN 1 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 1 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN1FHDFR
+https://url-conv.vercel.app/DAZN1FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410043" tvg-name="DAZN 2 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 2 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN2FHDFR
+https://url-conv.vercel.app/DAZN2FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410042" tvg-name="DAZN 3 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 3 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN3FHDFR
+https://url-conv.vercel.app/DAZN3FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410041" tvg-name="DAZN 4 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 4 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN4FHDFR
+https://url-conv.vercel.app/DAZN4FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410040" tvg-name="DAZN 5 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 5 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN5FHDFR
+https://url-conv.vercel.app/DAZN5FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410039" tvg-name="DAZN 6 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 6 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN6FHDFR
+https://url-conv.vercel.app/DAZN6FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410038" tvg-name="DAZN 7 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 7 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN7FHDFR
+https://url-conv.vercel.app/DAZN7FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410037" tvg-name="DAZN 8 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 8 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN8FHDFR
+https://url-conv.vercel.app/DAZN8FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410036" tvg-name="DAZN 9 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 9 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN9FHDFR
+https://url-conv.vercel.app/DAZN9FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410035" tvg-name="DAZN 10 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 10 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN10FHDFR
+https://url-conv.vercel.app/DAZN10FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410034" tvg-name="DAZN 11 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 11 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN11FHDFR
+https://url-conv.vercel.app/DAZN11FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1410033" tvg-name="DAZN 12 FHD 🇫🇷" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn-de.png" group-title="French DAZN LaLiga 🇫🇷",DAZN 12 FHD 🇫🇷
-https://url-conv.vercel.app/DAZN12FHDFR
+https://url-conv.vercel.app/DAZN12FHDFR.m3u8
 
 #EXTINF:-1 tvg-id="1145575" tvg-name="DAZN Bar 1 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn1-de.png" group-title="German Sports 🇩🇪",DAZN Bar 1 🇩🇪
-https://url-conv.vercel.app/DAZNBar1DE
+https://url-conv.vercel.app/DAZNBar1DE.m3u8
 
 #EXTINF:-1 tvg-id="699786" tvg-name="DAZN Bar 1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn1-de.png" group-title="German Sports 🇩🇪",DAZN Bar 1 HD 🇩🇪
-https://url-conv.vercel.app/DAZNBar1HDDE
+https://url-conv.vercel.app/DAZNBar1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699785" tvg-name="DAZN Bar 1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn1-de.png" group-title="German Sports 🇩🇪",DAZN Bar 1 UHD 🇩🇪
-https://url-conv.vercel.app/DAZNBar1UHDDE
+https://url-conv.vercel.app/DAZNBar1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="1145576" tvg-name="DAZN Bar 2 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn2-de.png" group-title="German Sports 🇩🇪",DAZN Bar 2 🇩🇪
-https://url-conv.vercel.app/DAZNBar2DE
+https://url-conv.vercel.app/DAZNBar2DE.m3u8
 
 #EXTINF:-1 tvg-id="699784" tvg-name="DAZN Bar 2 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dazn2-de.png" group-title="German Sports 🇩🇪",DAZN Bar 2 HD 🇩🇪
-https://url-conv.vercel.app/DAZNBar2HDDE
+https://url-conv.vercel.app/DAZNBar2HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699782" tvg-name="Sky Sport News HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-news-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport News HD 🇩🇪
-https://url-conv.vercel.app/SkySportNewsHDDE
+https://url-conv.vercel.app/SkySportNewsHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699781" tvg-name="Sky Sport News UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-news-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport News UHD 🇩🇪
-https://url-conv.vercel.app/SkySportNewsUHDDE
+https://url-conv.vercel.app/SkySportNewsUHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699780" tvg-name="Sky Sports F1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-f1-hd-de.png" group-title="German Sports 🇩🇪",Sky Sports F1 HD 🇩🇪
-https://url-conv.vercel.app/SkySportsF1HDDE
+https://url-conv.vercel.app/SkySportsF1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699779" tvg-name="Sky Sports F1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-f1-hd-de.png" group-title="German Sports 🇩🇪",Sky Sports F1 UHD 🇩🇪
-https://url-conv.vercel.app/SkySportsF1UHDDE
+https://url-conv.vercel.app/SkySportsF1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699777" tvg-name="Sky Sport 1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-1-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport 1 HD 🇩🇪
-https://url-conv.vercel.app/SkySport1HDDE
+https://url-conv.vercel.app/SkySport1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699776" tvg-name="Sky Sport 1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-1-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport 1 UHD 🇩🇪
-https://url-conv.vercel.app/SkySport1UHDDE
+https://url-conv.vercel.app/SkySport1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699775" tvg-name="Sky Sport 2 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-2-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport 2 HD 🇩🇪
-https://url-conv.vercel.app/SkySport2HDDE
+https://url-conv.vercel.app/SkySport2HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699774" tvg-name="Sky Sport 2 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-2-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport 2 UHD 🇩🇪
-https://url-conv.vercel.app/SkySport2UHDDE
+https://url-conv.vercel.app/SkySport2UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="750144" tvg-name="Sky Sport Top Event FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-top-event-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport Top Event FHD 🇩🇪
-https://url-conv.vercel.app/SkySportTopEventFHDDE
+https://url-conv.vercel.app/SkySportTopEventFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="750143" tvg-name="Sky Sport Tennis FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-tennis-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport Tennis FHD 🇩🇪
-https://url-conv.vercel.app/SkySportTennisFHDDE
+https://url-conv.vercel.app/SkySportTennisFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="750141" tvg-name="Sky Sport Mix FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-mix-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport Mix FHD 🇩🇪
-https://url-conv.vercel.app/SkySportMixFHDDE
+https://url-conv.vercel.app/SkySportMixFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="992139" tvg-name="Sky Sport Golf FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-golf-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport Golf FHD 🇩🇪
-https://url-conv.vercel.app/SkySportGolfFHDDE
+https://url-conv.vercel.app/SkySportGolfFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699734" tvg-name="Eurosport 1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-1-hd-de.png" group-title="German Sports 🇩🇪",Eurosport 1 HD 🇩🇪
-https://url-conv.vercel.app/Eurosport1HDDE
+https://url-conv.vercel.app/Eurosport1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699733" tvg-name="Eurosport 1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-1-hd-de.png" group-title="German Sports 🇩🇪",Eurosport 1 UHD 🇩🇪
-https://url-conv.vercel.app/Eurosport1UHDDE
+https://url-conv.vercel.app/Eurosport1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699732" tvg-name="Eurosport 2 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-2-hd-de.png" group-title="German Sports 🇩🇪",Eurosport 2 HD 🇩🇪
-https://url-conv.vercel.app/Eurosport2HDDE
+https://url-conv.vercel.app/Eurosport2HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699731" tvg-name="Eurosport 2 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-2-hd-de.png" group-title="German Sports 🇩🇪",Eurosport 2 UHD 🇩🇪
-https://url-conv.vercel.app/Eurosport2UHDDE
+https://url-conv.vercel.app/Eurosport2UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699730" tvg-name="Eurosport 2 Xtra HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-2-hd-xtra-de.png" group-title="German Sports 🇩🇪",Eurosport 2 Xtra HD 🇩🇪
-https://url-conv.vercel.app/Eurosport2XtraHDDE
+https://url-conv.vercel.app/Eurosport2XtraHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699729" tvg-name="Eurosport 2 Xtra UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/eurosport-2-hd-xtra-de.png" group-title="German Sports 🇩🇪",Eurosport 2 Xtra UHD 🇩🇪
-https://url-conv.vercel.app/Eurosport2XtraUHDDE
+https://url-conv.vercel.app/Eurosport2XtraUHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699728" tvg-name="Sport1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/sport1-hd-de.png" group-title="German Sports 🇩🇪",Sport1 HD 🇩🇪
-https://url-conv.vercel.app/Sport1HDDE
+https://url-conv.vercel.app/Sport1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="699727" tvg-name="Sport1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/sport1-hd-de.png" group-title="German Sports 🇩🇪",Sport1 UHD 🇩🇪
-https://url-conv.vercel.app/Sport1UHDDE
+https://url-conv.vercel.app/Sport1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699726" tvg-name="Sport1+ UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/sport1-plus-hd-de.png" group-title="German Sports 🇩🇪",Sport1+ UHD 🇩🇪
-https://url-conv.vercel.app/Sport1PlusUHDDE
+https://url-conv.vercel.app/Sport1PlusUHDDE.m3u8
 
 #EXTINF:-1 tvg-id="699723" tvg-name="eSports1 UHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/esports1-hd-de.png" group-title="German Sports 🇩🇪",eSports1 UHD 🇩🇪
-https://url-conv.vercel.app/ESports1UHDDE
+https://url-conv.vercel.app/ESports1UHDDE.m3u8
 
 #EXTINF:-1 tvg-id="750139" tvg-name="Sky Sport Bundesliga FHD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-hd-de.png" group-title="German Sports 🇩🇪",Sky Sport Bundesliga FHD 🇩🇪
-https://url-conv.vercel.app/SkySportBundesligaFHDDE
+https://url-conv.vercel.app/SkySportBundesligaFHDDE.m3u8
 
 #EXTINF:-1 tvg-id="1091856" tvg-name="La Octava Deportes PPV HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",La Octava Deportes PPV HD 🇲🇽
-https://url-conv.vercel.app/LaOctavaDeportesPPVHDMX
+https://url-conv.vercel.app/LaOctavaDeportesPPVHDMX.m3u8
 
 #EXTINF:-1 tvg-id="577980" tvg-name="Chelsea TV UHD [Live On Matches] 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/chelsea-tv-uk.png" group-title="Matchday PPV & Events-Only 🎟️",Chelsea TV UHD [Live On Matches] 🇬🇧
-https://url-conv.vercel.app/ChelseaTVUHDLiveOnMatchesUK
+https://url-conv.vercel.app/ChelseaTVUHDLiveOnMatchesUK.m3u8
 
 #EXTINF:-1 tvg-id="699753" tvg-name="Sky Sport 3 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-3-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 3 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport3HDEventsOnlyDE
+https://url-conv.vercel.app/SkySport3HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699752" tvg-name="Sky Sport 3 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-3-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 3 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport3UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport3UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699751" tvg-name="Sky Sport 4 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-4-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 4 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport4HDEventsOnlyDE
+https://url-conv.vercel.app/SkySport4HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699750" tvg-name="Sky Sport 4 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-4-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 4 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport4UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport4UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699748" tvg-name="Sky Sport 5 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-5-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 5 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport5UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport5UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699746" tvg-name="Sky Sport 6 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-6-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 6 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport6UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport6UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699744" tvg-name="Sky Sport 7 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-7-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 7 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport7UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport7UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699743" tvg-name="Sky Sport 8 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-8-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 8 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport8HDEventsOnlyDE
+https://url-conv.vercel.app/SkySport8HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699742" tvg-name="Sky Sport 8 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-8-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 8 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport8UHDEventsOnlyDE
+https://url-conv.vercel.app/SkySport8UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699741" tvg-name="Sky Sport 9 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-9-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport 9 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkySport9HDEventsOnlyDE
+https://url-conv.vercel.app/SkySport9HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="753606" tvg-name="Sky Sport Austria 5 FHD [During Games Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/hd/sky-sport-austria-5-hd-at.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport Austria 5 FHD [During Games Only] 🇩🇪
-https://url-conv.vercel.app/SkySportAustria5FHDDuringGamesOnlyDE
+https://url-conv.vercel.app/SkySportAustria5FHDDuringGamesOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="753607" tvg-name="Sky Sport Austria 6 FHD [During Games Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/hd/sky-sport-austria-6-hd-at.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport Austria 6 FHD [During Games Only] 🇩🇪
-https://url-conv.vercel.app/SkySportAustria6FHDDuringGamesOnlyDE
+https://url-conv.vercel.app/SkySportAustria6FHDDuringGamesOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="753608" tvg-name="Sky Sport Austria 7 FHD [During Games Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/hd/sky-sport-austria-7-hd-at.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport Austria 7 FHD [During Games Only] 🇩🇪
-https://url-conv.vercel.app/SkySportAustria7FHDDuringGamesOnlyDE
+https://url-conv.vercel.app/SkySportAustria7FHDDuringGamesOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="1320058" tvg-name="Sky Sport Austria 8 FHD [During Games Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/hd/sky-sport-austria-8-hd-at.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Sport Austria 8 FHD [During Games Only] 🇩🇪
-https://url-conv.vercel.app/SkySportAustria8FHDDuringGamesOnlyDE
+https://url-conv.vercel.app/SkySportAustria8FHDDuringGamesOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699771" tvg-name="Sky Bundesliga 2 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-2-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 2 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga2UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga2UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699770" tvg-name="Sky Bundesliga 2 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-2-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 2 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga2HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga2HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699769" tvg-name="Sky Bundesliga 3 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-3-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 3 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga3HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga3HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699768" tvg-name="Sky Bundesliga 3 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-3-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 3 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga3UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga3UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699767" tvg-name="Sky Bundesliga 4 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-4-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 4 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga4HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga4HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699766" tvg-name="Sky Bundesliga 4 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-4-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 4 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga4UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga4UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699765" tvg-name="Sky Bundesliga 5 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-5-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 5 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga5HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga5HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699764" tvg-name="Sky Bundesliga 5 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-5-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 5 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga5UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga5UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699761" tvg-name="Sky Bundesliga 7 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-7-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 7 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga7HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga7HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699760" tvg-name="Sky Bundesliga 7 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-7-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 7 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga7UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga7UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699759" tvg-name="Sky Bundesliga 8 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-8-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 8 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga8HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga8HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699758" tvg-name="Sky Bundesliga 8 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-8-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 8 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga8UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga8UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699757" tvg-name="Sky Bundesliga 9 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-9-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 9 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga9HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga9HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699756" tvg-name="Sky Bundesliga 9 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-9-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 9 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga9UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga9UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699755" tvg-name="Sky Bundesliga 10 HD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-10-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 10 HD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga10HDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga10HDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="699754" tvg-name="Sky Bundesliga 10 UHD [Events Only] 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sky-sport/hd/sky-sport-bundesliga-10-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",Sky Bundesliga 10 UHD [Events Only] 🇩🇪
-https://url-conv.vercel.app/SkyBundesliga10UHDEventsOnlyDE
+https://url-conv.vercel.app/SkyBundesliga10UHDEventsOnlyDE.m3u8
 
 #EXTINF:-1 tvg-id="714806" tvg-name="RTL+ Event 4 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/hd/rtl-plus-hd-de.png" group-title="Matchday PPV & Events-Only 🎟️",RTL+ Event 4 HD 🇩🇪
-https://url-conv.vercel.app/RTLPlusEvent4HDDE
+https://url-conv.vercel.app/RTLPlusEvent4HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714235" tvg-name="Telekom PPV 1 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 1 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV1HDDE
+https://url-conv.vercel.app/TelekomPPV1HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714234" tvg-name="Telekom PPV 2 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 2 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV2HDDE
+https://url-conv.vercel.app/TelekomPPV2HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714233" tvg-name="Telekom PPV 3 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 3 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV3HDDE
+https://url-conv.vercel.app/TelekomPPV3HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714232" tvg-name="Telekom PPV 4 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 4 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV4HDDE
+https://url-conv.vercel.app/TelekomPPV4HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714231" tvg-name="Telekom PPV 5 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 5 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV5HDDE
+https://url-conv.vercel.app/TelekomPPV5HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714230" tvg-name="Telekom PPV 6 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 6 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV6HDDE
+https://url-conv.vercel.app/TelekomPPV6HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714229" tvg-name="Telekom PPV 7 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 7 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV7HDDE
+https://url-conv.vercel.app/TelekomPPV7HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714228" tvg-name="Telekom PPV 8 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 8 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV8HDDE
+https://url-conv.vercel.app/TelekomPPV8HDDE.m3u8
 
 #EXTINF:-1 tvg-id="714227" tvg-name="Telekom PPV 9 HD 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/media/pay-per-view-1.png" group-title="Matchday PPV & Events-Only 🎟️",Telekom PPV 9 HD 🇩🇪
-https://url-conv.vercel.app/TelekomPPV9HDDE
+https://url-conv.vercel.app/TelekomPPV9HDDE.m3u8
 
 #EXTINF:-1 tvg-id="813082" tvg-name="Magenta Sport PPV 1 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-1-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 1 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV1DE
+https://url-conv.vercel.app/MagentaSportPPV1DE.m3u8
 
 #EXTINF:-1 tvg-id="813083" tvg-name="Magenta Sport PPV 2 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-2-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 2 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV2DE
+https://url-conv.vercel.app/MagentaSportPPV2DE.m3u8
 
 #EXTINF:-1 tvg-id="813084" tvg-name="Magenta Sport PPV 3 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-3-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 3 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV3DE
+https://url-conv.vercel.app/MagentaSportPPV3DE.m3u8
 
 #EXTINF:-1 tvg-id="813085" tvg-name="Magenta Sport PPV 4 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-4-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 4 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV4DE
+https://url-conv.vercel.app/MagentaSportPPV4DE.m3u8
 
 #EXTINF:-1 tvg-id="813104" tvg-name="Magenta Sport PPV 5 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-5-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 5 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV5DE
+https://url-conv.vercel.app/MagentaSportPPV5DE.m3u8
 
 #EXTINF:-1 tvg-id="813086" tvg-name="Magenta Sport PPV 6 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-6-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 6 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV6DE
+https://url-conv.vercel.app/MagentaSportPPV6DE.m3u8
 
 #EXTINF:-1 tvg-id="813087" tvg-name="Magenta Sport PPV 7 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-7-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 7 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV7DE
+https://url-conv.vercel.app/MagentaSportPPV7DE.m3u8
 
 #EXTINF:-1 tvg-id="813088" tvg-name="Magenta Sport PPV 8 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-8-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 8 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV8DE
+https://url-conv.vercel.app/MagentaSportPPV8DE.m3u8
 
 #EXTINF:-1 tvg-id="813089" tvg-name="Magenta Sport PPV 9 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-9-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 9 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV9DE
+https://url-conv.vercel.app/MagentaSportPPV9DE.m3u8
 
 #EXTINF:-1 tvg-id="813090" tvg-name="Magenta Sport PPV 10 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-10-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 10 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV10DE
+https://url-conv.vercel.app/MagentaSportPPV10DE.m3u8
 
 #EXTINF:-1 tvg-id="813091" tvg-name="Magenta Sport PPV 11 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-11-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 11 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV11DE
+https://url-conv.vercel.app/MagentaSportPPV11DE.m3u8
 
 #EXTINF:-1 tvg-id="813092" tvg-name="Magenta Sport PPV 12 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-12-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 12 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV12DE
+https://url-conv.vercel.app/MagentaSportPPV12DE.m3u8
 
 #EXTINF:-1 tvg-id="813093" tvg-name="Magenta Sport PPV 13 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-13-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 13 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV13DE
+https://url-conv.vercel.app/MagentaSportPPV13DE.m3u8
 
 #EXTINF:-1 tvg-id="813094" tvg-name="Magenta Sport PPV 14 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-14-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 14 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV14DE
+https://url-conv.vercel.app/MagentaSportPPV14DE.m3u8
 
 #EXTINF:-1 tvg-id="813095" tvg-name="Magenta Sport PPV 15 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-15-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 15 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV15DE
+https://url-conv.vercel.app/MagentaSportPPV15DE.m3u8
 
 #EXTINF:-1 tvg-id="813096" tvg-name="Magenta Sport PPV 16 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-16-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 16 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV16DE
+https://url-conv.vercel.app/MagentaSportPPV16DE.m3u8
 
 #EXTINF:-1 tvg-id="813097" tvg-name="Magenta Sport PPV 17 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-17-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 17 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV17DE
+https://url-conv.vercel.app/MagentaSportPPV17DE.m3u8
 
 #EXTINF:-1 tvg-id="813098" tvg-name="Magenta Sport PPV 18 🇩🇪" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/austria/magenta-sport-18-at.png" group-title="Matchday PPV & Events-Only 🎟️",Magenta Sport PPV 18 🇩🇪
-https://url-conv.vercel.app/MagentaSportPPV18DE
+https://url-conv.vercel.app/MagentaSportPPV18DE.m3u8
 
 #EXTINF:-1 tvg-id="577980" tvg-name="Chelsea TV UHD [Live On Matches] 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/chelsea-tv-uk.png" group-title="Matchday PPV & Events-Only 🎟️",Chelsea TV UHD [Live On Matches] 🇬🇧 [Alt]
-https://url-conv.vercel.app/ChelseaTVUHDLiveOnMatchesUKAlt
+https://url-conv.vercel.app/ChelseaTVUHDLiveOnMatchesUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="626876" tvg-name="TSN 1 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-1-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 1 HD 🇨🇦
-https://url-conv.vercel.app/TSN1HDCA
+https://url-conv.vercel.app/TSN1HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626875" tvg-name="TSN 2 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-2-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 2 HD 🇨🇦
-https://url-conv.vercel.app/TSN2HDCA
+https://url-conv.vercel.app/TSN2HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626874" tvg-name="TSN 3 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-3-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 3 HD 🇨🇦
-https://url-conv.vercel.app/TSN3HDCA
+https://url-conv.vercel.app/TSN3HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626873" tvg-name="TSN 4 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-4-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 4 HD 🇨🇦
-https://url-conv.vercel.app/TSN4HDCA
+https://url-conv.vercel.app/TSN4HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626872" tvg-name="TSN 5 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-5-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 5 HD 🇨🇦
-https://url-conv.vercel.app/TSN5HDCA
+https://url-conv.vercel.app/TSN5HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626828" tvg-name="VIP TSN 1 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-1-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",VIP TSN 1 HD 🇨🇦
-https://url-conv.vercel.app/VIPTSN1HDCA
+https://url-conv.vercel.app/VIPTSN1HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626827" tvg-name="VIP TSN 2 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-2-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",VIP TSN 2 HD 🇨🇦
-https://url-conv.vercel.app/VIPTSN2HDCA
+https://url-conv.vercel.app/VIPTSN2HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626826" tvg-name="VIP TSN 3 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-3-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",VIP TSN 3 HD 🇨🇦
-https://url-conv.vercel.app/VIPTSN3HDCA
+https://url-conv.vercel.app/VIPTSN3HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626825" tvg-name="VIP TSN 4 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-4-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",VIP TSN 4 HD 🇨🇦
-https://url-conv.vercel.app/VIPTSN4HDCA
+https://url-conv.vercel.app/VIPTSN4HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626824" tvg-name="VIP TSN 5 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-5-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",VIP TSN 5 HD 🇨🇦
-https://url-conv.vercel.app/VIPTSN5HDCA
+https://url-conv.vercel.app/VIPTSN5HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626823" tvg-name="BK- TSN 1 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-1-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",BK- TSN 1 HD 🇨🇦
-https://url-conv.vercel.app/BKTSN1HDCA
+https://url-conv.vercel.app/BKTSN1HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626822" tvg-name="BK- TSN 2 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-2-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",BK- TSN 2 HD 🇨🇦
-https://url-conv.vercel.app/BKTSN2HDCA
+https://url-conv.vercel.app/BKTSN2HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626821" tvg-name="BK- TSN 3 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-3-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",BK- TSN 3 HD 🇨🇦
-https://url-conv.vercel.app/BKTSN3HDCA
+https://url-conv.vercel.app/BKTSN3HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626820" tvg-name="BK- TSN 4 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-4-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",BK- TSN 4 HD 🇨🇦
-https://url-conv.vercel.app/BKTSN4HDCA
+https://url-conv.vercel.app/BKTSN4HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626819" tvg-name="BK- TSN 5 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-5-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",BK- TSN 5 HD 🇨🇦
-https://url-conv.vercel.app/BKTSN5HDCA
+https://url-conv.vercel.app/BKTSN5HDCA.m3u8
 
 #EXTINF:-1 tvg-id="708842" tvg-name="TSN 1 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-1-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 1 UHD 🇨🇦
-https://url-conv.vercel.app/TSN1UHDCA
+https://url-conv.vercel.app/TSN1UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="708841" tvg-name="TSN 2 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-2-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 2 UHD 🇨🇦
-https://url-conv.vercel.app/TSN2UHDCA
+https://url-conv.vercel.app/TSN2UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="708840" tvg-name="TSN 3 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-3-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 3 UHD 🇨🇦
-https://url-conv.vercel.app/TSN3UHDCA
+https://url-conv.vercel.app/TSN3UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="708839" tvg-name="TSN 4 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-4-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 4 UHD 🇨🇦
-https://url-conv.vercel.app/TSN4UHDCA
+https://url-conv.vercel.app/TSN4UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="708838" tvg-name="TSN 5 UHD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsn-5-hd-ca.png" group-title="TSN Multiverse (Canada) 🍁",TSN 5 UHD 🇨🇦
-https://url-conv.vercel.app/TSN5UHDCA
+https://url-conv.vercel.app/TSN5UHDCA.m3u8
 
 #EXTINF:-1 tvg-id="1091859" tvg-name="Fox Sports Deportes HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-deportes-us.png" group-title="Latin & US Sports 🌎",Fox Sports Deportes HD 🇲🇽
-https://url-conv.vercel.app/FoxSportsDeportesHDMX
+https://url-conv.vercel.app/FoxSportsDeportesHDMX.m3u8
 
 #EXTINF:-1 tvg-id="1091862" tvg-name="Fox Sports Deportes HD 🇲🇽 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-deportes-us.png" group-title="Latin & US Sports 🌎",Fox Sports Deportes HD 🇲🇽 [Alt]
-https://url-conv.vercel.app/FoxSportsDeportesHDMXAlt
+https://url-conv.vercel.app/FoxSportsDeportesHDMXAlt.m3u8
 
 #EXTINF:-1 tvg-id="1091875" tvg-name="ViX Deportes HD 🇲🇽" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/vix-lam.png" group-title="Latin & US Sports 🌎",ViX Deportes HD 🇲🇽
-https://url-conv.vercel.app/ViXDeportesHDMX
+https://url-conv.vercel.app/ViXDeportesHDMX.m3u8
 
 #EXTINF:-1 tvg-id="1091864" tvg-name="ITV Deportes FHD 🇲🇽" tvg-logo="" group-title="Latin & US Sports 🌎",ITV Deportes FHD 🇲🇽
-https://url-conv.vercel.app/ITVDeportesFHDMX
+https://url-conv.vercel.app/ITVDeportesFHDMX.m3u8
 
 #EXTINF:-1 tvg-id="1091865" tvg-name="TVC Deportes HD 🇲🇽" tvg-logo="" group-title="Latin & US Sports 🌎",TVC Deportes HD 🇲🇽
-https://url-conv.vercel.app/TVCDeportesHDMX
+https://url-conv.vercel.app/TVCDeportesHDMX.m3u8
 
 #EXTINF:-1 tvg-id="908658" tvg-name="Aakash Aath (Bangla)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aakash-aath-in.png" group-title="Bangla & Bengali TV 🇧🇩",Aakash Aath (Bangla)
-https://url-conv.vercel.app/AakashAathBangla
+https://url-conv.vercel.app/AakashAathBangla.m3u8
 
 #EXTINF:-1 tvg-id="908654" tvg-name="Colors Bangla FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Colors Bangla FHD
-https://url-conv.vercel.app/ColorsBanglaFHD
+https://url-conv.vercel.app/ColorsBanglaFHD.m3u8
 
 #EXTINF:-1 tvg-id="908674" tvg-name="Sony Aath" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-aath-in.png" group-title="Bangla & Bengali TV 🇧🇩",Sony Aath
-https://url-conv.vercel.app/SonyAath
+https://url-conv.vercel.app/SonyAath.m3u8
 
 #EXTINF:-1 tvg-id="908657" tvg-name="Star Jalsha+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-in.png" group-title="Bangla & Bengali TV 🇧🇩",Star Jalsha+
-https://url-conv.vercel.app/StarJalshaPlus
+https://url-conv.vercel.app/StarJalshaPlus.m3u8
 
 #EXTINF:-1 tvg-id="908682" tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Star Jalsha HD
-https://url-conv.vercel.app/StarJalshaHD
+https://url-conv.vercel.app/StarJalshaHD.m3u8
 
 #EXTINF:-1 tvg-id="908680" tvg-name="Zee Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee Bangla
-https://url-conv.vercel.app/ZeeBangla
+https://url-conv.vercel.app/ZeeBangla.m3u8
 
 #EXTINF:-1 tvg-id="908681" tvg-name="Zee Bangla HD (Back-Up)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee Bangla HD (Back-Up)
-https://url-conv.vercel.app/ZeeBanglaHDBackUp
+https://url-conv.vercel.app/ZeeBanglaHDBackUp.m3u8
 
 #EXTINF:-1 tvg-id="908656" tvg-name="Jalsha Movies FHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jalsha-movies-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Jalsha Movies FHD
-https://url-conv.vercel.app/JalshaMoviesFHD
+https://url-conv.vercel.app/JalshaMoviesFHD.m3u8
 
 #EXTINF:-1 tvg-id="908675" tvg-name="Star Jalsha Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jalsha-movies-in.png" group-title="Bangla & Bengali TV 🇧🇩",Star Jalsha Movies
-https://url-conv.vercel.app/StarJalshaMovies
+https://url-conv.vercel.app/StarJalshaMovies.m3u8
 
 #EXTINF:-1 tvg-id="908684" tvg-name="Discovery HD (Bangla)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Bangla & Bengali TV 🇧🇩",Discovery HD (Bangla)
-https://url-conv.vercel.app/DiscoveryHDBangla
+https://url-conv.vercel.app/DiscoveryHDBangla.m3u8
 
 #EXTINF:-1 tvg-id="767345" tvg-name="ATN Bangla 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",ATN Bangla 🇧🇩
-https://url-conv.vercel.app/ATNBanglaBD
+https://url-conv.vercel.app/ATNBanglaBD.m3u8
 
 #EXTINF:-1 tvg-id="1173096" tvg-name="Zee Bangla 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee Bangla 🇮🇳
-https://url-conv.vercel.app/ZeeBanglaIN
+https://url-conv.vercel.app/ZeeBanglaIN.m3u8
 
 #EXTINF:-1 tvg-id="281671" tvg-name="Zee Bangla UHD 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee Bangla UHD 🇮🇳
-https://url-conv.vercel.app/ZeeBanglaUHDIN
+https://url-conv.vercel.app/ZeeBanglaUHDIN.m3u8
 
 #EXTINF:-1 tvg-id="281673" tvg-name="Zee Bangla Cinema 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-cinema-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee Bangla Cinema 🇮🇳
-https://url-conv.vercel.app/ZeeBanglaCinemaIN
+https://url-conv.vercel.app/ZeeBanglaCinemaIN.m3u8
 
 #EXTINF:-1 tvg-id="281675" tvg-name="Star Jalsha UHD 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Star Jalsha UHD 🇮🇳
-https://url-conv.vercel.app/StarJalshaUHDIN
+https://url-conv.vercel.app/StarJalshaUHDIN.m3u8
 
 #EXTINF:-1 tvg-id="281676" tvg-name="Colors Bangla UHD 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Bangla & Bengali TV 🇧🇩",Colors Bangla UHD 🇮🇳
-https://url-conv.vercel.app/ColorsBanglaUHDIN
+https://url-conv.vercel.app/ColorsBanglaUHDIN.m3u8
 
 #EXTINF:-1 tvg-id="281677" tvg-name="Zee 24 Ghanta 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-24-ghanta-in.png" group-title="Bangla & Bengali TV 🇧🇩",Zee 24 Ghanta 🇮🇳
-https://url-conv.vercel.app/Zee24GhantaIN
+https://url-conv.vercel.app/Zee24GhantaIN.m3u8
 
 #EXTINF:-1 tvg-id="281678" tvg-name="Aakash Bangla 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aakash-aath-in.png" group-title="Bangla & Bengali TV 🇧🇩",Aakash Bangla 🇮🇳
-https://url-conv.vercel.app/AakashBanglaIN
+https://url-conv.vercel.app/AakashBanglaIN.m3u8
 
 #EXTINF:-1 tvg-id="729495" tvg-name="News24 FHD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",News24 FHD 🇧🇩
-https://url-conv.vercel.app/News24FHDBD
+https://url-conv.vercel.app/News24FHDBD.m3u8
 
 #EXTINF:-1 tvg-id="729493" tvg-name="Bangla ETV 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Bangla ETV 🇧🇩
-https://url-conv.vercel.app/BanglaETVBD
+https://url-conv.vercel.app/BanglaETVBD.m3u8
 
 #EXTINF:-1 tvg-id="729489" tvg-name="Discovery Bangla 🇧🇩" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Bangla & Bengali TV 🇧🇩",Discovery Bangla 🇧🇩
-https://url-conv.vercel.app/DiscoveryBanglaBD
+https://url-conv.vercel.app/DiscoveryBanglaBD.m3u8
 
 #EXTINF:-1 tvg-id="729488" tvg-name="Ekattor TV 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Ekattor TV 🇧🇩
-https://url-conv.vercel.app/EkattorTVBD
+https://url-conv.vercel.app/EkattorTVBD.m3u8
 
 #EXTINF:-1 tvg-id="729487" tvg-name="ETV Bangla 🇮🇳" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",ETV Bangla 🇮🇳
-https://url-conv.vercel.app/ETVBanglaIN
+https://url-conv.vercel.app/ETVBanglaIN.m3u8
 
 #EXTINF:-1 tvg-id="281679" tvg-name="ABP Ananda 🇮🇳" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-ananda-in.png" group-title="Bangla & Bengali TV 🇧🇩",ABP Ananda 🇮🇳
-https://url-conv.vercel.app/ABPAnandaIN
+https://url-conv.vercel.app/ABPAnandaIN.m3u8
 
 #EXTINF:-1 tvg-id="693553" tvg-name="Peace TV Bangla 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Peace TV Bangla 🇧🇩
-https://url-conv.vercel.app/PeaceTVBanglaBD
+https://url-conv.vercel.app/PeaceTVBanglaBD.m3u8
 
 #EXTINF:-1 tvg-id="281680" tvg-name="DD Bangla 🇮🇳" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",DD Bangla 🇮🇳
-https://url-conv.vercel.app/DDBanglaIN
+https://url-conv.vercel.app/DDBanglaIN.m3u8
 
 #EXTINF:-1 tvg-id="281682" tvg-name="Sangeet Bangla 🇮🇳" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Sangeet Bangla 🇮🇳
-https://url-conv.vercel.app/SangeetBanglaIN
+https://url-conv.vercel.app/SangeetBanglaIN.m3u8
 
 #EXTINF:-1 tvg-id="281683" tvg-name="National Geographic Bengali UHD 🇧🇩" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Bangla & Bengali TV 🇧🇩",National Geographic Bengali UHD 🇧🇩
-https://url-conv.vercel.app/NationalGeographicBengaliUHDBD
+https://url-conv.vercel.app/NationalGeographicBengaliUHDBD.m3u8
 
 #EXTINF:-1 tvg-id="839383" tvg-name="Ananda TV 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Ananda TV 🇧🇩
-https://url-conv.vercel.app/AnandaTVBD
+https://url-conv.vercel.app/AnandaTVBD.m3u8
 
 #EXTINF:-1 tvg-id="839368" tvg-name="ATN Bangla 🇧🇩 [Alt]" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",ATN Bangla 🇧🇩 [Alt]
-https://url-conv.vercel.app/ATNBanglaBDAlt
+https://url-conv.vercel.app/ATNBanglaBDAlt.m3u8
 
 #EXTINF:-1 tvg-id="839370" tvg-name="Boishakhi TV HD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Boishakhi TV HD 🇧🇩
-https://url-conv.vercel.app/BoishakhiTVHDBD
+https://url-conv.vercel.app/BoishakhiTVHDBD.m3u8
 
 #EXTINF:-1 tvg-id="839369" tvg-name="BTV HD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",BTV HD 🇧🇩
-https://url-conv.vercel.app/BTVHDBD
+https://url-conv.vercel.app/BTVHDBD.m3u8
 
 #EXTINF:-1 tvg-id="1153984" tvg-name="Channel S HD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Channel S HD 🇧🇩
-https://url-conv.vercel.app/ChannelSHDBD
+https://url-conv.vercel.app/ChannelSHDBD.m3u8
 
 #EXTINF:-1 tvg-id="839374" tvg-name="Channel 24 HD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Channel 24 HD 🇧🇩
-https://url-conv.vercel.app/Channel24HDBD
+https://url-conv.vercel.app/Channel24HDBD.m3u8
 
 #EXTINF:-1 tvg-id="839380" tvg-name="Ekattor TV HD 🇧🇩" tvg-logo="" group-title="Bangla & Bengali TV 🇧🇩",Ekattor TV HD 🇧🇩
-https://url-conv.vercel.app/EkattorTVHDBD
+https://url-conv.vercel.app/EkattorTVHDBD.m3u8
 
 #EXTINF:-1 tvg-id="735398" tvg-name="Zee TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tv-hd-in.png" group-title="Indian Entertainment 🇮🇳",Zee TV HD
-https://url-conv.vercel.app/ZeeTVHD
+https://url-conv.vercel.app/ZeeTVHD.m3u8
 
 #EXTINF:-1 tvg-id="671571" tvg-name="Star Plus HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" group-title="Indian Entertainment 🇮🇳",Star Plus HD
-https://url-conv.vercel.app/StarPlusHD
+https://url-conv.vercel.app/StarPlusHD.m3u8
 
 #EXTINF:-1 tvg-id="943925" tvg-name="Star Utsav HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-in.png" group-title="Indian Entertainment 🇮🇳",Star Utsav HD
-https://url-conv.vercel.app/StarUtsavHD
+https://url-conv.vercel.app/StarUtsavHD.m3u8
 
 #EXTINF:-1 tvg-id="943926" tvg-name="Sony Entertainment Television HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Entertainment Television HD
-https://url-conv.vercel.app/SonyEntertainmentTelevisionHD
+https://url-conv.vercel.app/SonyEntertainmentTelevisionHD.m3u8
 
 #EXTINF:-1 tvg-id="944604" tvg-name="Sony SAB HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony SAB HD
-https://url-conv.vercel.app/SonySABHD
+https://url-conv.vercel.app/SonySABHD.m3u8
 
 #EXTINF:-1 tvg-id="373069" tvg-name="Sony Pal HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pal-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Pal HD
-https://url-conv.vercel.app/SonyPalHD
+https://url-conv.vercel.app/SonyPalHD.m3u8
 
 #EXTINF:-1 tvg-id="944612" tvg-name="Colors HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Indian Entertainment 🇮🇳",Colors HD
-https://url-conv.vercel.app/ColorsHD
+https://url-conv.vercel.app/ColorsHD.m3u8
 
 #EXTINF:-1 tvg-id="944622" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" group-title="Indian Entertainment 🇮🇳",&TV HD
-https://url-conv.vercel.app/AndTVHD
+https://url-conv.vercel.app/AndTVHD.m3u8
 
 #EXTINF:-1 tvg-id="737322" tvg-name="Star Utsav Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-movies-in.png" group-title="Indian Entertainment 🇮🇳",Star Utsav Movies HD
-https://url-conv.vercel.app/StarUtsavMoviesHD
+https://url-conv.vercel.app/StarUtsavMoviesHD.m3u8
 
 #EXTINF:-1 tvg-id="281277" tvg-name="Zee TV UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tv-hd-in.png" group-title="Indian Entertainment 🇮🇳",Zee TV UHD
-https://url-conv.vercel.app/ZeeTVUHD
+https://url-conv.vercel.app/ZeeTVUHD.m3u8
 
 #EXTINF:-1 tvg-id="1179866" tvg-name="Zee TV USA HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tv-hd-in.png" group-title="Indian Entertainment 🇮🇳",Zee TV USA HD
-https://url-conv.vercel.app/ZeeTVUSAHD
+https://url-conv.vercel.app/ZeeTVUSAHD.m3u8
 
 #EXTINF:-1 tvg-id="281280" tvg-name="Colors UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Indian Entertainment 🇮🇳",Colors UHD
-https://url-conv.vercel.app/ColorsUHD
+https://url-conv.vercel.app/ColorsUHD.m3u8
 
 #EXTINF:-1 tvg-id="281283" tvg-name="Star Plus UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" group-title="Indian Entertainment 🇮🇳",Star Plus UHD
-https://url-conv.vercel.app/StarPlusUHD
+https://url-conv.vercel.app/StarPlusUHD.m3u8
 
 #EXTINF:-1 tvg-id="281285" tvg-name="Star Utsav" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-in.png" group-title="Indian Entertainment 🇮🇳",Star Utsav
-https://url-conv.vercel.app/StarUtsav
+https://url-conv.vercel.app/StarUtsav.m3u8
 
 #EXTINF:-1 tvg-id="281286" tvg-name="Star Utsav Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-movies-in.png" group-title="Indian Entertainment 🇮🇳",Star Utsav Movies
-https://url-conv.vercel.app/StarUtsavMovies
+https://url-conv.vercel.app/StarUtsavMovies.m3u8
 
 #EXTINF:-1 tvg-id="281287" tvg-name="Sony Entertainment Television UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Entertainment Television UHD
-https://url-conv.vercel.app/SonyEntertainmentTelevisionUHD
+https://url-conv.vercel.app/SonyEntertainmentTelevisionUHD.m3u8
 
 #EXTINF:-1 tvg-id="281288" tvg-name="Sony Entertainment Television UHD (Back-Up)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Entertainment Television UHD (Back-Up)
-https://url-conv.vercel.app/SonyEntertainmentTelevisionUHDBackUp
+https://url-conv.vercel.app/SonyEntertainmentTelevisionUHDBackUp.m3u8
 
 #EXTINF:-1 tvg-id="281289" tvg-name="Sony Entertainment Television USA UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-entertainment-television-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Entertainment Television USA UHD
-https://url-conv.vercel.app/SonyEntertainmentTelevisionUSAUHD
+https://url-conv.vercel.app/SonyEntertainmentTelevisionUSAUHD.m3u8
 
 #EXTINF:-1 tvg-id="281293" tvg-name="Sony SAB UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony SAB UHD
-https://url-conv.vercel.app/SonySABUHD
+https://url-conv.vercel.app/SonySABUHD.m3u8
 
 #EXTINF:-1 tvg-id="281294" tvg-name="Sony SAB UHD (Back-Up)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sab-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony SAB UHD (Back-Up)
-https://url-conv.vercel.app/SonySABUHDBackUp
+https://url-conv.vercel.app/SonySABUHDBackUp.m3u8
 
 #EXTINF:-1 tvg-id="281299" tvg-name="Sony Pal" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pal-hd-in.png" group-title="Indian Entertainment 🇮🇳",Sony Pal
-https://url-conv.vercel.app/SonyPal
+https://url-conv.vercel.app/SonyPal.m3u8
 
 #EXTINF:-1 tvg-id="281313" tvg-name="&TV UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" group-title="Indian Entertainment 🇮🇳",&TV UHD
-https://url-conv.vercel.app/AndTVUHD
+https://url-conv.vercel.app/AndTVUHD.m3u8
 
 #EXTINF:-1 tvg-id="281330" tvg-name="Discovery Jeet UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Indian Entertainment 🇮🇳",Discovery Jeet UHD
-https://url-conv.vercel.app/DiscoveryJeetUHD
+https://url-conv.vercel.app/DiscoveryJeetUHD.m3u8
 
 #EXTINF:-1 tvg-id="844264" tvg-name="UTV HD" tvg-logo="" group-title="Indian Entertainment 🇮🇳",UTV HD
-https://url-conv.vercel.app/UTVHD
+https://url-conv.vercel.app/UTVHD.m3u8
 
 #EXTINF:-1 tvg-id="281342" tvg-name="UTV UHD" tvg-logo="" group-title="Indian Entertainment 🇮🇳",UTV UHD
-https://url-conv.vercel.app/UTVUHD
+https://url-conv.vercel.app/UTVUHD.m3u8
 
 #EXTINF:-1 tvg-id="735399" tvg-name="Zee Cinema HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cinema-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Zee Cinema HD
-https://url-conv.vercel.app/ZeeCinemaHD
+https://url-conv.vercel.app/ZeeCinemaHD.m3u8
 
 #EXTINF:-1 tvg-id="735400" tvg-name="Zee Action HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-action-in.png" group-title="Bollywood & Indian Movies 🎞️",Zee Action HD
-https://url-conv.vercel.app/ZeeActionHD
+https://url-conv.vercel.app/ZeeActionHD.m3u8
 
 #EXTINF:-1 tvg-id="735401" tvg-name="Zee Classic HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-classic-in.png" group-title="Bollywood & Indian Movies 🎞️",Zee Classic HD
-https://url-conv.vercel.app/ZeeClassicHD
+https://url-conv.vercel.app/ZeeClassicHD.m3u8
 
 #EXTINF:-1 tvg-id="737323" tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Star Gold HD
-https://url-conv.vercel.app/StarGoldHD
+https://url-conv.vercel.app/StarGoldHD.m3u8
 
 #EXTINF:-1 tvg-id="737325" tvg-name="Star Gold Select HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-select-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Star Gold Select HD
-https://url-conv.vercel.app/StarGoldSelectHD
+https://url-conv.vercel.app/StarGoldSelectHD.m3u8
 
 #EXTINF:-1 tvg-id="373074" tvg-name="Sony Max HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Max HD
-https://url-conv.vercel.app/SonyMaxHD
+https://url-conv.vercel.app/SonyMaxHD.m3u8
 
 #EXTINF:-1 tvg-id="373073" tvg-name="Sony Max 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-2-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Max 2 HD
-https://url-conv.vercel.app/SonyMax2HD
+https://url-conv.vercel.app/SonyMax2HD.m3u8
 
 #EXTINF:-1 tvg-id="944607" tvg-name="Sony Wah HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-wah-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Wah HD
-https://url-conv.vercel.app/SonyWahHD
+https://url-conv.vercel.app/SonyWahHD.m3u8
 
 #EXTINF:-1 tvg-id="944610" tvg-name="B4U Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-movies-in.png" group-title="Bollywood & Indian Movies 🎞️",B4U Movies HD
-https://url-conv.vercel.app/B4UMoviesHD
+https://url-conv.vercel.app/B4UMoviesHD.m3u8
 
 #EXTINF:-1 tvg-id="944627" tvg-name="Colors Cineplex HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Colors Cineplex HD
-https://url-conv.vercel.app/ColorsCineplexHD
+https://url-conv.vercel.app/ColorsCineplexHD.m3u8
 
 #EXTINF:-1 tvg-id="944620" tvg-name="&pictures HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",&pictures HD
-https://url-conv.vercel.app/AndPicturesHD
+https://url-conv.vercel.app/AndPicturesHD.m3u8
 
 #EXTINF:-1 tvg-id="373034" tvg-name="Enterr10 Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/enterr10-movies-in.png" group-title="Bollywood & Indian Movies 🎞️",Enterr10 Movies
-https://url-conv.vercel.app/Enterr10Movies
+https://url-conv.vercel.app/Enterr10Movies.m3u8
 
 #EXTINF:-1 tvg-id="373023" tvg-name="Miniplex HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/movies/movies1.png" group-title="Bollywood & Indian Movies 🎞️",Miniplex HD
-https://url-conv.vercel.app/MiniplexHD
+https://url-conv.vercel.app/MiniplexHD.m3u8
 
 #EXTINF:-1 tvg-id="373022" tvg-name="Movies Active" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/movies/cinema1.png" group-title="Bollywood & Indian Movies 🎞️",Movies Active
-https://url-conv.vercel.app/MoviesActive
+https://url-conv.vercel.app/MoviesActive.m3u8
 
 #EXTINF:-1 tvg-id="281278" tvg-name="Zee Cinema UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cinema-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Zee Cinema UHD
-https://url-conv.vercel.app/ZeeCinemaUHD
+https://url-conv.vercel.app/ZeeCinemaUHD.m3u8
 
 #EXTINF:-1 tvg-id="281281" tvg-name="Star Gold UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Star Gold UHD
-https://url-conv.vercel.app/StarGoldUHD
+https://url-conv.vercel.app/StarGoldUHD.m3u8
 
 #EXTINF:-1 tvg-id="844263" tvg-name="Star Gold Select HD [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-select-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Star Gold Select HD [Alt]
-https://url-conv.vercel.app/StarGoldSelectHDAlt
+https://url-conv.vercel.app/StarGoldSelectHDAlt.m3u8
 
 #EXTINF:-1 tvg-id="281282" tvg-name="Star Gold Select UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-select-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Star Gold Select UHD
-https://url-conv.vercel.app/StarGoldSelectUHD
+https://url-conv.vercel.app/StarGoldSelectUHD.m3u8
 
 #EXTINF:-1 tvg-id="281290" tvg-name="Sony Max UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Max UHD
-https://url-conv.vercel.app/SonyMaxUHD
+https://url-conv.vercel.app/SonyMaxUHD.m3u8
 
 #EXTINF:-1 tvg-id="281291" tvg-name="Sony Max UHD (Back-Up)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Max UHD (Back-Up)
-https://url-conv.vercel.app/SonyMaxUHDBackUp
+https://url-conv.vercel.app/SonyMaxUHDBackUp.m3u8
 
 #EXTINF:-1 tvg-id="281292" tvg-name="Sony Max 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-2-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Max 2
-https://url-conv.vercel.app/SonyMax2
+https://url-conv.vercel.app/SonyMax2.m3u8
 
 #EXTINF:-1 tvg-id="281295" tvg-name="&xplorHD UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",&xplorHD UHD
-https://url-conv.vercel.app/AndXplorHDUHD
+https://url-conv.vercel.app/AndXplorHDUHD.m3u8
 
 #EXTINF:-1 tvg-id="281297" tvg-name="Zee Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-action-in.png" group-title="Bollywood & Indian Movies 🎞️",Zee Action
-https://url-conv.vercel.app/ZeeAction
+https://url-conv.vercel.app/ZeeAction.m3u8
 
 #EXTINF:-1 tvg-id="281300" tvg-name="Sony Wah" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-wah-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Sony Wah
-https://url-conv.vercel.app/SonyWah
+https://url-conv.vercel.app/SonyWah.m3u8
 
 #EXTINF:-1 tvg-id="281302" tvg-name="B4U Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-movies-in.png" group-title="Bollywood & Indian Movies 🎞️",B4U Movies
-https://url-conv.vercel.app/B4UMovies
+https://url-conv.vercel.app/B4UMovies.m3u8
 
 #EXTINF:-1 tvg-id="281318" tvg-name="Colors Cineplex UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" group-title="Bollywood & Indian Movies 🎞️",Colors Cineplex UHD
-https://url-conv.vercel.app/ColorsCineplexUHD
+https://url-conv.vercel.app/ColorsCineplexUHD.m3u8
 
 #EXTINF:-1 tvg-id="281341" tvg-name="UTV Action" tvg-logo="" group-title="Bollywood & Indian Movies 🎞️",UTV Action
-https://url-conv.vercel.app/UTVAction
+https://url-conv.vercel.app/UTVAction.m3u8
 
 #EXTINF:-1 tvg-id="281343" tvg-name="UTV Movies" tvg-logo="" group-title="Bollywood & Indian Movies 🎞️",UTV Movies
-https://url-conv.vercel.app/UTVMovies
+https://url-conv.vercel.app/UTVMovies.m3u8
 
 #EXTINF:-1 tvg-id="373343" tvg-name="And Flix HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-flix-hd-in.png" group-title="Hollywood & English Cinema 🎬",And Flix HD (English)
-https://url-conv.vercel.app/AndFlixHDEnglish
+https://url-conv.vercel.app/AndFlixHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373330" tvg-name="MN+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mn-plus-hd-in.png" group-title="Hollywood & English Cinema 🎬",MN+ HD
-https://url-conv.vercel.app/MNPlusHD
+https://url-conv.vercel.app/MNPlusHD.m3u8
 
 #EXTINF:-1 tvg-id="373329" tvg-name="MNX HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mnx-hd-in.png" group-title="Hollywood & English Cinema 🎬",MNX HD (English)
-https://url-conv.vercel.app/MNXHDEnglish
+https://url-conv.vercel.app/MNXHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373328" tvg-name="Movies Now HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/movies-now-hd-in.png" group-title="Hollywood & English Cinema 🎬",Movies Now HD
-https://url-conv.vercel.app/MoviesNowHD
+https://url-conv.vercel.app/MoviesNowHD.m3u8
 
 #EXTINF:-1 tvg-id="373320" tvg-name="Star Movies Select HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-select-hd-in.png" group-title="Hollywood & English Cinema 🎬",Star Movies Select HD
-https://url-conv.vercel.app/StarMoviesSelectHD
+https://url-conv.vercel.app/StarMoviesSelectHD.m3u8
 
 #EXTINF:-1 tvg-id="373304" tvg-name="Star Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-hd-in.png" group-title="Hollywood & English Cinema 🎬",Star Movies HD
-https://url-conv.vercel.app/StarMoviesHD
+https://url-conv.vercel.app/StarMoviesHD.m3u8
 
 #EXTINF:-1 tvg-id="943971" tvg-name="Sony Pix HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pix-hd-in.png" group-title="Hollywood & English Cinema 🎬",Sony Pix HD
-https://url-conv.vercel.app/SonyPixHD
+https://url-conv.vercel.app/SonyPixHD.m3u8
 
 #EXTINF:-1 tvg-id="372989" tvg-name="And Flix HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-flix-hd-in.png" group-title="Hollywood & English Cinema 🎬",And Flix HD (Hindi)
-https://url-conv.vercel.app/AndFlixHDHindi
+https://url-conv.vercel.app/AndFlixHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="372982" tvg-name="MNX HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mnx-hd-in.png" group-title="Hollywood & English Cinema 🎬",MNX HD (Hindi)
-https://url-conv.vercel.app/MNXHDHindi
+https://url-conv.vercel.app/MNXHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="577900" tvg-name="Paramount Network UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/paramount-network-hd-uk.png" group-title="Hollywood & English Cinema 🎬",Paramount Network UHD 🇬🇧
-https://url-conv.vercel.app/ParamountNetworkUHDUK
+https://url-conv.vercel.app/ParamountNetworkUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="626933" tvg-name="HBO 1 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/hbo-1-ca.png" group-title="Hollywood & English Cinema 🎬",HBO 1 HD 🇨🇦
-https://url-conv.vercel.app/HBO1HDCA
+https://url-conv.vercel.app/HBO1HDCA.m3u8
 
 #EXTINF:-1 tvg-id="626932" tvg-name="HBO 2 HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/hbo-2-ca.png" group-title="Hollywood & English Cinema 🎬",HBO 2 HD 🇨🇦
-https://url-conv.vercel.app/HBO2HDCA
+https://url-conv.vercel.app/HBO2HDCA.m3u8
 
 #EXTINF:-1 tvg-id="281296" tvg-name="Sony Pix UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-pix-hd-in.png" group-title="Hollywood & English Cinema 🎬",Sony Pix UHD
-https://url-conv.vercel.app/SonyPixUHD
+https://url-conv.vercel.app/SonyPixUHD.m3u8
 
 #EXTINF:-1 tvg-id="281311" tvg-name="&flix UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-flix-hd-in.png" group-title="Hollywood & English Cinema 🎬",&flix UHD
-https://url-conv.vercel.app/AndFlixUHD
+https://url-conv.vercel.app/AndFlixUHD.m3u8
 
 #EXTINF:-1 tvg-id="281387" tvg-name="MN+ UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mn-plus-hd-in.png" group-title="Hollywood & English Cinema 🎬",MN+ UHD
-https://url-conv.vercel.app/MNPlusUHD
+https://url-conv.vercel.app/MNPlusUHD.m3u8
 
 #EXTINF:-1 tvg-id="281388" tvg-name="MNX UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mnx-hd-in.png" group-title="Hollywood & English Cinema 🎬",MNX UHD
-https://url-conv.vercel.app/MNXUHD
+https://url-conv.vercel.app/MNXUHD.m3u8
 
 #EXTINF:-1 tvg-id="281643" tvg-name="Star Movies UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-hd-in.png" group-title="Hollywood & English Cinema 🎬",Star Movies UHD (English)
-https://url-conv.vercel.app/StarMoviesUHDEnglish
+https://url-conv.vercel.app/StarMoviesUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281644" tvg-name="Star Movies Select UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-movies-select-hd-in.png" group-title="Hollywood & English Cinema 🎬",Star Movies Select UHD (English)
-https://url-conv.vercel.app/StarMoviesSelectUHDEnglish
+https://url-conv.vercel.app/StarMoviesSelectUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281647" tvg-name="Tata Play World Cinema UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/tata-sky-hollywood-local-in.png" group-title="Hollywood & English Cinema 🎬",Tata Play World Cinema UHD
-https://url-conv.vercel.app/TataPlayWorldCinemaUHD
+https://url-conv.vercel.app/TataPlayWorldCinemaUHD.m3u8
 
 #EXTINF:-1 tvg-id="577900" tvg-name="Paramount Network UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/paramount-network-hd-uk.png" group-title="Hollywood & English Cinema 🎬",Paramount Network UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/ParamountNetworkUHDUKAlt
+https://url-conv.vercel.app/ParamountNetworkUHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="373338" tvg-name="Colors Infinity HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-infinity-hd-in.png" group-title="English Entertainment & Sci-Fi 🎭",Colors Infinity HD
-https://url-conv.vercel.app/ColorsInfinityHD
+https://url-conv.vercel.app/ColorsInfinityHD.m3u8
 
 #EXTINF:-1 tvg-id="373337" tvg-name="Comedy Central HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/comedy-central-hd-us.png" group-title="English Entertainment & Sci-Fi 🎭",Comedy Central HD
-https://url-conv.vercel.app/ComedyCentralHD
+https://url-conv.vercel.app/ComedyCentralHD.m3u8
 
 #EXTINF:-1 tvg-id="373312" tvg-name="Zee Cafe HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cafe-hd-in.png" group-title="English Entertainment & Sci-Fi 🎭",Zee Cafe HD
-https://url-conv.vercel.app/ZeeCafeHD
+https://url-conv.vercel.app/ZeeCafeHD.m3u8
 
 #EXTINF:-1 tvg-id="577898" tvg-name="Syfy FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/syfy-hd-uk.png" group-title="English Entertainment & Sci-Fi 🎭",Syfy FHD 🇬🇧
-https://url-conv.vercel.app/SyfyFHDUK
+https://url-conv.vercel.app/SyfyFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577892" tvg-name="U&W UHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/u-and-w-hd-uk.png" group-title="English Entertainment & Sci-Fi 🎭",U&W UHD 🇬🇧
-https://url-conv.vercel.app/UAndWUHDUK
+https://url-conv.vercel.app/UAndWUHDUK.m3u8
 
 #EXTINF:-1 tvg-id="626898" tvg-name="CTV Sci-Fi Channel HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-sci-fi-channel-ca.png" group-title="English Entertainment & Sci-Fi 🎭",CTV Sci-Fi Channel HD 🇨🇦
-https://url-conv.vercel.app/CTVSciFiChannelHDCA
+https://url-conv.vercel.app/CTVSciFiChannelHDCA.m3u8
 
 #EXTINF:-1 tvg-id="281650" tvg-name="Colors Infinity UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-infinity-hd-in.png" group-title="English Entertainment & Sci-Fi 🎭",Colors Infinity UHD
-https://url-conv.vercel.app/ColorsInfinityUHD
+https://url-conv.vercel.app/ColorsInfinityUHD.m3u8
 
 #EXTINF:-1 tvg-id="281656" tvg-name="CNN International" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cnn-news-18-in.png" group-title="English Entertainment & Sci-Fi 🎭",CNN International
-https://url-conv.vercel.app/CNNInternational
+https://url-conv.vercel.app/CNNInternational.m3u8
 
 #EXTINF:-1 tvg-id="281669" tvg-name="Zee Cafe UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-cafe-hd-in.png" group-title="English Entertainment & Sci-Fi 🎭",Zee Cafe UHD
-https://url-conv.vercel.app/ZeeCafeUHD
+https://url-conv.vercel.app/ZeeCafeUHD.m3u8
 
 #EXTINF:-1 tvg-id="577898" tvg-name="Syfy FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/syfy-hd-uk.png" group-title="English Entertainment & Sci-Fi 🎭",Syfy FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SyfyFHDUKAlt
+https://url-conv.vercel.app/SyfyFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577892" tvg-name="U&W UHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/u-and-w-hd-uk.png" group-title="English Entertainment & Sci-Fi 🎭",U&W UHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/UAndWUHDUKAlt
+https://url-conv.vercel.app/UAndWUHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="373314" tvg-name="VH1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/vh1-us.png" group-title="Desi Music & MTV Beats 🎵",VH1 HD
-https://url-conv.vercel.app/VH1HD
+https://url-conv.vercel.app/VH1HD.m3u8
 
 #EXTINF:-1 tvg-id="373064" tvg-name="9X Jalwa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jalwa-in.png" group-title="Desi Music & MTV Beats 🎵",9X Jalwa
-https://url-conv.vercel.app/9XJalwa
+https://url-conv.vercel.app/9XJalwa.m3u8
 
 #EXTINF:-1 tvg-id="373019" tvg-name="Music India" tvg-logo="" group-title="Desi Music & MTV Beats 🎵",Music India
-https://url-conv.vercel.app/MusicIndia
+https://url-conv.vercel.app/MusicIndia.m3u8
 
 #EXTINF:-1 tvg-id="372970" tvg-name="B4U Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-music-in.png" group-title="Desi Music & MTV Beats 🎵",B4U Music
-https://url-conv.vercel.app/B4UMusic
+https://url-conv.vercel.app/B4UMusic.m3u8
 
 #EXTINF:-1 tvg-id="372933" tvg-name="9XM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9xm-in.png" group-title="Desi Music & MTV Beats 🎵",9XM
-https://url-conv.vercel.app/9XM
+https://url-conv.vercel.app/9XM.m3u8
 
 #EXTINF:-1 tvg-id="1433162" tvg-name="MTV+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-hd-plus-in.png" group-title="Desi Music & MTV Beats 🎵",MTV+ HD
-https://url-conv.vercel.app/MTVPlusHD
+https://url-conv.vercel.app/MTVPlusHD.m3u8
 
 #EXTINF:-1 tvg-id="1433242" tvg-name="MTV+ HD [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-hd-plus-in.png" group-title="Desi Music & MTV Beats 🎵",MTV+ HD [Alt]
-https://url-conv.vercel.app/MTVPlusHDAlt
+https://url-conv.vercel.app/MTVPlusHDAlt.m3u8
 
 #EXTINF:-1 tvg-id="281303" tvg-name="B4U Music [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/b4u-music-in.png" group-title="Desi Music & MTV Beats 🎵",B4U Music [Alt]
-https://url-conv.vercel.app/B4UMusicAlt
+https://url-conv.vercel.app/B4UMusicAlt.m3u8
 
 #EXTINF:-1 tvg-id="281304" tvg-name="9X Jalwa [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jalwa-in.png" group-title="Desi Music & MTV Beats 🎵",9X Jalwa [Alt]
-https://url-conv.vercel.app/9XJalwaAlt
+https://url-conv.vercel.app/9XJalwaAlt.m3u8
 
 #EXTINF:-1 tvg-id="281344" tvg-name="9X Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9xm-in.png" group-title="Desi Music & MTV Beats 🎵",9X Music
-https://url-conv.vercel.app/9XMusic
+https://url-conv.vercel.app/9XMusic.m3u8
 
 #EXTINF:-1 tvg-id="281345" tvg-name="9X Tashan" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-tashan-in.png" group-title="Desi Music & MTV Beats 🎵",9X Tashan
-https://url-conv.vercel.app/9XTashan
+https://url-conv.vercel.app/9XTashan.m3u8
 
 #EXTINF:-1 tvg-id="281392" tvg-name="MTunes+" tvg-logo="" group-title="Desi Music & MTV Beats 🎵",MTunes+
-https://url-conv.vercel.app/MTunesPlus
+https://url-conv.vercel.app/MTunesPlus.m3u8
 
 #EXTINF:-1 tvg-id="281396" tvg-name="Music India [Alt]" tvg-logo="" group-title="Desi Music & MTV Beats 🎵",Music India [Alt]
-https://url-conv.vercel.app/MusicIndiaAlt
+https://url-conv.vercel.app/MusicIndiaAlt.m3u8
 
 #EXTINF:-1 tvg-id="841998" tvg-name="9X Jalwa [Alt 2]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jalwa-in.png" group-title="Desi Music & MTV Beats 🎵",9X Jalwa [Alt 2]
-https://url-conv.vercel.app/9XJalwaAlt2
+https://url-conv.vercel.app/9XJalwaAlt2.m3u8
 
 #EXTINF:-1 tvg-id="844258" tvg-name="MTV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-in.png" group-title="Desi Music & MTV Beats 🎵",MTV HD
-https://url-conv.vercel.app/MTVHD
+https://url-conv.vercel.app/MTVHD.m3u8
 
 #EXTINF:-1 tvg-id="281394" tvg-name="MTV+ UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-hd-plus-in.png" group-title="Desi Music & MTV Beats 🎵",MTV+ UHD
-https://url-conv.vercel.app/MTVPlusUHD
+https://url-conv.vercel.app/MTVPlusUHD.m3u8
 
 #EXTINF:-1 tvg-id="373331" tvg-name="History TV 18 HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Science & History ⏳",History TV 18 HD (English)
-https://url-conv.vercel.app/HistoryTV18HDEnglish
+https://url-conv.vercel.app/HistoryTV18HDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373326" tvg-name="Discovery World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png" group-title="Science & History ⏳",Discovery World HD
-https://url-conv.vercel.app/DiscoveryWorldHD
+https://url-conv.vercel.app/DiscoveryWorldHD.m3u8
 
 #EXTINF:-1 tvg-id="373324" tvg-name="National Geographic HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic HD (English)
-https://url-conv.vercel.app/NationalGeographicHDEnglish
+https://url-conv.vercel.app/NationalGeographicHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373323" tvg-name="Nat Geo English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",Nat Geo English HD
-https://url-conv.vercel.app/NatGeoEnglishHD
+https://url-conv.vercel.app/NatGeoEnglishHD.m3u8
 
 #EXTINF:-1 tvg-id="373321" tvg-name="Sony BBC Earth English HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Science & History ⏳",Sony BBC Earth English HD
-https://url-conv.vercel.app/SonyBBCEarthEnglishHD
+https://url-conv.vercel.app/SonyBBCEarthEnglishHD.m3u8
 
 #EXTINF:-1 tvg-id="373311" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-science-us.png" group-title="Science & History ⏳",Discovery Science
-https://url-conv.vercel.app/DiscoveryScience
+https://url-conv.vercel.app/DiscoveryScience.m3u8
 
 #EXTINF:-1 tvg-id="373071" tvg-name="Sony BBC Earth HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Science & History ⏳",Sony BBC Earth HD (Hindi)
-https://url-conv.vercel.app/SonyBBCEarthHDHindi
+https://url-conv.vercel.app/SonyBBCEarthHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="373031" tvg-name="History TV 18 HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Science & History ⏳",History TV 18 HD (Hindi)
-https://url-conv.vercel.app/HistoryTV18HDHindi
+https://url-conv.vercel.app/HistoryTV18HDHindi.m3u8
 
 #EXTINF:-1 tvg-id="373017" tvg-name="National Geographic HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic HD (Hindi)
-https://url-conv.vercel.app/NationalGeographicHDHindi
+https://url-conv.vercel.app/NationalGeographicHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="578194" tvg-name="Discovery History 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-history-uk.png" group-title="Science & History ⏳",Discovery History 🇬🇧
-https://url-conv.vercel.app/DiscoveryHistoryUK
+https://url-conv.vercel.app/DiscoveryHistoryUK.m3u8
 
 #EXTINF:-1 tvg-id="578193" tvg-name="Discovery Science 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" group-title="Science & History ⏳",Discovery Science 🇬🇧
-https://url-conv.vercel.app/DiscoveryScienceUK
+https://url-conv.vercel.app/DiscoveryScienceUK.m3u8
 
 #EXTINF:-1 tvg-id="577909" tvg-name="National Geographic FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic FHD 🇬🇧
-https://url-conv.vercel.app/NationalGeographicFHDUK
+https://url-conv.vercel.app/NationalGeographicFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577904" tvg-name="Sky History FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-hd-uk.png" group-title="Science & History ⏳",Sky History FHD 🇬🇧
-https://url-conv.vercel.app/SkyHistoryFHDUK
+https://url-conv.vercel.app/SkyHistoryFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577903" tvg-name="Sky History 2 FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-2-hd-uk.png" group-title="Science & History ⏳",Sky History 2 FHD 🇬🇧
-https://url-conv.vercel.app/SkyHistory2FHDUK
+https://url-conv.vercel.app/SkyHistory2FHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577890" tvg-name="Discovery Channel FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/discovery-channel-hd-uk.png" group-title="Science & History ⏳",Discovery Channel FHD 🇬🇧
-https://url-conv.vercel.app/DiscoveryChannelFHDUK
+https://url-conv.vercel.app/DiscoveryChannelFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577889" tvg-name="Discovery Channel 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/discovery-channel-hd-uk.png" group-title="Science & History ⏳",Discovery Channel 🇬🇧
-https://url-conv.vercel.app/DiscoveryChannelUK
+https://url-conv.vercel.app/DiscoveryChannelUK.m3u8
 
 #EXTINF:-1 tvg-id="577888" tvg-name="Discovery Channel +1 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-plus-uk.png" group-title="Science & History ⏳",Discovery Channel +1 🇬🇧
-https://url-conv.vercel.app/DiscoveryChannelPlus1UK
+https://url-conv.vercel.app/DiscoveryChannelPlus1UK.m3u8
 
 #EXTINF:-1 tvg-id="577887" tvg-name="Discovery History 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-history-uk.png" group-title="Science & History ⏳",Discovery History 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryHistoryUKAlt
+https://url-conv.vercel.app/DiscoveryHistoryUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577886" tvg-name="Discovery Science 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" group-title="Science & History ⏳",Discovery Science 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryScienceUKAlt
+https://url-conv.vercel.app/DiscoveryScienceUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="626962" tvg-name="Discovery Canada 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/discovery-channel-hd-us.png" group-title="Science & History ⏳",Discovery Canada 🇨🇦
-https://url-conv.vercel.app/DiscoveryCanadaCA
+https://url-conv.vercel.app/DiscoveryCanadaCA.m3u8
 
 #EXTINF:-1 tvg-id="626961" tvg-name="Discovery Science Canada HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/discovery-science-hd-ca.png" group-title="Science & History ⏳",Discovery Science Canada HD 🇨🇦
-https://url-conv.vercel.app/DiscoveryScienceCanadaHDCA
+https://url-conv.vercel.app/DiscoveryScienceCanadaHDCA.m3u8
 
 #EXTINF:-1 tvg-id="626918" tvg-name="Nat Geo HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",Nat Geo HD 🇨🇦
-https://url-conv.vercel.app/NatGeoHDCA
+https://url-conv.vercel.app/NatGeoHDCA.m3u8
 
 #EXTINF:-1 tvg-id="281316" tvg-name="Sony BBC Earth UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Science & History ⏳",Sony BBC Earth UHD (Hindi)
-https://url-conv.vercel.app/SonyBBCEarthUHDHindi
+https://url-conv.vercel.app/SonyBBCEarthUHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281329" tvg-name="Discovery World UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png" group-title="Science & History ⏳",Discovery World UHD (Hindi)
-https://url-conv.vercel.app/DiscoveryWorldUHDHindi
+https://url-conv.vercel.app/DiscoveryWorldUHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281339" tvg-name="National Geographic UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic UHD (Hindi)
-https://url-conv.vercel.app/NationalGeographicUHDHindi
+https://url-conv.vercel.app/NationalGeographicUHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="844257" tvg-name="History TV 18 HD (Hindi) [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Science & History ⏳",History TV 18 HD (Hindi) [Alt]
-https://url-conv.vercel.app/HistoryTV18HDHindiAlt
+https://url-conv.vercel.app/HistoryTV18HDHindiAlt.m3u8
 
 #EXTINF:-1 tvg-id="281367" tvg-name="History TV 18 UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Science & History ⏳",History TV 18 UHD (Hindi)
-https://url-conv.vercel.app/HistoryTV18UHDHindi
+https://url-conv.vercel.app/HistoryTV18UHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281655" tvg-name="Sony BBC Earth UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-bbc-earth-hd-in.png" group-title="Science & History ⏳",Sony BBC Earth UHD (English)
-https://url-conv.vercel.app/SonyBBCEarthUHDEnglish
+https://url-conv.vercel.app/SonyBBCEarthUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281661" tvg-name="Discovery World UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-world-hd-ar.png" group-title="Science & History ⏳",Discovery World UHD (English)
-https://url-conv.vercel.app/DiscoveryWorldUHDEnglish
+https://url-conv.vercel.app/DiscoveryWorldUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281663" tvg-name="History TV 18 UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/history-tv18-hd-in.png" group-title="Science & History ⏳",History TV 18 UHD (English)
-https://url-conv.vercel.app/HistoryTV18UHDEnglish
+https://url-conv.vercel.app/HistoryTV18UHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281665" tvg-name="National Geographic UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic UHD (English)
-https://url-conv.vercel.app/NationalGeographicUHDEnglish
+https://url-conv.vercel.app/NationalGeographicUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="577909" tvg-name="National Geographic FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-hd-us.png" group-title="Science & History ⏳",National Geographic FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/NationalGeographicFHDUKAlt
+https://url-conv.vercel.app/NationalGeographicFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577904" tvg-name="Sky History FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-hd-uk.png" group-title="Science & History ⏳",Sky History FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkyHistoryFHDUKAlt
+https://url-conv.vercel.app/SkyHistoryFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577903" tvg-name="Sky History 2 FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-history-2-hd-uk.png" group-title="Science & History ⏳",Sky History 2 FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/SkyHistory2FHDUKAlt
+https://url-conv.vercel.app/SkyHistory2FHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577899" tvg-name="Sky Nature FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-nature-hd-uk.png" group-title="Science & History ⏳",Sky Nature FHD 🇬🇧
-https://url-conv.vercel.app/SkyNatureFHDUK
+https://url-conv.vercel.app/SkyNatureFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577890" tvg-name="Discovery Channel FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/discovery-channel-hd-uk.png" group-title="Science & History ⏳",Discovery Channel FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryChannelFHDUKAlt
+https://url-conv.vercel.app/DiscoveryChannelFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577889" tvg-name="Discovery Channel 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/discovery-channel-hd-uk.png" group-title="Science & History ⏳",Discovery Channel 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryChannelUKAlt
+https://url-conv.vercel.app/DiscoveryChannelUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577888" tvg-name="Discovery Channel +1 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-plus-uk.png" group-title="Science & History ⏳",Discovery Channel +1 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryChannelPlus1UKAlt
+https://url-conv.vercel.app/DiscoveryChannelPlus1UKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577887" tvg-name="Discovery History 🇬🇧 [Alt 2]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-history-uk.png" group-title="Science & History ⏳",Discovery History 🇬🇧 [Alt 2]
-https://url-conv.vercel.app/DiscoveryHistoryUKAlt2
+https://url-conv.vercel.app/DiscoveryHistoryUKAlt2.m3u8
 
 #EXTINF:-1 tvg-id="577886" tvg-name="Discovery Science 🇬🇧 [Alt 2]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" group-title="Science & History ⏳",Discovery Science 🇬🇧 [Alt 2]
-https://url-conv.vercel.app/DiscoveryScienceUKAlt2
+https://url-conv.vercel.app/DiscoveryScienceUKAlt2.m3u8
 
 #EXTINF:-1 tvg-id="373327" tvg-name="Animal Planet World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Wild Animals & Safari 🦁",Animal Planet World HD
-https://url-conv.vercel.app/AnimalPlanetWorldHD
+https://url-conv.vercel.app/AnimalPlanetWorldHD.m3u8
 
 #EXTINF:-1 tvg-id="373325" tvg-name="Nat Geo Wild HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild HD (English)
-https://url-conv.vercel.app/NatGeoWildHDEnglish
+https://url-conv.vercel.app/NatGeoWildHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373306" tvg-name="Animal Planet HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Wild Animals & Safari 🦁",Animal Planet HD (English)
-https://url-conv.vercel.app/AnimalPlanetHDEnglish
+https://url-conv.vercel.app/AnimalPlanetHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="944624" tvg-name="Animal Planet HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Wild Animals & Safari 🦁",Animal Planet HD (Hindi)
-https://url-conv.vercel.app/AnimalPlanetHDHindi
+https://url-conv.vercel.app/AnimalPlanetHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="373018" tvg-name="Nat Geo Wild HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild HD (Hindi)
-https://url-conv.vercel.app/NatGeoWildHDHindi
+https://url-conv.vercel.app/NatGeoWildHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="577906" tvg-name="Animal Planet +1 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-plus-uk.png" group-title="Wild Animals & Safari 🦁",Animal Planet +1 🇬🇧
-https://url-conv.vercel.app/AnimalPlanetPlus1UK
+https://url-conv.vercel.app/AnimalPlanetPlus1UK.m3u8
 
 #EXTINF:-1 tvg-id="577882" tvg-name="Animal Planet FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/animal-planet-hd-uk.png" group-title="Wild Animals & Safari 🦁",Animal Planet FHD 🇬🇧
-https://url-conv.vercel.app/AnimalPlanetFHDUK
+https://url-conv.vercel.app/AnimalPlanetFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="627025" tvg-name="Animal Planet HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/animal-planet-hd-ca.png" group-title="Wild Animals & Safari 🦁",Animal Planet HD 🇨🇦
-https://url-conv.vercel.app/AnimalPlanetHDCA
+https://url-conv.vercel.app/AnimalPlanetHDCA.m3u8
 
 #EXTINF:-1 tvg-id="626917" tvg-name="Nat Geo Wild 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild 🇨🇦
-https://url-conv.vercel.app/NatGeoWildCA
+https://url-conv.vercel.app/NatGeoWildCA.m3u8
 
 #EXTINF:-1 tvg-id="281315" tvg-name="Animal Planet UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Wild Animals & Safari 🦁",Animal Planet UHD (Hindi)
-https://url-conv.vercel.app/AnimalPlanetUHDHindi
+https://url-conv.vercel.app/AnimalPlanetUHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281340" tvg-name="Nat Geo Wild UHD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild UHD (Hindi)
-https://url-conv.vercel.app/NatGeoWildUHDHindi
+https://url-conv.vercel.app/NatGeoWildUHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281653" tvg-name="Animal Planet UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/animal-planet-int.png" group-title="Wild Animals & Safari 🦁",Animal Planet UHD (English)
-https://url-conv.vercel.app/AnimalPlanetUHDEnglish
+https://url-conv.vercel.app/AnimalPlanetUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="281666" tvg-name="Nat Geo Wild UHD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild UHD (English)
-https://url-conv.vercel.app/NatGeoWildUHDEnglish
+https://url-conv.vercel.app/NatGeoWildUHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="577910" tvg-name="Nat Geo Wild FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/national-geographic-wild-hd-us.png" group-title="Wild Animals & Safari 🦁",Nat Geo Wild FHD 🇬🇧
-https://url-conv.vercel.app/NatGeoWildFHDUK
+https://url-conv.vercel.app/NatGeoWildFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577906" tvg-name="Animal Planet +1 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-plus-uk.png" group-title="Wild Animals & Safari 🦁",Animal Planet +1 🇬🇧 [Alt]
-https://url-conv.vercel.app/AnimalPlanetPlus1UKAlt
+https://url-conv.vercel.app/AnimalPlanetPlus1UKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577882" tvg-name="Animal Planet FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/animal-planet-hd-uk.png" group-title="Wild Animals & Safari 🦁",Animal Planet FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/AnimalPlanetFHDUKAlt
+https://url-conv.vercel.app/AnimalPlanetFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577905" tvg-name="Crime + Investigation FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/crime-and-investigation-hd-uk.png" group-title="True Crime & Forensics 🕵️",Crime + Investigation FHD 🇬🇧
-https://url-conv.vercel.app/CrimePlusInvestigationFHDUK
+https://url-conv.vercel.app/CrimePlusInvestigationFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577901" tvg-name="Investigation Discovery 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/investigation-discovery-hd-uk.png" group-title="True Crime & Forensics 🕵️",Investigation Discovery 🇬🇧
-https://url-conv.vercel.app/InvestigationDiscoveryUK
+https://url-conv.vercel.app/InvestigationDiscoveryUK.m3u8
 
 #EXTINF:-1 tvg-id="577883" tvg-name="Quest Red 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-red-uk.png" group-title="True Crime & Forensics 🕵️",Quest Red 🇬🇧
-https://url-conv.vercel.app/QuestRedUK
+https://url-conv.vercel.app/QuestRedUK.m3u8
 
 #EXTINF:-1 tvg-id="577879" tvg-name="ID (Investigation Discovery) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/investigation-discovery-hd-uk.png" group-title="True Crime & Forensics 🕵️",ID (Investigation Discovery) 🇬🇧
-https://url-conv.vercel.app/IDInvestigationDiscoveryUK
+https://url-conv.vercel.app/IDInvestigationDiscoveryUK.m3u8
 
 #EXTINF:-1 tvg-id="626996" tvg-name="Crime Investigation HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/crime-and-investigation-ca.png" group-title="True Crime & Forensics 🕵️",Crime Investigation HD 🇨🇦
-https://url-conv.vercel.app/CrimeInvestigationHDCA
+https://url-conv.vercel.app/CrimeInvestigationHDCA.m3u8
 
 #EXTINF:-1 tvg-id="626960" tvg-name="Discovery ID HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/investigation-discovery-ca.png" group-title="True Crime & Forensics 🕵️",Discovery ID HD 🇨🇦
-https://url-conv.vercel.app/DiscoveryIDHDCA
+https://url-conv.vercel.app/DiscoveryIDHDCA.m3u8
 
 #EXTINF:-1 tvg-id="841988" tvg-name="Investigation Discovery (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/investigation-discovery-id-int.png" group-title="True Crime & Forensics 🕵️",Investigation Discovery (Hindi)
-https://url-conv.vercel.app/InvestigationDiscoveryHindi
+https://url-conv.vercel.app/InvestigationDiscoveryHindi.m3u8
 
 #EXTINF:-1 tvg-id="577905" tvg-name="Crime + Investigation FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/crime-and-investigation-hd-uk.png" group-title="True Crime & Forensics 🕵️",Crime + Investigation FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/CrimePlusInvestigationFHDUKAlt
+https://url-conv.vercel.app/CrimePlusInvestigationFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577901" tvg-name="Investigation Discovery 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/investigation-discovery-hd-uk.png" group-title="True Crime & Forensics 🕵️",Investigation Discovery 🇬🇧 [Alt]
-https://url-conv.vercel.app/InvestigationDiscoveryUKAlt
+https://url-conv.vercel.app/InvestigationDiscoveryUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577883" tvg-name="Quest Red 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/quest-red-uk.png" group-title="True Crime & Forensics 🕵️",Quest Red 🇬🇧 [Alt]
-https://url-conv.vercel.app/QuestRedUKAlt
+https://url-conv.vercel.app/QuestRedUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577879" tvg-name="ID (Investigation Discovery) 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/investigation-discovery-hd-uk.png" group-title="True Crime & Forensics 🕵️",ID (Investigation Discovery) 🇬🇧 [Alt]
-https://url-conv.vercel.app/IDInvestigationDiscoveryUKAlt
+https://url-conv.vercel.app/IDInvestigationDiscoveryUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="373309" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-turbo-us.png" group-title="Motors & Garage TV 🔧",Discovery Turbo
-https://url-conv.vercel.app/DiscoveryTurbo
+https://url-conv.vercel.app/DiscoveryTurbo.m3u8
 
 #EXTINF:-1 tvg-id="578192" tvg-name="Discovery Turbo 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png" group-title="Motors & Garage TV 🔧",Discovery Turbo 🇬🇧
-https://url-conv.vercel.app/DiscoveryTurboUK
+https://url-conv.vercel.app/DiscoveryTurboUK.m3u8
 
 #EXTINF:-1 tvg-id="577885" tvg-name="Discovery Turbo 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png" group-title="Motors & Garage TV 🔧",Discovery Turbo 🇬🇧 [Alt]
-https://url-conv.vercel.app/DiscoveryTurboUKAlt
+https://url-conv.vercel.app/DiscoveryTurboUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577884" tvg-name="Quest FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/quest-hd-uk.png" group-title="Motors & Garage TV 🔧",Quest FHD 🇬🇧
-https://url-conv.vercel.app/QuestFHDUK
+https://url-conv.vercel.app/QuestFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577881" tvg-name="DMAX 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png" group-title="Motors & Garage TV 🔧",DMAX 🇬🇧
-https://url-conv.vercel.app/DMAXUK
+https://url-conv.vercel.app/DMAXUK.m3u8
 
 #EXTINF:-1 tvg-id="281660" tvg-name="Discovery Turbo (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-turbo-us.png" group-title="Motors & Garage TV 🔧",Discovery Turbo (English)
-https://url-conv.vercel.app/DiscoveryTurboEnglish
+https://url-conv.vercel.app/DiscoveryTurboEnglish.m3u8
 
 #EXTINF:-1 tvg-id="577885" tvg-name="Discovery Turbo 🇬🇧 [Alt 2]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png" group-title="Motors & Garage TV 🔧",Discovery Turbo 🇬🇧 [Alt 2]
-https://url-conv.vercel.app/DiscoveryTurboUKAlt2
+https://url-conv.vercel.app/DiscoveryTurboUKAlt2.m3u8
 
 #EXTINF:-1 tvg-id="577884" tvg-name="Quest FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/quest-hd-uk.png" group-title="Motors & Garage TV 🔧",Quest FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/QuestFHDUKAlt
+https://url-conv.vercel.app/QuestFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577881" tvg-name="DMAX 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png" group-title="Motors & Garage TV 🔧",DMAX 🇬🇧 [Alt]
-https://url-conv.vercel.app/DMAXUKAlt
+https://url-conv.vercel.app/DMAXUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="373316" tvg-name="TLC World HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png" group-title="Home & Guilty Pleasures 🧁",TLC World HD
-https://url-conv.vercel.app/TLCWorldHD
+https://url-conv.vercel.app/TLCWorldHD.m3u8
 
 #EXTINF:-1 tvg-id="373315" tvg-name="Travel XP HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/travelxp-hd-in.png" group-title="Home & Guilty Pleasures 🧁",Travel XP HD
-https://url-conv.vercel.app/TravelXPHD
+https://url-conv.vercel.app/TravelXPHD.m3u8
 
 #EXTINF:-1 tvg-id="577877" tvg-name="TLC FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tlc-hd-uk.png" group-title="Home & Guilty Pleasures 🧁",TLC FHD 🇬🇧
-https://url-conv.vercel.app/TLCFHDUK
+https://url-conv.vercel.app/TLCFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577876" tvg-name="Food Network 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png" group-title="Home & Guilty Pleasures 🧁",Food Network 🇬🇧
-https://url-conv.vercel.app/FoodNetworkUK
+https://url-conv.vercel.app/FoodNetworkUK.m3u8
 
 #EXTINF:-1 tvg-id="577893" tvg-name="Viceland 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/viceland-uk.png" group-title="Home & Guilty Pleasures 🧁",Viceland 🇬🇧
-https://url-conv.vercel.app/VicelandUK
+https://url-conv.vercel.app/VicelandUK.m3u8
 
 #EXTINF:-1 tvg-id="577880" tvg-name="HGTV 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hgtv-uk.png" group-title="Home & Guilty Pleasures 🧁",HGTV 🇬🇧
-https://url-conv.vercel.app/HGTVUK
+https://url-conv.vercel.app/HGTVUK.m3u8
 
 #EXTINF:-1 tvg-id="577878" tvg-name="Really 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/really-uk.png" group-title="Home & Guilty Pleasures 🧁",Really 🇬🇧
-https://url-conv.vercel.app/ReallyUK
+https://url-conv.vercel.app/ReallyUK.m3u8
 
 #EXTINF:-1 tvg-id="281648" tvg-name="TLC World UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tlc-int.png" group-title="Home & Guilty Pleasures 🧁",TLC World UHD
-https://url-conv.vercel.app/TLCWorldUHD
+https://url-conv.vercel.app/TLCWorldUHD.m3u8
 
 #EXTINF:-1 tvg-id="281649" tvg-name="Travel XP UHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/travelxp-hd-in.png" group-title="Home & Guilty Pleasures 🧁",Travel XP UHD
-https://url-conv.vercel.app/TravelXPUHD
+https://url-conv.vercel.app/TravelXPUHD.m3u8
 
 #EXTINF:-1 tvg-id="577877" tvg-name="TLC FHD 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/tlc-hd-uk.png" group-title="Home & Guilty Pleasures 🧁",TLC FHD 🇬🇧 [Alt]
-https://url-conv.vercel.app/TLCFHDUKAlt
+https://url-conv.vercel.app/TLCFHDUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577876" tvg-name="Food Network 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png" group-title="Home & Guilty Pleasures 🧁",Food Network 🇬🇧 [Alt]
-https://url-conv.vercel.app/FoodNetworkUKAlt
+https://url-conv.vercel.app/FoodNetworkUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577893" tvg-name="Viceland 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/viceland-uk.png" group-title="Home & Guilty Pleasures 🧁",Viceland 🇬🇧 [Alt]
-https://url-conv.vercel.app/VicelandUKAlt
+https://url-conv.vercel.app/VicelandUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577880" tvg-name="HGTV 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hgtv-uk.png" group-title="Home & Guilty Pleasures 🧁",HGTV 🇬🇧 [Alt]
-https://url-conv.vercel.app/HGTVUKAlt
+https://url-conv.vercel.app/HGTVUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="577878" tvg-name="Really 🇬🇧 [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/really-uk.png" group-title="Home & Guilty Pleasures 🧁",Really 🇬🇧 [Alt]
-https://url-conv.vercel.app/ReallyUKAlt
+https://url-conv.vercel.app/ReallyUKAlt.m3u8
 
 #EXTINF:-1 tvg-id="675980" tvg-name="Adult Swim HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/adult-swim-ca.png" group-title="Adult Animation & Chaos 🛸",Adult Swim HD 🇨🇦
-https://url-conv.vercel.app/AdultSwimHDCA
+https://url-conv.vercel.app/AdultSwimHDCA.m3u8
 
 #EXTINF:-1 tvg-id="947736" tvg-name="Rick and Morty (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/cartoon-network-adult-swim-vod-us.png" group-title="Adult Animation & Chaos 🛸",Rick and Morty (24/7)
-https://url-conv.vercel.app/RickAndMorty24x7
+https://url-conv.vercel.app/RickAndMorty24x7.m3u8
 
 #EXTINF:-1 tvg-id="947734" tvg-name="Family Guy (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/cartoon-network-adult-swim-vod-us.png" group-title="Adult Animation & Chaos 🛸",Family Guy (24/7)
-https://url-conv.vercel.app/FamilyGuy24x7
+https://url-conv.vercel.app/FamilyGuy24x7.m3u8
 
 #EXTINF:-1 tvg-id="947726" tvg-name="The Simpsons (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/cartoon-network-adult-swim-vod-us.png" group-title="Adult Animation & Chaos 🛸",The Simpsons (24/7)
-https://url-conv.vercel.app/TheSimpsons24x7
+https://url-conv.vercel.app/TheSimpsons24x7.m3u8
 
 #EXTINF:-1 tvg-id="947771" tvg-name="Dragon Ball Z (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/anime-all-day-vod-us.png" group-title="Superhero & Action Toons 24/7 🦸",Dragon Ball Z (24/7)
-https://url-conv.vercel.app/DragonBallZ24x7
+https://url-conv.vercel.app/DragonBallZ24x7.m3u8
 
 #EXTINF:-1 tvg-id="947769" tvg-name="Batman: The Animated Series (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-cinema-batman-hd-uk.png" group-title="Superhero & Action Toons 24/7 🦸",Batman: The Animated Series (24/7)
-https://url-conv.vercel.app/BatmanTheAnimatedSeries24x7
+https://url-conv.vercel.app/BatmanTheAnimatedSeries24x7.m3u8
 
 #EXTINF:-1 tvg-id="947763" tvg-name="Marvel Avengers Assemble (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-plus-uk.png" group-title="Superhero & Action Toons 24/7 🦸",Marvel Avengers Assemble (24/7)
-https://url-conv.vercel.app/MarvelAvengersAssemble24x7
+https://url-conv.vercel.app/MarvelAvengersAssemble24x7.m3u8
 
 #EXTINF:-1 tvg-id="947744" tvg-name="The Batman (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-cinema-batman-hd-uk.png" group-title="Superhero & Action Toons 24/7 🦸",The Batman (24/7)
-https://url-conv.vercel.app/TheBatman24x7
+https://url-conv.vercel.app/TheBatman24x7.m3u8
 
 #EXTINF:-1 tvg-id="947743" tvg-name="Teen Titans Go! (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/teen-titans-go-channel-it.png" group-title="Superhero & Action Toons 24/7 🦸",Teen Titans Go! (24/7)
-https://url-conv.vercel.app/TeenTitansGo24x7
+https://url-conv.vercel.app/TeenTitansGo24x7.m3u8
 
 #EXTINF:-1 tvg-id="947739" tvg-name="Spider-Man (24/7)" tvg-logo="" group-title="Superhero & Action Toons 24/7 🦸",Spider-Man (24/7)
-https://url-conv.vercel.app/SpiderMan24x7
+https://url-conv.vercel.app/SpiderMan24x7.m3u8
 
 #EXTINF:-1 tvg-id="947737" tvg-name="She-Ra: Princess of Power (24/7)" tvg-logo="" group-title="Superhero & Action Toons 24/7 🦸",She-Ra: Princess of Power (24/7)
-https://url-conv.vercel.app/SheRaPrincessOfPower24x7
+https://url-conv.vercel.app/SheRaPrincessOfPower24x7.m3u8
 
 #EXTINF:-1 tvg-id="947733" tvg-name="X-Men Cartoons (24/7)" tvg-logo="" group-title="Superhero & Action Toons 24/7 🦸",X-Men Cartoons (24/7)
-https://url-conv.vercel.app/XMenCartoons24x7
+https://url-conv.vercel.app/XMenCartoons24x7.m3u8
 
 #EXTINF:-1 tvg-id="947732" tvg-name="Transformers Cartoons (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/sky-cinema-transformers-hd-uk.png" group-title="Superhero & Action Toons 24/7 🦸",Transformers Cartoons (24/7)
-https://url-conv.vercel.app/TransformersCartoons24x7
+https://url-conv.vercel.app/TransformersCartoons24x7.m3u8
 
 #EXTINF:-1 tvg-id="947725" tvg-name="ThunderCats (24/7)" tvg-logo="" group-title="Superhero & Action Toons 24/7 🦸",ThunderCats (24/7)
-https://url-conv.vercel.app/ThunderCats24x7
+https://url-conv.vercel.app/ThunderCats24x7.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tom & Jerry" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Tom_and_Jerry_logo.svg" group-title="Classic & Retro Toons 24/7 🎩",Tom & Jerry
-https://url-conv.vercel.app/TomAndJerry
+https://url-conv.vercel.app/TomAndJerry.m3u8
 
 #EXTINF:-1 tvg-id="947773" tvg-name="Disney Movies (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/obsolete/sky-cinema-disney-hd-uk.png" group-title="Classic & Retro Toons 24/7 🎩",Disney Movies (24/7)
-https://url-conv.vercel.app/DisneyMovies24x7
+https://url-conv.vercel.app/DisneyMovies24x7.m3u8
 
 #EXTINF:-1 tvg-id="947767" tvg-name="Adventure Time (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/cartoon-network-adventure-time-pop-up-au.png" group-title="Classic & Retro Toons 24/7 🎩",Adventure Time (24/7)
-https://url-conv.vercel.app/AdventureTime24x7
+https://url-conv.vercel.app/AdventureTime24x7.m3u8
 
 #EXTINF:-1 tvg-id="947757" tvg-name="DreamWorks (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dreamworks-tv-int.png" group-title="Classic & Retro Toons 24/7 🎩",DreamWorks (24/7)
-https://url-conv.vercel.app/DreamWorks24x7
+https://url-conv.vercel.app/DreamWorks24x7.m3u8
 
 #EXTINF:-1 tvg-id="947756" tvg-name="Scooby-Doo (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/boomerang-scooby-doo-au.png" group-title="Classic & Retro Toons 24/7 🎩",Scooby-Doo (24/7)
-https://url-conv.vercel.app/ScoobyDoo24x7
+https://url-conv.vercel.app/ScoobyDoo24x7.m3u8
 
 #EXTINF:-1 tvg-id="947755" tvg-name="SpongeBob SquarePants (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-spongebob-uk.png" group-title="Classic & Retro Toons 24/7 🎩",SpongeBob SquarePants (24/7)
-https://url-conv.vercel.app/SpongeBobSquarePants24x7
+https://url-conv.vercel.app/SpongeBobSquarePants24x7.m3u8
 
 #EXTINF:-1 tvg-id="947752" tvg-name="Popeye (24/7)" tvg-logo="" group-title="Classic & Retro Toons 24/7 🎩",Popeye (24/7)
-https://url-conv.vercel.app/Popeye24x7
+https://url-conv.vercel.app/Popeye24x7.m3u8
 
 #EXTINF:-1 tvg-id="947741" tvg-name="Kung Fu Panda (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dreamworks-tv-int.png" group-title="Classic & Retro Toons 24/7 🎩",Kung Fu Panda (24/7)
-https://url-conv.vercel.app/KungFuPanda24x7
+https://url-conv.vercel.app/KungFuPanda24x7.m3u8
 
 #EXTINF:-1 tvg-id="947740" tvg-name="SpongeBob SquarePants (24/7) [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-spongebob-uk.png" group-title="Classic & Retro Toons 24/7 🎩",SpongeBob SquarePants (24/7) [Alt]
-https://url-conv.vercel.app/SpongeBobSquarePants24x7Alt
+https://url-conv.vercel.app/SpongeBobSquarePants24x7Alt.m3u8
 
 #EXTINF:-1 tvg-id="947738" tvg-name="Scooby-Doo Classic (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/boomerang-scooby-doo-au.png" group-title="Classic & Retro Toons 24/7 🎩",Scooby-Doo Classic (24/7)
-https://url-conv.vercel.app/ScoobyDooClassic24x7
+https://url-conv.vercel.app/ScoobyDooClassic24x7.m3u8
 
 #EXTINF:-1 tvg-id="947735" tvg-name="Mr. Bean Animated (24/7)" tvg-logo="" group-title="Classic & Retro Toons 24/7 🎩",Mr. Bean Animated (24/7)
-https://url-conv.vercel.app/MrBeanAnimated24x7
+https://url-conv.vercel.app/MrBeanAnimated24x7.m3u8
 
 #EXTINF:-1 tvg-id="947731" tvg-name="Toy Story (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-plus-uk.png" group-title="Classic & Retro Toons 24/7 🎩",Toy Story (24/7)
-https://url-conv.vercel.app/ToyStory24x7
+https://url-conv.vercel.app/ToyStory24x7.m3u8
 
 #EXTINF:-1 tvg-id="947730" tvg-name="Tom & Jerry (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/tom-and-jerry-channel-it.png" group-title="Classic & Retro Toons 24/7 🎩",Tom & Jerry (24/7)
-https://url-conv.vercel.app/TomAndJerry24x7
+https://url-conv.vercel.app/TomAndJerry24x7.m3u8
 
 #EXTINF:-1 tvg-id="947728" tvg-name="The Pink Panther (24/7)" tvg-logo="" group-title="Classic & Retro Toons 24/7 🎩",The Pink Panther (24/7)
-https://url-conv.vercel.app/ThePinkPanther24x7
+https://url-conv.vercel.app/ThePinkPanther24x7.m3u8
 
 #EXTINF:-1 tvg-id="947727" tvg-name="The Garfield Show (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/garfield-vod.png" group-title="Classic & Retro Toons 24/7 🎩",The Garfield Show (24/7)
-https://url-conv.vercel.app/TheGarfieldShow24x7
+https://url-conv.vercel.app/TheGarfieldShow24x7.m3u8
 
 #EXTINF:-1 tvg-id="767760" tvg-name="Tom & Jerry FHD (24/7) 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/tom-and-jerry-channel-it.png" group-title="Classic & Retro Toons 24/7 🎩",Tom & Jerry FHD (24/7) 🇬🇧
-https://url-conv.vercel.app/TomAndJerryFHD24x7UK
+https://url-conv.vercel.app/TomAndJerryFHD24x7UK.m3u8
 
 #EXTINF:-1 tvg-id="372983" tvg-name="Nick Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-uk.png" group-title="Preschool & Little Ones 🧸",Nick Junior
-https://url-conv.vercel.app/NickJunior
+https://url-conv.vercel.app/NickJunior.m3u8
 
 #EXTINF:-1 tvg-id="372983" tvg-name="Nick Junior Too" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-too-uk.png" group-title="Preschool & Little Ones 🧸",Nick Junior Too
-https://url-conv.vercel.app/NickJuniorToo
+https://url-conv.vercel.app/NickJuniorToo.m3u8
 
 #EXTINF:-1 tvg-id="1433165" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="Preschool & Little Ones 🧸",Disney Junior
-https://url-conv.vercel.app/DisneyJunior
+https://url-conv.vercel.app/DisneyJunior.m3u8
 
 #EXTINF:-1 tvg-id="626958" tvg-name="Disney Jr HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="Preschool & Little Ones 🧸",Disney Jr HD 🇨🇦
-https://url-conv.vercel.app/DisneyJrHDCA
+https://url-conv.vercel.app/DisneyJrHDCA.m3u8
 
 #EXTINF:-1 tvg-id="645026" tvg-name="Disney Junior (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="Preschool & Little Ones 🧸",Disney Junior (Hindi)
-https://url-conv.vercel.app/DisneyJuniorHindi
+https://url-conv.vercel.app/DisneyJuniorHindi.m3u8
 
 #EXTINF:-1 tvg-id="947764" tvg-name="Mickey Mouse Clubhouse (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-jr-uk.png" group-title="Preschool & Little Ones 🧸",Mickey Mouse Clubhouse (24/7)
-https://url-conv.vercel.app/MickeyMouseClubhouse24x7
+https://url-conv.vercel.app/MickeyMouseClubhouse24x7.m3u8
 
 #EXTINF:-1 tvg-id="947761" tvg-name="Little Einsteins (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-jr-uk.png" group-title="Preschool & Little Ones 🧸",Little Einsteins (24/7)
-https://url-conv.vercel.app/LittleEinsteins24x7
+https://url-conv.vercel.app/LittleEinsteins24x7.m3u8
 
 #EXTINF:-1 tvg-id="947747" tvg-name="Peppa Pig (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-peppa-uk.png" group-title="Preschool & Little Ones 🧸",Peppa Pig (24/7)
-https://url-conv.vercel.app/PeppaPig24x7
+https://url-conv.vercel.app/PeppaPig24x7.m3u8
 
 #EXTINF:-1 tvg-id="947746" tvg-name="PAW Patrol (24/7)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-paw-patrol-uk.png" group-title="Preschool & Little Ones 🧸",PAW Patrol (24/7)
-https://url-conv.vercel.app/PAWPatrol24x7
+https://url-conv.vercel.app/PAWPatrol24x7.m3u8
 
 #EXTINF:-1 tvg-id="373340" tvg-name="Cartoon Network (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cartoon-network-in.png" group-title="Kids Live TV 🛝",Cartoon Network (English)
-https://url-conv.vercel.app/CartoonNetworkEnglish
+https://url-conv.vercel.app/CartoonNetworkEnglish.m3u8
 
 #EXTINF:-1 tvg-id="372972" tvg-name="Cartoon Network (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cartoon-network-in.png" group-title="Kids Live TV 🛝",Cartoon Network (Hindi)
-https://url-conv.vercel.app/CartoonNetworkHindi
+https://url-conv.vercel.app/CartoonNetworkHindi.m3u8
 
 #EXTINF:-1 tvg-id="373340" tvg-name="Cartoon Network (UK) [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoon-network-uk.png" group-title="Kids Live TV 🛝",Cartoon Network (UK)
-https://url-conv.vercel.app/CartoonNetworkUK
+https://url-conv.vercel.app/CartoonNetworkUK.m3u8
 
 #EXTINF:-1 tvg-id="373336" tvg-name="Disney International HD (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/disney-channel-int.png" group-title="Kids Live TV 🛝",Disney International HD (English)
-https://url-conv.vercel.app/DisneyInternationalHDEnglish
+https://url-conv.vercel.app/DisneyInternationalHDEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373310" tvg-name="Discovery Kids (English)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids Live TV 🛝",Discovery Kids (English)
-https://url-conv.vercel.app/DiscoveryKidsEnglish
+https://url-conv.vercel.app/DiscoveryKidsEnglish.m3u8
 
 #EXTINF:-1 tvg-id="373067" tvg-name="Sony Yay HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-yay-in.png" group-title="Kids Live TV 🛝",Sony Yay HD (Hindi)
-https://url-conv.vercel.app/SonyYayHDHindi
+https://url-conv.vercel.app/SonyYayHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="372993" tvg-name="Pogo Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/pogo-in.png" group-title="Kids Live TV 🛝",Pogo Kids
-https://url-conv.vercel.app/PogoKids
+https://url-conv.vercel.app/PogoKids.m3u8
 
 #EXTINF:-1 tvg-id="372983" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png" group-title="Kids Live TV 🛝",Nickelodeon (UK)
-https://url-conv.vercel.app/NickelodeonUK
+https://url-conv.vercel.app/NickelodeonUK.m3u8
 
 #EXTINF:-1 tvg-id="372983" tvg-name="Nick+ HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/nick-hd-plus-in.png" group-title="Kids Live TV 🛝",Nick+ HD
-https://url-conv.vercel.app/NickPlusHD
+https://url-conv.vercel.app/NickPlusHD.m3u8
 
 #EXTINF:-1 tvg-id="372979" tvg-name="Disney International HD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/disney-channel-int.png" group-title="Kids Live TV 🛝",Disney International HD (Hindi)
-https://url-conv.vercel.app/DisneyInternationalHDHindi
+https://url-conv.vercel.app/DisneyInternationalHDHindi.m3u8
 
 #EXTINF:-1 tvg-id="372979" tvg-name="Disney Channel (UK)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-channel-uk.png" group-title="Kids Live TV 🛝",Disney Channel (UK)
-https://url-conv.vercel.app/DisneyChannelUK
+https://url-conv.vercel.app/DisneyChannelUK.m3u8
 
 #EXTINF:-1 tvg-id="372928" tvg-name="Discovery Kids (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids Live TV 🛝",Discovery Kids (Hindi)
-https://url-conv.vercel.app/DiscoveryKidsHindi
+https://url-conv.vercel.app/DiscoveryKidsHindi.m3u8
 
 #EXTINF:-1 tvg-id="1433211" tvg-name="Hungama Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/hungama-in.png" group-title="Kids Live TV 🛝",Hungama Kids
-https://url-conv.vercel.app/HungamaKids
+https://url-conv.vercel.app/HungamaKids.m3u8
 
 #EXTINF:-1 tvg-id="1433214" tvg-name="Nick+ HD [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/nick-hd-plus-in.png" group-title="Kids Live TV 🛝",Nick+ HD [Alt]
-https://url-conv.vercel.app/NickPlusHDAlt
+https://url-conv.vercel.app/NickPlusHDAlt.m3u8
 
 #EXTINF:-1 tvg-id="627019" tvg-name="Cartoon Network HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cartoon-network-ca.png" group-title="Kids Live TV 🛝",Cartoon Network HD 🇨🇦
-https://url-conv.vercel.app/CartoonNetworkHDCA
+https://url-conv.vercel.app/CartoonNetworkHDCA.m3u8
 
 #EXTINF:-1 tvg-id="626959" tvg-name="Disney Canada HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/disney-channel-ca.png" group-title="Kids Live TV 🛝",Disney Canada HD 🇨🇦
-https://url-conv.vercel.app/DisneyCanadaHDCA
+https://url-conv.vercel.app/DisneyCanadaHDCA.m3u8
 
 #EXTINF:-1 tvg-id="626912" tvg-name="Nick HD 🇨🇦" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/nick-ca.png" group-title="Kids Live TV 🛝",Nick HD 🇨🇦
-https://url-conv.vercel.app/NickHDCA
+https://url-conv.vercel.app/NickHDCA.m3u8
 
 #EXTINF:-1 tvg-id="281301" tvg-name="Sony Yay" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-yay-in.png" group-title="Kids Live TV 🛝",Sony Yay
-https://url-conv.vercel.app/SonyYay
+https://url-conv.vercel.app/SonyYay.m3u8
 
 #EXTINF:-1 tvg-id="281356" tvg-name="Disney Channel SD (Hindi)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/disney-channel-int.png" group-title="Kids Live TV 🛝",Disney Channel SD (Hindi)
-https://url-conv.vercel.app/DisneyChannelSDHindi
+https://url-conv.vercel.app/DisneyChannelSDHindi.m3u8
 
 #EXTINF:-1 tvg-id="281410" tvg-name="Pogo Kids [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/pogo-in.png" group-title="Kids Live TV 🛝",Pogo Kids [Alt]
-https://url-conv.vercel.app/PogoKidsAlt
+https://url-conv.vercel.app/PogoKidsAlt.m3u8
 
 #EXTINF:-1 tvg-id="281658" tvg-name="Discovery Kids (English) [Alt]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/discovery-kids-in.png" group-title="Kids Live TV 🛝",Discovery Kids (English) [Alt]
-https://url-conv.vercel.app/DiscoveryKidsEnglishAlt
+https://url-conv.vercel.app/DiscoveryKidsEnglishAlt.m3u8
 
 #EXTINF:-1 tvg-id="841552" tvg-name="Nickelodeon (India)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/nick-in.png" group-title="Kids Live TV 🛝",Nickelodeon (India)
-https://url-conv.vercel.app/NickelodeonIndia
+https://url-conv.vercel.app/NickelodeonIndia.m3u8
 
 #EXTINF:-1 tvg-id="577405" tvg-name="Disney Channel FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/disney-channel-uk.png" group-title="Kids Live TV 🛝",Disney Channel FHD 🇬🇧
-https://url-conv.vercel.app/DisneyChannelFHDUK
+https://url-conv.vercel.app/DisneyChannelFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577402" tvg-name="Boomerang FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/boomerang-uk.png" group-title="Kids Live TV 🛝",Boomerang FHD 🇬🇧
-https://url-conv.vercel.app/BoomerangFHDUK
+https://url-conv.vercel.app/BoomerangFHDUK.m3u8
 
 #EXTINF:-1 tvg-id="577401" tvg-name="Cartoon Network FHD 🇬🇧" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/hd/cartoon-network-hd-uk.png" group-title="Kids Live TV 🛝",Cartoon Network FHD 🇬🇧
-https://url-conv.vercel.app/CartoonNetworkFHDUK
+https://url-conv.vercel.app/CartoonNetworkFHDUK.m3u8
