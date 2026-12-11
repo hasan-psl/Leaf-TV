@@ -29,7 +29,7 @@ build/
 
 .env
 .env.*
-.m3u
+*.m3u.bak
 Design.md
 
 .DS_Store
