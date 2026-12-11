@@ -187,8 +187,29 @@
 
 .category-gooey-wrap {
   width: 100%;
-  overflow: hidden;
+  max-height: 86px; /* Cap at ~3 wrapped category rows and scroll vertically */
+  overflow-y: auto;
+  overflow-x: hidden;
   border-radius: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.category-gooey-wrap::-webkit-scrollbar {
+  width: 4px;
+}
+
+.category-gooey-wrap::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+[data-theme="light"] .category-gooey-wrap {
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+[data-theme="light"] .category-gooey-wrap::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
 }
 
 .panel-interactive-area {
@@ -1092,6 +1113,7 @@
   }
 
   .category-gooey-wrap {
+    max-height: none;
     overflow-x: auto;
     overflow-y: hidden;
     -webkit-overflow-scrolling: touch;
