@@ -487,7 +487,8 @@ export default function App() {
         loader = new PlaylistLoaderSystem(AppConfig.PLAYLIST_URL);
         playlistLoaderRef.current = loader;
       }
-      const { channels: loadedChannels, grouped: loadedGrouped } = await loader.fetchPlaylist();
+      const { channels: loadedChannels, grouped: loadedGrouped } =
+        await loader.fetchPlaylist({ forceRefresh: true });
       if (useOnlinePlaylistRef.current) {
         applyPlaylistData(loadedChannels, loadedGrouped);
       }

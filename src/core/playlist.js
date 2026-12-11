@@ -448,13 +448,13 @@ export class PlaylistLoaderSystem {
     this.cache = null; // In-memory cache for the online vendor playlist
   }
 
-  async fetchPlaylist() {
-    if (this.cache) {
+  async fetchPlaylist({ forceRefresh = false } = {}) {
+    if (this.cache && !forceRefresh) {
       return this.cache;
     }
 
     try {
-      const response = await fetch(this.playlistUrl);
+      const response = await fetch(this.playlistUrl, forceRefresh ? { cache: 'no-cache' } : undefined);
       if (!response.ok) {
         throw new Error(`HTTP error! status: ${response.status}`);
       }
@@ -466,7 +466,7 @@ export class PlaylistLoaderSystem {
       return this.cache;
     } catch (error) {
       console.error('Failed to load playlist:', error);
-      return { channels: [], grouped: {}, valid: false };
+      return this.cache || { channels: [], grouped: {}, valid: false };
     }
   }
 
